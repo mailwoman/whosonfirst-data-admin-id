@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466314521915: \"ce530df1-82bf-4c7a-ad53-63ab57e4798f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705943
+        "gn:id":6705943,
+        "ovtr:id":"ce530df1-82bf-4c7a-ad53-63ab57e4798f"
     },
     "wof:country":"ID",
     "wof:geomhash":"7222e23d1097e70830e5f2629a37cbb6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Banten",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

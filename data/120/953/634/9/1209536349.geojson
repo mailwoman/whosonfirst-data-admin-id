@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243861880811: \"24979502-8ed3-4aef-a4e0-35f80894ee2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252663
+        "gn:id":6252663,
+        "ovtr:id":"24979502-8ed3-4aef-a4e0-35f80894ee2b"
     },
     "wof:country":"ID",
     "wof:geomhash":"78c8d2011526b58b3bceae73f57f6ff0",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadisono",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

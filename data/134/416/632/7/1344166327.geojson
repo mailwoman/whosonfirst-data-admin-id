@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046678988487: \"953968e9-b143-4ad2-92d0-82bb5e79acda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700505
+        "gn:id":6700505,
+        "ovtr:id":"953968e9-b143-4ad2-92d0-82bb5e79acda"
     },
     "wof:country":"ID",
     "wof:geomhash":"e0fd422927c29b2978f3f9424f41d17e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reudeub",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

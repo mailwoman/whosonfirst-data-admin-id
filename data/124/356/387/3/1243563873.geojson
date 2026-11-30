@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517580834375: \"e97d5c30-0f83-4704-98e6-b943bd04f26f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721233
+        "gn:id":6721233,
+        "ovtr:id":"e97d5c30-0f83-4704-98e6-b943bd04f26f"
     },
     "wof:country":"ID",
     "wof:geomhash":"e6867fa3d2f4ed051e290acf15ead788",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasitelukbala",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

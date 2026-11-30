@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449338062280: \"35a5ae24-7287-403c-9615-537b0d558719\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7743600
+        "gn:id":7743600,
+        "ovtr:id":"35a5ae24-7287-403c-9615-537b0d558719"
     },
     "wof:country":"ID",
     "wof:geomhash":"bddc7fc063e8de59420ea89ff587a4cf",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Urung Pane",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

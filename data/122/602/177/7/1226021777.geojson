@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253728184431: \"7806b95f-c64b-49de-a095-b5de52a20e83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649843
+        "gn:id":1649843,
+        "ovtr:id":"7806b95f-c64b-49de-a095-b5de52a20e83"
     },
     "wof:country":"ID",
     "wof:geomhash":"db61510aa313290ea85d7a0348cbcd8a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batibati",
     "wof:parent_id":102073025,
     "wof:placetype":"locality",

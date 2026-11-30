@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360697657196: \"9512ea9d-ea69-4314-ba51-712166e6517d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410219
+        "gn:id":6410219,
+        "ovtr:id":"9512ea9d-ea69-4314-ba51-712166e6517d"
     },
     "wof:country":"ID",
     "wof:geomhash":"d03b111c99a49e2b9e2af5e21d7ff373",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darwung",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

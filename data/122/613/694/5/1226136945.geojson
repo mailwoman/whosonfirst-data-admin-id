@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519334228596: \"83b24152-4a58-46c8-ba46-bd49627bbaf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745249
+        "gn:id":6745249,
+        "ovtr:id":"83b24152-4a58-46c8-ba46-bd49627bbaf6"
     },
     "wof:country":"ID",
     "wof:geomhash":"350c5c6de20408290f6f916f8ddf5717",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jengglong Selatan",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

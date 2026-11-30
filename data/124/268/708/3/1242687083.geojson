@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275510829492: \"5ce04c91-686d-4608-ba44-b51ff378c976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214665
+        "gn:id":1214665,
+        "ovtr:id":"5ce04c91-686d-4608-ba44-b51ff378c976"
     },
     "wof:country":"ID",
     "wof:geomhash":"0b6f81b4920f4a38de309272e3227396",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Bubon",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977194092205: \"29f0e1d5-d656-4e93-a702-38f08cf87e7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7336271
+        "gn:id":7336271,
+        "ovtr:id":"29f0e1d5-d656-4e93-a702-38f08cf87e7e"
     },
     "wof:country":"ID",
     "wof:geomhash":"61c493ce494046695c1e40afea1bf5c9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedondong",
     "wof:parent_id":102073147,
     "wof:placetype":"locality",

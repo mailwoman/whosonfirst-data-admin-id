@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530972372504: \"2ec229e2-4a8a-4935-aaab-dafcd9e7f1cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568815
+        "gn:id":8568815,
+        "ovtr:id":"2ec229e2-4a8a-4935-aaab-dafcd9e7f1cd"
     },
     "wof:country":"ID",
     "wof:geomhash":"2d48b0ca0a040ba6ce72fcdc489edf2c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandarpadang",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

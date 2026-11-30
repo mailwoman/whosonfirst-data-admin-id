@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830349645389: \"4442d46f-b1d5-4b3a-a268-b05f33b78dd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665449
+        "gn:id":7665449,
+        "ovtr:id":"4442d46f-b1d5-4b3a-a268-b05f33b78dd5"
     },
     "wof:country":"ID",
     "wof:geomhash":"ac83ede8f8f28a94de816b9edca24983",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandardalam",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

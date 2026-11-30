@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815944613079: \"1ac37411-0d77-4428-a54e-f5a7f1c57185\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568846
+        "gn:id":8568846,
+        "ovtr:id":"1ac37411-0d77-4428-a54e-f5a7f1c57185"
     },
     "wof:country":"ID",
     "wof:geomhash":"815850013ca95719a6bb557f8c2ac5be",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangtempayang",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940948163425: \"9633316a-2503-470c-b41a-4ba8104fdcd1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9015352
+        "gn:id":9015352,
+        "ovtr:id":"9633316a-2503-470c-b41a-4ba8104fdcd1"
     },
     "wof:country":"ID",
     "wof:geomhash":"08eb55fc4be1e94ab97d0fed3aec083c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Landau Kampai",
     "wof:parent_id":102073399,
     "wof:placetype":"locality",

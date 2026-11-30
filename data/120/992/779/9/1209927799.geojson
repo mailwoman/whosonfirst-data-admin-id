@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065185295896: \"d050f69c-2eb2-419b-b776-4a32ef65ec3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729826
+        "gn:id":6729826,
+        "ovtr:id":"d050f69c-2eb2-419b-b776-4a32ef65ec3b"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee07efc5ccec3b20f5da1966d349cbaa",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cotbada-baroh",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

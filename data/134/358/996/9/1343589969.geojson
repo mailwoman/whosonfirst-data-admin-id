@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538400376350: \"046379aa-9adf-476c-9927-3d47b290259a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637297
+        "gn:id":1637297,
+        "ovtr:id":"046379aa-9adf-476c-9927-3d47b290259a"
     },
     "wof:country":"ID",
     "wof:geomhash":"8da386d29a36133b2b9fa74b59e34d2b",
@@ -66,7 +73,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634675,
+    "wof:lastmodified":1796066469,
     "wof:name":"Long Pelirang",
     "wof:parent_id":102073283,
     "wof:placetype":"locality",

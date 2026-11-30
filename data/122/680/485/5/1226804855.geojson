@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300095489385: \"bf297cef-7687-4894-a120-9f30f5659c59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104177
+        "gn:id":7104177,
+        "ovtr:id":"bf297cef-7687-4894-a120-9f30f5659c59"
     },
     "wof:country":"ID",
     "wof:geomhash":"9d72db52f4f58709732866daa3931c14",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotoalam",
     "wof:parent_id":102073501,
     "wof:placetype":"locality",

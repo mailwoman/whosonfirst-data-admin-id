@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167731678099: \"6cff8c67-db70-4a9f-9ec9-d343a643e563\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615024
+        "gn:id":8615024,
+        "ovtr:id":"6cff8c67-db70-4a9f-9ec9-d343a643e563"
     },
     "wof:country":"ID",
     "wof:geomhash":"03bc19f4521546a3f285ca15dbb494f5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pintulangit Jae",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

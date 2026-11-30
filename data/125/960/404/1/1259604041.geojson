@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832311286972: \"2b9aed2c-046c-4c60-b4aa-3d460afdcef4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562858
+        "gn:id":6562858,
+        "ovtr:id":"2b9aed2c-046c-4c60-b4aa-3d460afdcef4"
     },
     "wof:country":"ID",
     "wof:geomhash":"86fbb809f64b9e4ad54f12c82e29db38",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sigeblug",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

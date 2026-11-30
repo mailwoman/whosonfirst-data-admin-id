@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390464585425: \"59faaa92-3287-45bf-8fa5-2edac7cfa07a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718704
+        "gn:id":6718704,
+        "ovtr:id":"59faaa92-3287-45bf-8fa5-2edac7cfa07a"
     },
     "wof:country":"ID",
     "wof:geomhash":"8089aa6d88545de3259841ab2972598b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ietare Dua",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

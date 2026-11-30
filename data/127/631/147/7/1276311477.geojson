@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722534317200: \"819684b1-3807-4be2-8086-292ba80e2aaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2011386
+        "gn:id":2011386,
+        "ovtr:id":"819684b1-3807-4be2-8086-292ba80e2aaa"
     },
     "wof:country":"ID",
     "wof:geomhash":"98e4992b5064300335a98aa75a58c067",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nglengkong",
     "wof:parent_id":102073469,
     "wof:placetype":"locality",

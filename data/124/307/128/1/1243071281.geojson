@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876773928086: \"fbb49d29-c6b7-46a3-99c6-518361729d76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728213
+        "gn:id":6728213,
+        "ovtr:id":"fbb49d29-c6b7-46a3-99c6-518361729d76"
     },
     "wof:country":"ID",
     "wof:geomhash":"19d8c6af579b3d1ea72b93139c91600f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Ketapang",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

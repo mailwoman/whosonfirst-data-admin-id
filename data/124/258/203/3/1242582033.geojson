@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434715069155: \"34bc70e4-7a77-4a34-80d0-38515d1bce22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454007
+        "gn:id":8454007,
+        "ovtr:id":"34bc70e4-7a77-4a34-80d0-38515d1bce22"
     },
     "wof:country":"ID",
     "wof:geomhash":"b74d9e3d6371d1edb5785af3f477ae92",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondoktinggi",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573984182689: \"e65fb78e-0438-4aed-a419-f896afed150b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7378603
+        "gn:id":7378603,
+        "ovtr:id":"e65fb78e-0438-4aed-a419-f896afed150b"
     },
     "wof:country":"ID",
     "wof:geomhash":"ac6264db5ce04c4d785b3929aba77731",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokrutung",
     "wof:parent_id":102073045,
     "wof:placetype":"locality",

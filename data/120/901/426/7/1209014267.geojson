@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790580085211: \"a2a2b9a5-5c50-4216-89d7-aa18a46a5183\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640320
+        "gn:id":1640320,
+        "ovtr:id":"a2a2b9a5-5c50-4216-89d7-aa18a46a5183"
     },
     "wof:country":"ID",
     "wof:geomhash":"b769d0a0ea06a184114eb2ba1a874504",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kenipan",
     "wof:parent_id":102073055,
     "wof:placetype":"locality",

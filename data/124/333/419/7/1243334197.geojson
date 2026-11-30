@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113516922490: \"98825003-393a-4269-ab26-822a915aaf9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8641957
+        "gn:id":8641957,
+        "ovtr:id":"98825003-393a-4269-ab26-822a915aaf9c"
     },
     "wof:country":"ID",
     "wof:geomhash":"2e53595e87ffa0c139e21bc2a31cdc1a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarabadakulu",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

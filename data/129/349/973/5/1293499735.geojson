@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602275024876: \"b53af10b-8a8d-41ac-a863-664c5e3afa3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8422604
+        "gn:id":8422604,
+        "ovtr:id":"b53af10b-8a8d-41ac-a863-664c5e3afa3a"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd53926c276c1c37cd31bd714c7d42c1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prapat Kelod",
     "wof:parent_id":102072703,
     "wof:placetype":"locality",

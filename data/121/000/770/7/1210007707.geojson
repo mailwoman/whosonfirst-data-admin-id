@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082653507414: \"ca321d41-7038-49b2-9ad5-acd79866f3ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737546
+        "gn:id":6737546,
+        "ovtr:id":"ca321d41-7038-49b2-9ad5-acd79866f3ff"
     },
     "wof:country":"ID",
     "wof:geomhash":"9135d8c3957b3e0d9c0893f83f9d5ebe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambongan Lor",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

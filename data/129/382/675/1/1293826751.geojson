@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322214821064: \"c9bcea23-23fc-4e7b-9d6e-d4bbefa12a32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1975546
+        "gn:id":1975546,
+        "ovtr:id":"c9bcea23-23fc-4e7b-9d6e-d4bbefa12a32"
     },
     "wof:country":"ID",
     "wof:geomhash":"45c05e44612e876d71944f02b0f44e3a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waempubbu",
     "wof:parent_id":102073433,
     "wof:placetype":"locality",

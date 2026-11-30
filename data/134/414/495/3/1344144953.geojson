@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925878108145: \"a3aa2aa7-7bcd-4b00-86cc-945c331fa056\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8430964
+        "gn:id":8430964,
+        "ovtr:id":"a3aa2aa7-7bcd-4b00-86cc-945c331fa056"
     },
     "wof:country":"ID",
     "wof:geomhash":"383b6b24bca60502d0dbac154024c8ba",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Engkanyar",
     "wof:parent_id":102073335,
     "wof:placetype":"locality",

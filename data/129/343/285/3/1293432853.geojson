@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981544795114: \"82743658-492b-41a4-86bf-5901b4e89ae7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8573709
+        "gn:id":8573709,
+        "ovtr:id":"82743658-492b-41a4-86bf-5901b4e89ae7"
     },
     "wof:country":"ID",
     "wof:geomhash":"1f9d20c3f3555343a91cbe7a6de5f775",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangreba",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

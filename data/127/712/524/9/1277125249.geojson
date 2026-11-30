@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357161535758: \"94e4019d-35fc-446e-ae55-c979344f460b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6767849
+        "gn:id":6767849,
+        "ovtr:id":"94e4019d-35fc-446e-ae55-c979344f460b"
     },
     "wof:country":"ID",
     "wof:geomhash":"26609f7cc9b377c396faf6b22e700c1a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gempol Wetan",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

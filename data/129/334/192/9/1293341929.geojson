@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602275341529: \"221e8f6e-2c69-4c16-b5ab-86da12dd2f1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724590
+        "gn:id":6724590,
+        "ovtr:id":"221e8f6e-2c69-4c16-b5ab-86da12dd2f1f"
     },
     "wof:country":"ID",
     "wof:geomhash":"882b8f47bdf1facfdcf43ebe7e3b7260",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangmutung",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

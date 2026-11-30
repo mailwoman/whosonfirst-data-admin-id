@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095293182833: \"129f8910-94af-493c-84f7-35d0670534f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1959747
+        "gn:id":1959747,
+        "ovtr:id":"129f8910-94af-493c-84f7-35d0670534f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"c6203fdc0bb4624956cf534b6703e516",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelapian",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

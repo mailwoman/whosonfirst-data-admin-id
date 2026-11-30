@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894959760682: \"5c7a5f1f-d3d9-44d6-bad9-0dae8670dd12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640610
+        "gn:id":8640610,
+        "ovtr:id":"5c7a5f1f-d3d9-44d6-bad9-0dae8670dd12"
     },
     "wof:country":"ID",
     "wof:geomhash":"f1638e8f431994b72e09efad59a34027",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakuaji",
     "wof:parent_id":102073285,
     "wof:placetype":"locality",

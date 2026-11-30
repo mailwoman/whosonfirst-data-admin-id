@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609025664884: \"3c320b46-0b69-4cd2-8c6d-7dfc03a00335\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8562722
+        "gn:id":8562722,
+        "ovtr:id":"3c320b46-0b69-4cd2-8c6d-7dfc03a00335"
     },
     "wof:country":"ID",
     "wof:geomhash":"91a716ca58b4ef67f2b0610bb58077c5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaukijang",
     "wof:parent_id":1108796919,
     "wof:placetype":"locality",

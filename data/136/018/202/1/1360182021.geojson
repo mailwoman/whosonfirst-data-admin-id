@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934436628846: \"27525eb9-6f60-4b0d-bf63-883faa66d0f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8389726
+        "gn:id":8389726,
+        "ovtr:id":"27525eb9-6f60-4b0d-bf63-883faa66d0f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"59d4dcaa6a52aa39d9c3c97e7342bba7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lembungpaseser",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

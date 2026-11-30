@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010057398413: \"37e8d9fd-4574-43db-907b-d32d305abf0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712036
+        "gn:id":6712036,
+        "ovtr:id":"37e8d9fd-4574-43db-907b-d32d305abf0b"
     },
     "wof:country":"ID",
     "wof:geomhash":"f3d4094c9a0b8bdd6fe1a9ff031724ad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aluerongan",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001175605857: \"28c63856-7791-4b45-8b85-c73e0778fc81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725901
+        "gn:id":6725901,
+        "ovtr:id":"28c63856-7791-4b45-8b85-c73e0778fc81"
     },
     "wof:country":"ID",
     "wof:geomhash":"e9a4637e04d411746013881622f46d88",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sei Piring",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

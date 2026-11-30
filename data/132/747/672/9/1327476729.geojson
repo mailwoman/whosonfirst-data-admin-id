@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527077420507: \"f6d29fb3-c84e-4f88-9ec8-877e719a7631\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8578762
+        "gn:id":8578762,
+        "ovtr:id":"f6d29fb3-c84e-4f88-9ec8-877e719a7631"
     },
     "wof:country":"ID",
     "wof:geomhash":"3927c6cd5d81f6af7f6b7c728a0ad746",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungmelayu",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

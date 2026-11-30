@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335139878201: \"6554ee3a-b449-4bce-a4c1-eac4a38477d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8531549
+        "gn:id":8531549,
+        "ovtr:id":"6554ee3a-b449-4bce-a4c1-eac4a38477d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"503f3a714401f94bb3aa5db1c9ba7517",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamuntih",
     "wof:parent_id":102073097,
     "wof:placetype":"locality",

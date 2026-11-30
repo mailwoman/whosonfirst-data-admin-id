@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827502076142: \"7e06dd70-513f-45e3-b830-201b0bacefe3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714694
+        "gn:id":6714694,
+        "ovtr:id":"7e06dd70-513f-45e3-b830-201b0bacefe3"
     },
     "wof:country":"ID",
     "wof:geomhash":"f758bcf50914746210629835234551ee",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapai Baro",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

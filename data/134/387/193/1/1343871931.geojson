@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730034653725: \"3908049c-ce51-4b5c-81a1-9b93ac281502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721174
+        "gn:id":6721174,
+        "ovtr:id":"3908049c-ce51-4b5c-81a1-9b93ac281502"
     },
     "wof:country":"ID",
     "wof:geomhash":"fae2c809370f7163bb1d818fae54e2c6",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Jurumudi",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

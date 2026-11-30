@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499238765085: \"034c5176-6821-4b6e-a8da-1bca2c91285d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410709
+        "gn:id":6410709,
+        "ovtr:id":"034c5176-6821-4b6e-a8da-1bca2c91285d"
     },
     "wof:country":"ID",
     "wof:geomhash":"ae6ede30d07ae24b3bc23f520e34cb2a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barankauman",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

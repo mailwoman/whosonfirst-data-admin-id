@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116497052078: \"9d34bc40-35d6-4637-b772-1e76fabe4021\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715418
+        "gn:id":6715418,
+        "ovtr:id":"9d34bc40-35d6-4637-b772-1e76fabe4021"
     },
     "wof:country":"ID",
     "wof:geomhash":"5d9a7a875bb61c598a1e389aa160a3d1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambungsialangtengah",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

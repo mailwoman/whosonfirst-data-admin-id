@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285005713517: \"c96b57d7-4ebb-4956-bb45-5e212901f57d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718482
+        "gn:id":6718482,
+        "ovtr:id":"c96b57d7-4ebb-4956-bb45-5e212901f57d"
     },
     "wof:country":"ID",
     "wof:geomhash":"4a155dc887e41c518250d9720d9d0cde",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Raya Blangsalet",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931851334957: \"18b77d5c-9dbb-4e46-87c5-14f8dd55c5d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963546
+        "gn:id":1963546,
+        "ovtr:id":"18b77d5c-9dbb-4e46-87c5-14f8dd55c5d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"866dc18438778c1cb9788a4bedd7a423",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalisalak",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

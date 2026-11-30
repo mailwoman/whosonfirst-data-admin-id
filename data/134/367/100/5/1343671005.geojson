@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588003239642: \"4d53f0af-6da9-4a35-bca7-009626a54799\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714626
+        "gn:id":6714626,
+        "ovtr:id":"4d53f0af-6da9-4a35-bca7-009626a54799"
     },
     "wof:country":"ID",
     "wof:geomhash":"197f2e31af9e1d66c32b3741f78ac91b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukit Teumpeun",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

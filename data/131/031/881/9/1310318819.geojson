@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275140415965: \"ac2f1618-b310-4efa-af30-c5866438406e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704770
+        "gn:id":6704770,
+        "ovtr:id":"ac2f1618-b310-4efa-af30-c5866438406e"
     },
     "wof:country":"ID",
     "wof:geomhash":"38c29a2b16d90c4fc7b376fed51b5793",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinang Rugup",
     "wof:parent_id":102072659,
     "wof:placetype":"locality",

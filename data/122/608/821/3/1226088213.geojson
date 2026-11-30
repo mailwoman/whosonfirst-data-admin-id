@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628397698776: \"71376266-69b1-49bf-86a2-8da3fd98116a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1642749
+        "gn:id":1642749,
+        "ovtr:id":"71376266-69b1-49bf-86a2-8da3fd98116a"
     },
     "wof:country":"ID",
     "wof:geomhash":"93ded521896f2b894ea72e48354d8940",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salembaranjati",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

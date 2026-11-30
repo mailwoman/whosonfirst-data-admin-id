@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376192642216: \"515a9857-dcba-42b6-9a8b-fd019a1dcac9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736341
+        "gn:id":6736341,
+        "ovtr:id":"515a9857-dcba-42b6-9a8b-fd019a1dcac9"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4d47cee80a5d06af62be7d9c89b5b24",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panyambeang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

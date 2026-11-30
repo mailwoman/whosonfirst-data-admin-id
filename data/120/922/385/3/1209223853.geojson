@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436490159916: \"97f016b4-3cf9-4424-8fbb-c1f5be6bf891\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718458
+        "gn:id":6718458,
+        "ovtr:id":"97f016b4-3cf9-4424-8fbb-c1f5be6bf891"
     },
     "wof:country":"ID",
     "wof:geomhash":"41c6514cf336929477b9c94af19d7740",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arongan Lise",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

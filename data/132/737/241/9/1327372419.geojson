@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853270219759: \"a5312e89-69d0-4b16-9945-18f17551207c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733501
+        "gn:id":6733501,
+        "ovtr:id":"a5312e89-69d0-4b16-9945-18f17551207c"
     },
     "wof:country":"ID",
     "wof:geomhash":"dc5122217b23a16993dccde98379b430",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangintungan",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

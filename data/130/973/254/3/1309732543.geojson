@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620638030288: \"09e74947-cb85-475d-8dff-e0b75bcc125c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562951
+        "gn:id":6562951,
+        "ovtr:id":"09e74947-cb85-475d-8dff-e0b75bcc125c"
     },
     "wof:country":"ID",
     "wof:geomhash":"c9f748454d01a1e5e7068b065495ff95",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidanayan",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

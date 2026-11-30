@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838694664229: \"4dc81e98-2f01-419d-aa60-65730b217680\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715452
+        "gn:id":6715452,
+        "ovtr:id":"4dc81e98-2f01-419d-aa60-65730b217680"
     },
     "wof:country":"ID",
     "wof:geomhash":"d4a4686355aa3369a19d597a1f7b534d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiperiok",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473124507628: \"b02c04d4-6524-4c6f-8388-cb5fcdc00d3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085366
+        "gn:id":7085366,
+        "ovtr:id":"b02c04d4-6524-4c6f-8388-cb5fcdc00d3a"
     },
     "wof:country":"ID",
     "wof:geomhash":"1573ecc8d71e79b721c299ffce5a971f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lendangdode",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

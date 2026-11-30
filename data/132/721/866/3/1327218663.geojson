@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690664870235: \"b77c60c6-273a-4d66-9e07-0ed8e14d25d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1958040
+        "gn:id":1958040,
+        "ovtr:id":"b77c60c6-273a-4d66-9e07-0ed8e14d25d1"
     },
     "wof:country":"ID",
     "wof:geomhash":"73f548cc6e532bf9c9e009f76c71469d",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selasaan",
     "wof:parent_id":102072593,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099201078662: \"032aa8f4-2c26-4fbf-84bc-0e87f702b4ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7609072
+        "gn:id":7609072,
+        "ovtr:id":"032aa8f4-2c26-4fbf-84bc-0e87f702b4ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"143109b28a9b7b05d987ae357d571a4b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salualla",
     "wof:parent_id":102072845,
     "wof:placetype":"locality",

@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394321525438: \"b84ee33b-0517-4d21-bc2f-3c975e67de13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634471
+        "gn:id":1634471,
+        "ovtr:id":"b84ee33b-0517-4d21-bc2f-3c975e67de13"
     },
     "wof:country":"ID",
     "wof:geomhash":"6e32acfe6ac73f11a282d63f5035c5a1",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanga Kelawae",
     "wof:parent_id":102073057,
     "wof:placetype":"locality",

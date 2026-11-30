@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087829531422: \"fe6a1a90-bd22-4c75-b6c9-6b9b886e7d90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623617
+        "gn:id":1623617,
+        "ovtr:id":"fe6a1a90-bd22-4c75-b6c9-6b9b886e7d90"
     },
     "wof:country":"ID",
     "wof:geomhash":"43a7e96fa5dc78d21ff3093847d26593",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Todowongi",
     "wof:parent_id":102073457,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787597754579: \"185a00d7-2abb-40d8-b9ae-7281497d3722\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711864
+        "gn:id":6711864,
+        "ovtr:id":"185a00d7-2abb-40d8-b9ae-7281497d3722"
     },
     "wof:country":"ID",
     "wof:geomhash":"0fa4437c3d824c5ad29f5b37feff25fd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seumatang Muda Itam",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

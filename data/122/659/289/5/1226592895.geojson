@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220033897797: \"963a140d-d1a2-4db2-9e66-3176e7e5d1cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8363716
+        "gn:id":8363716,
+        "ovtr:id":"963a140d-d1a2-4db2-9e66-3176e7e5d1cf"
     },
     "wof:country":"ID",
     "wof:geomhash":"478fbeb07e027a5810f1790790d48d71",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nusatunggal",
     "wof:parent_id":102073443,
     "wof:placetype":"locality",

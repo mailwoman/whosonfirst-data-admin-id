@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159825608013: \"2ce9d7f7-4230-4481-beaa-5cb2becdae6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6565657
+        "gn:id":6565657,
+        "ovtr:id":"2ce9d7f7-4230-4481-beaa-5cb2becdae6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"906330e926c3761c7687f10f9f133cbc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokogelap",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

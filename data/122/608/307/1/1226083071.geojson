@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707337363515: \"65e8ab18-23b5-4f35-af96-5cfc14024b47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7764779
+        "gn:id":7764779,
+        "ovtr:id":"65e8ab18-23b5-4f35-af96-5cfc14024b47"
     },
     "wof:country":"ID",
     "wof:geomhash":"3949246ec28b5ad779c334ae75cc22eb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuseupan",
     "wof:parent_id":102073053,
     "wof:placetype":"locality",

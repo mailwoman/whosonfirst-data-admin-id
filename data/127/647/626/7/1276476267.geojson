@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670390728586: \"1679b1bc-a6c4-4922-931c-ddaca95adb75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640704
+        "gn:id":8640704,
+        "ovtr:id":"1679b1bc-a6c4-4922-931c-ddaca95adb75"
     },
     "wof:country":"ID",
     "wof:geomhash":"7b8d3d2fb03ab713f5e2c0af3d3abef3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungpaku",
     "wof:parent_id":102072953,
     "wof:placetype":"locality",

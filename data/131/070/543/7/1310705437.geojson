@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960761751753: \"c0f6aa20-0e47-4e71-8562-38a916435806\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718422
+        "gn:id":6718422,
+        "ovtr:id":"c0f6aa20-0e47-4e71-8562-38a916435806"
     },
     "wof:country":"ID",
     "wof:geomhash":"c867b8a8978eccf5d2b13d3f280e8317",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Sijuk Timur",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

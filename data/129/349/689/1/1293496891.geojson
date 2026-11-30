@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739237371382: \"748ebb0a-0f28-42ea-a6ab-dc40c7347a2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700650
+        "gn:id":6700650,
+        "ovtr:id":"748ebb0a-0f28-42ea-a6ab-dc40c7347a2e"
     },
     "wof:country":"ID",
     "wof:geomhash":"817686bf66cbb7f390b924b5e27c82c7",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Molung",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

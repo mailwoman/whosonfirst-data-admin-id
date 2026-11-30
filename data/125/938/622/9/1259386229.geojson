@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524330448652: \"819f5d0c-5a7d-4b29-88a4-7c75c4174faf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714608
+        "gn:id":6714608,
+        "ovtr:id":"819f5d0c-5a7d-4b29-88a4-7c75c4174faf"
     },
     "wof:country":"ID",
     "wof:geomhash":"912d8808673225c2d43f8160900f95f0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Uyok",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

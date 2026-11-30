@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377098114254: \"6965b2dd-0550-4eec-aec9-3847dc746368\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611489
+        "gn:id":8611489,
+        "ovtr:id":"6965b2dd-0550-4eec-aec9-3847dc746368"
     },
     "wof:country":"ID",
     "wof:geomhash":"d4518e1fc5f00e242c6c2a62033df6ab",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungmarulak",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188427847687: \"e6703ea1-5c4b-40ad-9aa4-e56c62c49456\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704974
+        "gn:id":6704974,
+        "ovtr:id":"e6703ea1-5c4b-40ad-9aa4-e56c62c49456"
     },
     "wof:country":"ID",
     "wof:geomhash":"daf868d8c230a4d45145986776166382",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krueng Tho",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414862976439: \"f269af21-d142-4f54-9c92-f28e0db5d820\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646742
+        "gn:id":8646742,
+        "ovtr:id":"f269af21-d142-4f54-9c92-f28e0db5d820"
     },
     "wof:country":"ID",
     "wof:geomhash":"53a2f6cacfe0f20e78297351eaaa666c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Randaempas",
     "wof:parent_id":102072993,
     "wof:placetype":"locality",

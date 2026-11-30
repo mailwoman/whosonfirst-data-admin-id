@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035146351999: \"3213d749-ab9d-4502-bb56-9d9cccebac21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734304
+        "gn:id":6734304,
+        "ovtr:id":"3213d749-ab9d-4502-bb56-9d9cccebac21"
     },
     "wof:country":"ID",
     "wof:geomhash":"55cb92715e7d6fd4c4bb2603a3edb024",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biringromang",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

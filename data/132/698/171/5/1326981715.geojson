@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302168053273: \"d4fe4c32-c445-4c72-ae9b-1de79a5db40a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722571
+        "gn:id":6722571,
+        "ovtr:id":"d4fe4c32-c445-4c72-ae9b-1de79a5db40a"
     },
     "wof:country":"ID",
     "wof:geomhash":"1f9f46fca3e1fbc3aa0a59618b727d47",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungmelayu",
     "wof:parent_id":1108796917,
     "wof:placetype":"locality",

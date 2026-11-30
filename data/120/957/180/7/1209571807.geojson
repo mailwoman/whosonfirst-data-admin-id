@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356906104719: \"c1ca0a6d-5d78-4f08-9336-081dedcba7f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6974040
+        "gn:id":6974040,
+        "ovtr:id":"c1ca0a6d-5d78-4f08-9336-081dedcba7f3"
     },
     "wof:country":"ID",
     "wof:geomhash":"ff350c45bbc47932fd851526e0815aa4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liabuku",
     "wof:parent_id":102072977,
     "wof:placetype":"locality",

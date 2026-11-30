@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440979630976: \"63a747df-9743-4ff9-ab84-c3c0915a4093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704444
+        "gn:id":6704444,
+        "ovtr:id":"63a747df-9743-4ff9-ab84-c3c0915a4093"
     },
     "wof:country":"ID",
     "wof:geomhash":"f47286c395b2161be635871577d8767e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Jawa",
     "wof:parent_id":102072659,
     "wof:placetype":"locality",

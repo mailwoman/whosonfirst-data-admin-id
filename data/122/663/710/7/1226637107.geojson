@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643431970627: \"4cb391a1-c6c6-49d3-8071-95e7360ea4e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6752266
+        "gn:id":6752266,
+        "ovtr:id":"4cb391a1-c6c6-49d3-8071-95e7360ea4e2"
     },
     "wof:country":"ID",
     "wof:geomhash":"6fc66cd92bcadabf2aa10ce3d3b17f74",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karanggawang",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

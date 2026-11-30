@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039540173553: \"6080409a-31af-4f8b-98b5-c0a2fa4e49b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8072358
+        "gn:id":8072358,
+        "ovtr:id":"6080409a-31af-4f8b-98b5-c0a2fa4e49b8"
     },
     "wof:country":"ID",
     "wof:geomhash":"3f770be7701623ca99386ff1f98a5a6c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burayut Hilir",
     "wof:parent_id":102072819,
     "wof:placetype":"locality",

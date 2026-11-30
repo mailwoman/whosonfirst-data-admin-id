@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061659492399: \"34480e09-3c24-4bb3-a648-13033f7352e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623159
+        "gn:id":1623159,
+        "ovtr:id":"34480e09-3c24-4bb3-a648-13033f7352e4"
     },
     "wof:country":"ID",
     "wof:geomhash":"125b9757067860c90386016920bc824e",
@@ -58,7 +65,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuetue",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

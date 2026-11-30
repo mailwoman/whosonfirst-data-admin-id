@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025680917749: \"b21dd03b-4e60-4a5b-b290-bc081653a3a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712383
+        "gn:id":6712383,
+        "ovtr:id":"b21dd03b-4e60-4a5b-b290-bc081653a3a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"5460f9a09095cd22de9fd8186ceb1fed",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Tho",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837650212595: \"6e331fd2-3086-43ac-8a5c-8ca8554adb5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8637072
+        "gn:id":8637072,
+        "ovtr:id":"6e331fd2-3086-43ac-8a5c-8ca8554adb5d"
     },
     "wof:country":"ID",
     "wof:geomhash":"9a17024a627e167b719e2facd78e814f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upadatu",
     "wof:parent_id":102072711,
     "wof:placetype":"locality",

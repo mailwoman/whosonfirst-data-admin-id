@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550356057119: \"e1af7d20-cf6d-43c8-9aef-13044f43bbee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630513
+        "gn:id":1630513,
+        "ovtr:id":"e1af7d20-cf6d-43c8-9aef-13044f43bbee"
     },
     "wof:country":"ID",
     "wof:geomhash":"690cd864764fefbcf1594cfa6d9dce44",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaupanggung",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

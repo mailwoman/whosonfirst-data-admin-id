@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682395159442: \"60102b6b-556c-4e11-856d-7c7542ee233e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6753798
+        "gn:id":6753798,
+        "ovtr:id":"60102b6b-556c-4e11-856d-7c7542ee233e"
     },
     "wof:country":"ID",
     "wof:geomhash":"1f65e110cd234cf165083087bd9491d4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondokdatar",
     "wof:parent_id":102072949,
     "wof:placetype":"locality",

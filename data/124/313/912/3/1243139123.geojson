@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868379385066: \"34eed12f-618a-4e1e-b043-4366a18d355a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710457
+        "gn:id":6710457,
+        "ovtr:id":"34eed12f-618a-4e1e-b043-4366a18d355a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3af69769874e825d6a64f57c97b257a7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belintang",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770588223202: \"99a5c3cc-364f-4f6e-b4b4-2393f8e9fc27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2011552
+        "gn:id":2011552,
+        "ovtr:id":"99a5c3cc-364f-4f6e-b4b4-2393f8e9fc27"
     },
     "wof:country":"ID",
     "wof:geomhash":"1bf7ade63f731f00ea88ed01e0e17690",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangunsuparnan",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

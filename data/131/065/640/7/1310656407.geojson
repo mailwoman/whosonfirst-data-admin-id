@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313559632784: \"0eb5c57e-0832-40b9-a3a0-82a2f018f2fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7102755
+        "gn:id":7102755,
+        "ovtr:id":"0eb5c57e-0832-40b9-a3a0-82a2f018f2fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"850f46ff283fb384b296d96d5f13d127",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Airkijang",
     "wof:parent_id":102072691,
     "wof:placetype":"locality",

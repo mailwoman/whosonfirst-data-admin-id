@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111784278965: \"71b8dbb8-24b1-46f3-af9d-5d25b2b03348\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8430907
+        "gn:id":8430907,
+        "ovtr:id":"71b8dbb8-24b1-46f3-af9d-5d25b2b03348"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee54d6358adfe8e666bfe53a4ddb9549",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bebunting",
     "wof:parent_id":102073335,
     "wof:placetype":"locality",

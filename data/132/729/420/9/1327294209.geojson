@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823078697441: \"6a2c7616-86b8-4782-91f7-c6ac40c79690\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6397387
+        "gn:id":6397387,
+        "ovtr:id":"6a2c7616-86b8-4782-91f7-c6ac40c79690"
     },
     "wof:country":"ID",
     "wof:geomhash":"ec05f8905c2e17ad8ab4523577e1ca63",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babakanjawa",
     "wof:parent_id":102073515,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572079055394: \"92046df1-2f25-49f5-837a-8f99cded7c9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6261662
+        "gn:id":6261662,
+        "ovtr:id":"92046df1-2f25-49f5-837a-8f99cded7c9d"
     },
     "wof:country":"ID",
     "wof:geomhash":"7015dbcb48aebb51a9844107dfd4514a",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gamblok",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

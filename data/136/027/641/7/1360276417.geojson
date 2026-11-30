@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478112748336: \"a5fc778b-4912-4007-a024-93628e0969c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732496
+        "gn:id":6732496,
+        "ovtr:id":"a5fc778b-4912-4007-a024-93628e0969c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"6894b6301e5fed339d73cc3147a1cbd9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binangun Kidul",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

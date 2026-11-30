@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521023558478: \"cc9d28e3-79a5-4699-aa40-3e7a8843cd8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703962
+        "gn:id":6703962,
+        "ovtr:id":"cc9d28e3-79a5-4699-aa40-3e7a8843cd8c"
     },
     "wof:country":"ID",
     "wof:geomhash":"23510e1c9ca730d9221db738eebb383b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gampong Raya Dagang",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

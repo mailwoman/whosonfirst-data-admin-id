@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463034113350: \"74e47e02-156b-4d21-9e45-993604b23df5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2008529
+        "gn:id":2008529,
+        "ovtr:id":"74e47e02-156b-4d21-9e45-993604b23df5"
     },
     "wof:country":"ID",
     "wof:geomhash":"be124a0d483e09e5c9ea34da9886f5c7",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jebugan",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

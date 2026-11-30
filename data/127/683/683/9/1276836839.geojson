@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183885356311: \"ec5c9058-9032-4550-90ad-d84c9ac01409\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706055
+        "gn:id":6706055,
+        "ovtr:id":"ec5c9058-9032-4550-90ad-d84c9ac01409"
     },
     "wof:country":"ID",
     "wof:geomhash":"66506ca34533f5d950f16ff22bb1ab97",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narigunung Satu",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

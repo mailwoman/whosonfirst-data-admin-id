@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766538481497: \"a1d18a02-bdbe-44bd-a32a-21b56236e843\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705678
+        "gn:id":6705678,
+        "ovtr:id":"a1d18a02-bdbe-44bd-a32a-21b56236e843"
     },
     "wof:country":"ID",
     "wof:geomhash":"819f21505ebb44e11d8505c3c8d294f6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujong Pasi",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

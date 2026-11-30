@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497782325384: \"f89f7b42-15c7-4ae6-81c3-6acceba94881\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863128
+        "gn:id":7863128,
+        "ovtr:id":"f89f7b42-15c7-4ae6-81c3-6acceba94881"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd7dd743d2593b64a7c9bc3d92cb3515",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidomulyo",
     "wof:parent_id":102073429,
     "wof:placetype":"locality",

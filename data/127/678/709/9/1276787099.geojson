@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139569427445: \"79e197ae-98d1-4ab0-a91e-0e696b650c56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6762929
+        "gn:id":6762929,
+        "ovtr:id":"79e197ae-98d1-4ab0-a91e-0e696b650c56"
     },
     "wof:country":"ID",
     "wof:geomhash":"7b8a874bfe14f035d6135d2f55f481f5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pesangrahan",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

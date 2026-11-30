@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101014069599: \"336ec297-f576-4bd0-bcf5-276dd4f9a834\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710603
+        "gn:id":6710603,
+        "ovtr:id":"336ec297-f576-4bd0-bcf5-276dd4f9a834"
     },
     "wof:country":"ID",
     "wof:geomhash":"5adc6db3555e9e575654f32fa7e44b4c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buluh Kumpul",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

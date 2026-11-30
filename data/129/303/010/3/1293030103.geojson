@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923652048631: \"10b2d1a1-8a1c-4a5b-9e48-e2071e22a31b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8613400
+        "gn:id":8613400,
+        "ovtr:id":"10b2d1a1-8a1c-4a5b-9e48-e2071e22a31b"
     },
     "wof:country":"ID",
     "wof:geomhash":"e75d6f7a7f56efb311a53a66e6949645",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batulidung",
     "wof:parent_id":102073283,
     "wof:placetype":"locality",

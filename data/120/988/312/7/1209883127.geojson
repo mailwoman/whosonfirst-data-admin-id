@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196611705937: \"ee8ddb36-bc66-4380-95d8-beafdd2ae416\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725842
+        "gn:id":6725842,
+        "ovtr:id":"ee8ddb36-bc66-4380-95d8-beafdd2ae416"
     },
     "wof:country":"ID",
     "wof:geomhash":"94997864aca07e74d9d9fd5b5b1aa250",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tigajumpa",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

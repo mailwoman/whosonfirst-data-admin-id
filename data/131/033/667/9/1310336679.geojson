@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910624133526: \"4de5a3ad-2dcb-4c2d-a23c-5676e643761c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467227
+        "gn:id":8467227,
+        "ovtr:id":"4de5a3ad-2dcb-4c2d-a23c-5676e643761c"
     },
     "wof:country":"ID",
     "wof:geomhash":"d6fe12402de1acd0ceac71035cba9838",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lembansigatal",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

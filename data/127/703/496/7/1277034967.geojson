@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940972951190: \"dc7d6230-24a6-4d06-b269-8f31e032f761\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6396832
+        "gn:id":6396832,
+        "ovtr:id":"dc7d6230-24a6-4d06-b269-8f31e032f761"
     },
     "wof:country":"ID",
     "wof:geomhash":"3454cbacac5a78c7ffb9680eec9156c2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabarepan",
     "wof:parent_id":102073505,
     "wof:placetype":"locality",

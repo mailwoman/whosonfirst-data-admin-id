@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369288829351: \"c0a7d537-d0b5-4c2b-be99-7696f34b8b92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963499
+        "gn:id":1963499,
+        "ovtr:id":"c0a7d537-d0b5-4c2b-be99-7696f34b8b92"
     },
     "wof:country":"ID",
     "wof:geomhash":"8fa08bb072d934f968168f9be88c6dbc",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rawabuaya",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

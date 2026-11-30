@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300190611260: \"de48f851-aec1-4fec-8cbd-6fd557706b52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623026
+        "gn:id":1623026,
+        "ovtr:id":"de48f851-aec1-4fec-8cbd-6fd557706b52"
     },
     "wof:country":"ID",
     "wof:geomhash":"b33f633a71055af9bdfacb10e95797c8",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumbangtuan",
     "wof:parent_id":102073559,
     "wof:placetype":"locality",

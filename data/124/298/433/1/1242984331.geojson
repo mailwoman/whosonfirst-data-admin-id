@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541920245069: \"c813289f-f44a-4326-ac4a-ba4836927999\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714621
+        "gn:id":6714621,
+        "ovtr:id":"c813289f-f44a-4326-ac4a-ba4836927999"
     },
     "wof:country":"ID",
     "wof:geomhash":"255bf6993479ebe838e1f03345f01fcc",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ceumpeudak",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

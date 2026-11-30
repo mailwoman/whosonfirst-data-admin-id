@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884732821432: \"77368d85-0d28-4916-9d98-15f0169bb79a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651182
+        "gn:id":1651182,
+        "ovtr:id":"77368d85-0d28-4916-9d98-15f0169bb79a"
     },
     "wof:country":"ID",
     "wof:geomhash":"48c7dde4672915d70d5367fa01a15f12",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aruibab",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

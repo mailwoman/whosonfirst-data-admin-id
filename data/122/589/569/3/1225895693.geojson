@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197913333708: \"d72e4750-4824-4a33-a20c-4751bd7c4f2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736174
+        "gn:id":6736174,
+        "ovtr:id":"d72e4750-4824-4a33-a20c-4751bd7c4f2d"
     },
     "wof:country":"ID",
     "wof:geomhash":"75de5459bff60ac029717ae7162e045c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baratonto",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

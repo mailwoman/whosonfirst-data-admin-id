@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746617076431: \"c2ecc679-2992-45f3-8fb6-9a43bb985735\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471615
+        "gn:id":8471615,
+        "ovtr:id":"c2ecc679-2992-45f3-8fb6-9a43bb985735"
     },
     "wof:country":"ID",
     "wof:geomhash":"30f87a6cd9595ed1547cee742c74716d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahelok",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

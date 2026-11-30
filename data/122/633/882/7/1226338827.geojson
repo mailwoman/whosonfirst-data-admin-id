@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605277137078: \"f1400cfd-ee74-441b-930e-1ac8afc51a60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142483
+        "gn:id":8142483,
+        "ovtr:id":"f1400cfd-ee74-441b-930e-1ac8afc51a60"
     },
     "wof:country":"ID",
     "wof:geomhash":"4e4a076a278d27f2297a35028b6a412f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungtomo Selatan",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380739478044: \"99ff67bb-2349-4993-97c2-d802520b7f2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651794
+        "gn:id":1651794,
+        "ovtr:id":"99ff67bb-2349-4993-97c2-d802520b7f2a"
     },
     "wof:country":"ID",
     "wof:geomhash":"9382913a5f5f9898111ded04a536dc3d",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Airbelo",
     "wof:parent_id":102073367,
     "wof:placetype":"locality",

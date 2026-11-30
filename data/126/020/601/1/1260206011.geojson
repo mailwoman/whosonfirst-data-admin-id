@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277150631512: \"c6fa3eab-9aef-4240-ba61-e2fc692a404e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467226
+        "gn:id":8467226,
+        "ovtr:id":"c6fa3eab-9aef-4240-ba61-e2fc692a404e"
     },
     "wof:country":"ID",
     "wof:geomhash":"5669135a339d30354513021c65e16701",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangindaran",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

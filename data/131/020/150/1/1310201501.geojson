@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745362321392: \"680d753d-74d7-4906-9578-5bbcab01ba05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1636236
+        "gn:id":1636236,
+        "ovtr:id":"680d753d-74d7-4906-9578-5bbcab01ba05"
     },
     "wof:country":"ID",
     "wof:geomhash":"45db82c9ed1873128e03e2e4b9fb2db7",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manyarrejo",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

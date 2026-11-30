@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152541903901: \"0a2854e8-3ad6-4414-aafe-d0449e772125\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702447
+        "gn:id":6702447,
+        "ovtr:id":"0a2854e8-3ad6-4414-aafe-d0449e772125"
     },
     "wof:country":"ID",
     "wof:geomhash":"7ef58d9dd473b630922479e5ed5e8caf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parupuk",
     "wof:parent_id":1108796975,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286147764822: \"b3f823ec-dce0-4342-8c14-ed87c22b997a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971624
+        "gn:id":1971624,
+        "ovtr:id":"b3f823ec-dce0-4342-8c14-ed87c22b997a"
     },
     "wof:country":"ID",
     "wof:geomhash":"0a6f25b04bd0a1545fe5fd8794d13f55",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangkah Kidul",
     "wof:parent_id":102073553,
     "wof:placetype":"locality",

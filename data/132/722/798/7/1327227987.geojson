@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525410559747: \"ae6395b9-16a7-46be-a706-a5a19957c05a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6565188
+        "gn:id":6565188,
+        "ovtr:id":"ae6395b9-16a7-46be-a706-a5a19957c05a"
     },
     "wof:country":"ID",
     "wof:geomhash":"824a0c63c29149f3cce61c77542c207f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tungtungpait",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

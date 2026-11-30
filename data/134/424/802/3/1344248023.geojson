@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118121909444: \"98cae72e-138f-4077-a441-18686ad0fead\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1973191
+        "gn:id":1973191,
+        "ovtr:id":"98cae72e-138f-4077-a441-18686ad0fead"
     },
     "wof:country":"ID",
     "wof:geomhash":"00ae698932459c95228bc4564c724a44",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungwijil",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

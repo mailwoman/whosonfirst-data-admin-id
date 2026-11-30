@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965297728150: \"c16c162f-da75-4a86-a8ee-d90c420dcc1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716754
+        "gn:id":6716754,
+        "ovtr:id":"c16c162f-da75-4a86-a8ee-d90c420dcc1e"
     },
     "wof:country":"ID",
     "wof:geomhash":"8dccf1156e1fc1c3e5055d010ae4f087",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silakkidir",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

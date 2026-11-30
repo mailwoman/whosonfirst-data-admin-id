@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8078349985000: \"e73a33c3-8040-4f04-a510-2b338e1cc880\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715222
+        "gn:id":6715222,
+        "ovtr:id":"e73a33c3-8040-4f04-a510-2b338e1cc880"
     },
     "wof:country":"ID",
     "wof:geomhash":"f68cc806924c94bfda1d36e04ece7bd4",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutagajah",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

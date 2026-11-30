@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616446071607: \"7d9ea0bc-b8ac-4eee-b117-6aa162618d2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647497
+        "gn:id":8647497,
+        "ovtr:id":"7d9ea0bc-b8ac-4eee-b117-6aa162618d2b"
     },
     "wof:country":"ID",
     "wof:geomhash":"3f5eaa59728740427685c24936c7253d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buntukarau",
     "wof:parent_id":102072829,
     "wof:placetype":"locality",

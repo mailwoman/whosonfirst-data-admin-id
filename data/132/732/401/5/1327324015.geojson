@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630292746001: \"98020e46-32a1-4c65-9420-4d0a8b81b1d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8401782
+        "gn:id":8401782,
+        "ovtr:id":"98020e46-32a1-4c65-9420-4d0a8b81b1d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"93c8a12e6348302f2fa73d5f8ccab70a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungkembar",
     "wof:parent_id":102073223,
     "wof:placetype":"locality",

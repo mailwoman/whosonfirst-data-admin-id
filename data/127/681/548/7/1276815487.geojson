@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539033549140: \"39c825b3-b77f-4e1a-99bc-16e847b08a33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8042943
+        "gn:id":8042943,
+        "ovtr:id":"39c825b3-b77f-4e1a-99bc-16e847b08a33"
     },
     "wof:country":"ID",
     "wof:geomhash":"38fdd5298f8716eae9faaf4af9e4a78c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hukukecil",
     "wof:parent_id":1108796839,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261104907353: \"afacf428-87eb-4c21-a8cc-ef8ea920bc23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6996668
+        "gn:id":6996668,
+        "ovtr:id":"afacf428-87eb-4c21-a8cc-ef8ea920bc23"
     },
     "wof:country":"ID",
     "wof:geomhash":"15a0257e8ca136bb4f3a6a4ccc9dde78",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sundeng",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

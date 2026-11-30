@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284657668339: \"88b20ccc-0e57-4793-8a0a-0da878e1c1ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634420
+        "gn:id":1634420,
+        "ovtr:id":"88b20ccc-0e57-4793-8a0a-0da878e1c1ba"
     },
     "wof:country":"ID",
     "wof:geomhash":"45373efc210e493d708be43184192de5",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangasuruk",
     "wof:parent_id":102073003,
     "wof:placetype":"locality",

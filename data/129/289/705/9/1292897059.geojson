@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809267880335: \"e59aa2da-e735-4854-9736-5f605c46fdfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792664
+        "gn:id":6792664,
+        "ovtr:id":"e59aa2da-e735-4854-9736-5f605c46fdfa"
     },
     "wof:country":"ID",
     "wof:geomhash":"9be883fb7a5b377070bbce4a8043ab24",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponoragan",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

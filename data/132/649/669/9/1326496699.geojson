@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954538500688: \"762a4cc7-b72e-4002-8564-700520b501e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7339684
+        "gn:id":7339684,
+        "ovtr:id":"762a4cc7-b72e-4002-8564-700520b501e4"
     },
     "wof:country":"ID",
     "wof:geomhash":"c2f1ef879dbc876165cbb2d07dd97409",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahembang Lauk",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211108821670: \"3a2a44c3-9a5b-4d62-9ea2-729ec13cc431\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6839644
+        "gn:id":6839644,
+        "ovtr:id":"3a2a44c3-9a5b-4d62-9ea2-729ec13cc431"
     },
     "wof:country":"ID",
     "wof:geomhash":"4e4d370e84e2774837b94267f951afdc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kendalrejo",
     "wof:parent_id":102072747,
     "wof:placetype":"locality",

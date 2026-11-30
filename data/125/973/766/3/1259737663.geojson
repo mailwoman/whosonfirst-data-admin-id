@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916210749571: \"8f25fd79-f1d2-46a5-a666-65f2805268d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710759
+        "gn:id":6710759,
+        "ovtr:id":"8f25fd79-f1d2-46a5-a666-65f2805268d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"04c49b5ec7800db2a2fb1affbb128483",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meladolok",
     "wof:parent_id":102072713,
     "wof:placetype":"locality",

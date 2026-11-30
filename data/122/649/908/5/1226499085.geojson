@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240841359267: \"96976bdd-69f1-42c6-bae8-1e84df1ab8bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215032
+        "gn:id":1215032,
+        "ovtr:id":"96976bdd-69f1-42c6-bae8-1e84df1ab8bc"
     },
     "wof:country":"ID",
     "wof:geomhash":"ba3d1cd3e94766a32e30e2db09379d1e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutatinggi",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

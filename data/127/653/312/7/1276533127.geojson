@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906096954275: \"02f46064-1f53-466c-bc0a-4db90a15329e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632740
+        "gn:id":1632740,
+        "ovtr:id":"02f46064-1f53-466c-bc0a-4db90a15329e"
     },
     "wof:country":"ID",
     "wof:geomhash":"0394cf2522711eabb4bb78b2ac43dd51",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panggungrejo",
     "wof:parent_id":102073155,
     "wof:placetype":"locality",

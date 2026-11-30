@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393073222415: \"ca199e86-e49a-4e13-88d2-21d2a0e1d86c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085136
+        "gn:id":7085136,
+        "ovtr:id":"ca199e86-e49a-4e13-88d2-21d2a0e1d86c"
     },
     "wof:country":"ID",
     "wof:geomhash":"545e03d2899341b4e9cf4f5ee3795bab",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerintuk",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

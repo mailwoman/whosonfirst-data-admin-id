@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399270037220: \"b7bce7b4-cb36-4833-8950-fe63459577a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702628
+        "gn:id":6702628,
+        "ovtr:id":"b7bce7b4-cb36-4833-8950-fe63459577a3"
     },
     "wof:country":"ID",
     "wof:geomhash":"ae437b9c068c735aaa2800e81822eba1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mendali",
     "wof:parent_id":102072605,
     "wof:placetype":"locality",

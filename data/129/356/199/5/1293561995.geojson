@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264289107495: \"7ac025a3-f6c5-4c6b-bb89-93845f271bbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665570
+        "gn:id":7665570,
+        "ovtr:id":"7ac025a3-f6c5-4c6b-bb89-93845f271bbc"
     },
     "wof:country":"ID",
     "wof:geomhash":"a69811e808fc9b492b315d2e3c826ffe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebondamar",
     "wof:parent_id":102072615,
     "wof:placetype":"locality",

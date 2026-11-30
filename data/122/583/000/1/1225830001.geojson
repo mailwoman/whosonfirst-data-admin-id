@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433700959215: \"6a70a26a-91e2-40f3-9fa6-3361ec85f9ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410108
+        "gn:id":6410108,
+        "ovtr:id":"6a70a26a-91e2-40f3-9fa6-3361ec85f9ba"
     },
     "wof:country":"ID",
     "wof:geomhash":"48350b3a3bbd6c1ef79af13be7796ff2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nglebak",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

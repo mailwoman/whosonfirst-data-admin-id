@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125224341738: \"4209057a-bd2a-4257-b859-7207d06046e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8527182
+        "gn:id":8527182,
+        "ovtr:id":"4209057a-bd2a-4257-b859-7207d06046e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"4afdbe0af20f02a815ae70ee21c15c06",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandaragung",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

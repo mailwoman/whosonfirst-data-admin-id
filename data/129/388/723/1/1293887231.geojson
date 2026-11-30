@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998563637515: \"3bf1445d-2442-4588-b520-bb11a8eeb528\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729919
+        "gn:id":6729919,
+        "ovtr:id":"3bf1445d-2442-4588-b520-bb11a8eeb528"
     },
     "wof:country":"ID",
     "wof:geomhash":"c48ebb0a05346a827eb9138d8b7d73a4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Seupeueng",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

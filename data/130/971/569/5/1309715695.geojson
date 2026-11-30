@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713732113109: \"1c0b9ea9-7121-4533-a018-c6b4e5b5dd28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713722
+        "gn:id":6713722,
+        "ovtr:id":"1c0b9ea9-7121-4533-a018-c6b4e5b5dd28"
     },
     "wof:country":"ID",
     "wof:geomhash":"7575e9bf7b481cd732a48789f1ba670f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lampohdrin",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657140550858: \"d437da9e-a883-4930-9ce3-a476820965d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508459
+        "gn:id":8508459,
+        "ovtr:id":"d437da9e-a883-4930-9ce3-a476820965d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"6bbc05767f06c06cbfcfa3de1302ebb1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukarame",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

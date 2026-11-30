@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964965099631: \"9c8ae63d-bc2e-43bd-8814-c168969c4e07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6760636
+        "gn:id":6760636,
+        "ovtr:id":"9c8ae63d-bc2e-43bd-8814-c168969c4e07"
     },
     "wof:country":"ID",
     "wof:geomhash":"a7039e3bf785cd2d9e9514638338f82c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temanggal",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012334024991: \"60b0c758-f942-488e-8805-247012abd655\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742972
+        "gn:id":6742972,
+        "ovtr:id":"60b0c758-f942-488e-8805-247012abd655"
     },
     "wof:country":"ID",
     "wof:geomhash":"61f6a72ff4567ef1c3d4a5552cc592b0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahberu",
     "wof:parent_id":102073441,
     "wof:placetype":"locality",

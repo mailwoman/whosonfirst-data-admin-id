@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880209367830: \"62b9db10-7d67-41d4-8f96-384289ef4896\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611296
+        "gn:id":8611296,
+        "ovtr:id":"62b9db10-7d67-41d4-8f96-384289ef4896"
     },
     "wof:country":"ID",
     "wof:geomhash":"151cf9379d937faf93f7824e913ab087",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjunglongat",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984578328604: \"d76e7c8b-a9db-43c3-abe8-88b444f7f5d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714732
+        "gn:id":6714732,
+        "ovtr:id":"d76e7c8b-a9db-43c3-abe8-88b444f7f5d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"a49afb378e73d413204851646dbfb172",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubok Teupin Panah",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

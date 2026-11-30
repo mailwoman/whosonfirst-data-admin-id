@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836501047345: \"0b909f3d-b069-462c-a1bf-d8e93ed5a3df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615094
+        "gn:id":8615094,
+        "ovtr:id":"0b909f3d-b069-462c-a1bf-d8e93ed5a3df"
     },
     "wof:country":"ID",
     "wof:geomhash":"f14feac973c9abb38c079225f6d56f7c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasar Sempurna",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

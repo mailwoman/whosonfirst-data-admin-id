@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314490181084: \"90938070-d7eb-413c-a5a5-7a13c7eb5499\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611328
+        "gn:id":8611328,
+        "ovtr:id":"90938070-d7eb-413c-a5a5-7a13c7eb5499"
     },
     "wof:country":"ID",
     "wof:geomhash":"023e4c2e0b2a2ffd6c9cf3760870727d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarutungbolak",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

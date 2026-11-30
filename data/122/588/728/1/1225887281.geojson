@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329972805302: \"adcba556-d6e8-411e-8022-2039fa7fa3be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733466
+        "gn:id":6733466,
+        "ovtr:id":"adcba556-d6e8-411e-8022-2039fa7fa3be"
     },
     "wof:country":"ID",
     "wof:geomhash":"cf16694f2f2c48e2dfe753e523cf5acb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontosugi",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

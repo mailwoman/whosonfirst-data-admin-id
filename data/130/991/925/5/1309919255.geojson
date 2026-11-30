@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945930733684: \"5ae9b6ef-c50c-4a75-a731-ccebcd41678e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705688
+        "gn:id":6705688,
+        "ovtr:id":"5ae9b6ef-c50c-4a75-a731-ccebcd41678e"
     },
     "wof:country":"ID",
     "wof:geomhash":"dc1b6c03907f85b886e37d2a6d8fca40",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujong Sikuneng",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613080240673: \"a879f0a4-7eff-4879-800b-f47af2dd6361\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971111
+        "gn:id":1971111,
+        "ovtr:id":"a879f0a4-7eff-4879-800b-f47af2dd6361"
     },
     "wof:country":"ID",
     "wof:geomhash":"bee2ffa17a97e6e901a9b08ff027d62d",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pocangan",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

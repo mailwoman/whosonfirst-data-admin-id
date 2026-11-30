@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520020994265: \"5a3dcf74-c691-4f10-a1ce-a3b411f4f091\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2004817
+        "gn:id":2004817,
+        "ovtr:id":"5a3dcf74-c691-4f10-a1ce-a3b411f4f091"
     },
     "wof:country":"ID",
     "wof:geomhash":"b7a0a4ae4b25fc9409342835a7b0f57e",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cokrodmingratan",
     "wof:parent_id":102072863,
     "wof:placetype":"locality",

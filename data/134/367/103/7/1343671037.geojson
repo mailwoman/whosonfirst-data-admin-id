@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525439176440: \"93600518-8f9f-4932-a53f-d1403b57f3a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718394
+        "gn:id":6718394,
+        "ovtr:id":"93600518-8f9f-4932-a53f-d1403b57f3a3"
     },
     "wof:country":"ID",
     "wof:geomhash":"d84db4b1bb384ff338b1520fcd50807b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teupin Bayu",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

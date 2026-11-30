@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390973388317: \"2960a1ab-1d0b-4fe6-8fa2-f73916cc678d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634820
+        "gn:id":1634820,
+        "ovtr:id":"2960a1ab-1d0b-4fe6-8fa2-f73916cc678d"
     },
     "wof:country":"ID",
     "wof:geomhash":"1f5270d4beecd1936dc83f1c5fbaf64f",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarapinang",
     "wof:parent_id":1108796969,
     "wof:placetype":"locality",

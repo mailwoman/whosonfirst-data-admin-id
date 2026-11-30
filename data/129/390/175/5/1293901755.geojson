@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524222362902: \"43e61208-11b4-4b43-9f90-c752e463f8ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634489
+        "gn:id":1634489,
+        "ovtr:id":"43e61208-11b4-4b43-9f90-c752e463f8ea"
     },
     "wof:country":"ID",
     "wof:geomhash":"5497698fdccf672683157fd2e29eaaa7",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanga Ela Hilir",
     "wof:parent_id":102073057,
     "wof:placetype":"locality",

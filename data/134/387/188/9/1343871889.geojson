@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777982148022: \"11a2e842-b5d0-42b8-a779-3a96d7cd2aa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705625
+        "gn:id":6705625,
+        "ovtr:id":"11a2e842-b5d0-42b8-a779-3a96d7cd2aa9"
     },
     "wof:country":"ID",
     "wof:geomhash":"f97ca9a700692c14c89cf9c119f02c12",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krueng Kulu",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

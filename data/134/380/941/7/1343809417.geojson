@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579556369435: \"b768f611-b1b8-4f5d-9ea2-de4851b0be39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732888
+        "gn:id":6732888,
+        "ovtr:id":"b768f611-b1b8-4f5d-9ea2-de4851b0be39"
     },
     "wof:country":"ID",
     "wof:geomhash":"00a05d23830409289c1fbdeb8059a237",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontobiraeng",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

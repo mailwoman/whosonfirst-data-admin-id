@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985487131432: \"c67e680c-fdec-4676-9c89-b972e8a3c596\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640014
+        "gn:id":8640014,
+        "ovtr:id":"c67e680c-fdec-4676-9c89-b972e8a3c596"
     },
     "wof:country":"ID",
     "wof:geomhash":"928070a14ca08afe781cc96460b7b2c5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naga Lingga",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

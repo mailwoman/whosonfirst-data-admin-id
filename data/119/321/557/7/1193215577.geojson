@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258575000970: \"fbf2e954-a4c3-4a4f-be0c-fa142eb28728\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733456
+        "gn:id":6733456,
+        "ovtr:id":"fbf2e954-a4c3-4a4f-be0c-fa142eb28728"
     },
     "wof:country":"ID",
     "wof:geomhash":"f76265e9b3b66c5e814fe592306b087c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beruanging",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

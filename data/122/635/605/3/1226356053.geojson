@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318170899798: \"f9b4454d-b3fe-4659-8bbb-c1d9097db9d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723215
+        "gn:id":6723215,
+        "ovtr:id":"f9b4454d-b3fe-4659-8bbb-c1d9097db9d4"
     },
     "wof:country":"ID",
     "wof:geomhash":"0ac69213c659d0914e9e1f65532bab6b",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Dulang",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725331108878: \"5ad694b2-5300-4624-9801-ef892600ffe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8608779
+        "gn:id":8608779,
+        "ovtr:id":"5ad694b2-5300-4624-9801-ef892600ffe2"
     },
     "wof:country":"ID",
     "wof:geomhash":"ae0a91de4834b9526e73b53892d46f45",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teluknayang",
     "wof:parent_id":1108796923,
     "wof:placetype":"locality",

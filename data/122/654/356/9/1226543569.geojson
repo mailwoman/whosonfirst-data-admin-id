@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535631002648: \"f94a14b4-eab4-4e41-b48a-5a5a05f62fc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711810
+        "gn:id":6711810,
+        "ovtr:id":"f94a14b4-eab4-4e41-b48a-5a5a05f62fc3"
     },
     "wof:country":"ID",
     "wof:geomhash":"8129256c7fb2f8712641e0d3c69d1fba",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Rayeuk",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

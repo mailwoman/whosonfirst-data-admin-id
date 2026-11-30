@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706218418226: \"3521c166-db22-4be9-bdab-bfe64714a55d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6390765
+        "gn:id":6390765,
+        "ovtr:id":"3521c166-db22-4be9-bdab-bfe64714a55d"
     },
     "wof:country":"ID",
     "wof:geomhash":"471339934b4efc1a9820fd3014529a94",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Munjulluhur",
     "wof:parent_id":102072921,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769979131836: \"121770cd-8301-4ea5-8204-a0e97c796ce8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526831
+        "gn:id":8526831,
+        "ovtr:id":"121770cd-8301-4ea5-8204-a0e97c796ce8"
     },
     "wof:country":"ID",
     "wof:geomhash":"1bf7af11b8d60152391c8775d7d8d95d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaranibung",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

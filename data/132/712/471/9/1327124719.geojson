@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986516463019: \"422361cf-622b-4c3e-85ed-4841a1b97e5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -110,7 +116,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8329836
+        "gn:id":8329836,
+        "ovtr:id":"422361cf-622b-4c3e-85ed-4841a1b97e5f"
     },
     "wof:country":"ID",
     "wof:geomhash":"a2444cc459f0dcf285b5d19ce5b6d82d",
@@ -131,7 +138,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kendal",
     "wof:parent_id":102073485,
     "wof:placetype":"locality",

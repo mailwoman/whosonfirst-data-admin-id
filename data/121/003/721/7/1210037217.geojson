@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578496825766: \"22981732-ddd2-48bf-9267-b6bf0beca4ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6770925
+        "gn:id":6770925,
+        "ovtr:id":"22981732-ddd2-48bf-9267-b6bf0beca4ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"bd0b789f9a429c05141bbd1061f58855",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadungkarang",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709201949649: \"46c9d118-e2c7-4e75-bf1e-4db2c9b130e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734399
+        "gn:id":6734399,
+        "ovtr:id":"46c9d118-e2c7-4e75-bf1e-4db2c9b130e7"
     },
     "wof:country":"ID",
     "wof:geomhash":"54b90aec11693929ec6b87e016572bf4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangalea",
     "wof:parent_id":102073549,
     "wof:placetype":"locality",

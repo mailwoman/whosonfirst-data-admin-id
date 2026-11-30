@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178737890570: \"b185ccd2-d8ab-464f-8ecb-47f480bded35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706133
+        "gn:id":6706133,
+        "ovtr:id":"b185ccd2-d8ab-464f-8ecb-47f480bded35"
     },
     "wof:country":"ID",
     "wof:geomhash":"e4e819dd12e45010a94f4b641cfd4bbb",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbetong",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

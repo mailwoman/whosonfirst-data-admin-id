@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604366162561: \"581d8a8e-44e5-49c5-aae0-cd72b54d1359\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568922
+        "gn:id":8568922,
+        "ovtr:id":"581d8a8e-44e5-49c5-aae0-cd72b54d1359"
     },
     "wof:country":"ID",
     "wof:geomhash":"adae9cf7c064666a454821cde37a3186",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiguntungtengah",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

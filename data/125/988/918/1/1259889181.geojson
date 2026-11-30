@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531238027585: \"033f5c29-0941-4127-bc73-c420eb83a33d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728077
+        "gn:id":6728077,
+        "ovtr:id":"033f5c29-0941-4127-bc73-c420eb83a33d"
     },
     "wof:country":"ID",
     "wof:geomhash":"150274ef75ef113d7b92d14ddb1623f7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurong Teungoh",
     "wof:parent_id":1108796777,
     "wof:placetype":"locality",

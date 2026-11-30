@@ -14,6 +14,12 @@
     "gn:pop":0,
     "gp:adm0":23424846,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880705272571: \"672f5b2c-0952-463b-960a-540746023cb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":1625473,
         "gp:id":1044505,
+        "ovtr:id":"672f5b2c-0952-463b-960a-540746023cb5",
         "qs:id":1247784
     },
     "wof:country":"ID",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangpadang",
     "wof:parent_id":1108796969,
     "wof:placetype":"locality",

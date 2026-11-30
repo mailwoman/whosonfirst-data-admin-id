@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871241860554: \"abfbfd76-afb1-4c18-a578-eaf5a36ada26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381597
+        "gn:id":6381597,
+        "ovtr:id":"abfbfd76-afb1-4c18-a578-eaf5a36ada26"
     },
     "wof:country":"ID",
     "wof:geomhash":"9b73daf5ed0225a76c85ebbcf6e302c4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capar Kulon",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

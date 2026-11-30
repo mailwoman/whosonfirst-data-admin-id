@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239676152612: \"38dc830a-d8c7-4aaa-9c43-611618862500\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7376562
+        "gn:id":7376562,
+        "ovtr:id":"38dc830a-d8c7-4aaa-9c43-611618862500"
     },
     "wof:country":"ID",
     "wof:geomhash":"b6c5ebaa47dab8869fb7281d49a9f0c4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bonjerukduah",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

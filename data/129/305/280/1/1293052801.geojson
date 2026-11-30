@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859287995790: \"0949cd8b-8b06-4770-a3ee-4bab6a070f61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8609801
+        "gn:id":8609801,
+        "ovtr:id":"0949cd8b-8b06-4770-a3ee-4bab6a070f61"
     },
     "wof:country":"ID",
     "wof:geomhash":"2fdcb3c087ef3d465f3efbbd808c8141",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarabasung",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

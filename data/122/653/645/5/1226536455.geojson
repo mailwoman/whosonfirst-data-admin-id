@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430714794829: \"d5f4e393-4a70-42b3-b365-8de0ece47263\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1962326
+        "gn:id":1962326,
+        "ovtr:id":"d5f4e393-4a70-42b3-b365-8de0ece47263"
     },
     "wof:country":"ID",
     "wof:geomhash":"8376c047a2926582351554bf086a0c76",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kajangan",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

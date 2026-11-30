@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740923426510: \"313ae635-d8a9-48ae-9cae-d187913c5173\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705655
+        "gn:id":6705655,
+        "ovtr:id":"313ae635-d8a9-48ae-9cae-d187913c5173"
     },
     "wof:country":"ID",
     "wof:geomhash":"daf7ccf62c5f4b1be678c38be236f1bb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meurebo",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

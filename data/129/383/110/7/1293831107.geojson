@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288091369853: \"c7036e02-b609-494b-941b-3651a4313459\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1642147
+        "gn:id":1642147,
+        "ovtr:id":"c7036e02-b609-494b-941b-3651a4313459"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f0a5ead55ffcc452cccaed797a9eaab",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaibobo",
     "wof:parent_id":1108796839,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341235250368: \"387cfef5-6030-4d64-aaeb-8464ee5870be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715541
+        "gn:id":6715541,
+        "ovtr:id":"387cfef5-6030-4d64-aaeb-8464ee5870be"
     },
     "wof:country":"ID",
     "wof:geomhash":"500d16707ff9d3067e16b7aea3d0e708",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungmaria",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

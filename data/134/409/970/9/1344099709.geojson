@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610155451124: \"17b8adcc-455b-4ab7-9a02-ff5828bca94d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8600594
+        "gn:id":8600594,
+        "ovtr:id":"17b8adcc-455b-4ab7-9a02-ff5828bca94d"
     },
     "wof:country":"ID",
     "wof:geomhash":"a1c86823e5662d22bd45d16f1a6fa322",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungtengah",
     "wof:parent_id":1108796927,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227656175006: \"d89260be-934d-4e34-b8d9-c41a8d7fb056\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7755840
+        "gn:id":7755840,
+        "ovtr:id":"d89260be-934d-4e34-b8d9-c41a8d7fb056"
     },
     "wof:country":"ID",
     "wof:geomhash":"86b7146cd93f74fbb0ed3dda42b225a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bungurgede",
     "wof:parent_id":102073053,
     "wof:placetype":"locality",

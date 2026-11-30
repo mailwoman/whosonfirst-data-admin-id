@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812134800029: \"4e5fd404-311b-434f-916b-653cf4fb8a71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6259145
+        "gn:id":6259145,
+        "ovtr:id":"4e5fd404-311b-434f-916b-653cf4fb8a71"
     },
     "wof:country":"ID",
     "wof:geomhash":"baef970d60bf674dc0fa0d228763f00e",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangunsari",
     "wof:parent_id":102072857,
     "wof:placetype":"locality",

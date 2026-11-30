@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592182341405: \"85caa714-e2cd-4a11-b123-c8a009a56065\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7410014
+        "gn:id":7410014,
+        "ovtr:id":"85caa714-e2cd-4a11-b123-c8a009a56065"
     },
     "wof:country":"ID",
     "wof:geomhash":"6eadd89b6e7e13af40705238791502d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santong",
     "wof:parent_id":102073213,
     "wof:placetype":"locality",

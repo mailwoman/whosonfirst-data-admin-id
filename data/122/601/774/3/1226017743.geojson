@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663369894053: \"a0ce475b-62c3-4906-9374-7bb271350cb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863260
+        "gn:id":7863260,
+        "ovtr:id":"a0ce475b-62c3-4906-9374-7bb271350cb4"
     },
     "wof:country":"ID",
     "wof:geomhash":"3fc6c6d0d5c97503b324a3b66dc3c919",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandingagung",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

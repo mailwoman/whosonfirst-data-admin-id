@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288255821455: \"350aee70-b337-401a-a6eb-a27e513fd2b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6699783
+        "gn:id":6699783,
+        "ovtr:id":"350aee70-b337-401a-a6eb-a27e513fd2b5"
     },
     "wof:country":"ID",
     "wof:geomhash":"2da5e2d6785849f63d3b485b8e76706a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulo Leueng Tega",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

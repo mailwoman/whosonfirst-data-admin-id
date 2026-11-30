@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380463493565: \"a0b89c6c-cbca-475f-9b75-8caace42e822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701987
+        "gn:id":6701987,
+        "ovtr:id":"a0b89c6c-cbca-475f-9b75-8caace42e822"
     },
     "wof:country":"ID",
     "wof:geomhash":"de2206f83a49d6ef29e643bd6534e8b5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medan Sinembah",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

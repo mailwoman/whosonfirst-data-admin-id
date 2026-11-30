@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391766345205: \"bd908137-9ab9-4cb7-ac11-c4bbb54515a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704658
+        "gn:id":6704658,
+        "ovtr:id":"bd908137-9ab9-4cb7-ac11-c4bbb54515a9"
     },
     "wof:country":"ID",
     "wof:geomhash":"dd9d8e4484c7e4b73630e54981dfcb5c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulam Jeureuneh",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

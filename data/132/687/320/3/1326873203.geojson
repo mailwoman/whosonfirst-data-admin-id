@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273483879365: \"7b2a63e3-0845-4383-8c70-d20f782fa593\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8610373
+        "gn:id":8610373,
+        "ovtr:id":"7b2a63e3-0845-4383-8c70-d20f782fa593"
     },
     "wof:country":"ID",
     "wof:geomhash":"89b87a670f42be281eedf52edd057c32",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Langgadai Hilir",
     "wof:parent_id":1108796923,
     "wof:placetype":"locality",

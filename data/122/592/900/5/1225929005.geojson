@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535994537044: \"1faa97c9-254a-4b40-9c75-fa55984a74d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6828700
+        "gn:id":6828700,
+        "ovtr:id":"1faa97c9-254a-4b40-9c75-fa55984a74d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"49230c96943f59c7e6119c16dba111d0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tundosoro",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

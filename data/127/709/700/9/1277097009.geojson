@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429170774916: \"fc0281e4-0001-49ce-85cf-6c5ee89491b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381136
+        "gn:id":6381136,
+        "ovtr:id":"fc0281e4-0001-49ce-85cf-6c5ee89491b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"7fa00ab6c719f39a5bbc5bef32670b80",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mertelu",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

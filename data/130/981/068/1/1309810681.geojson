@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089414248348: \"3cc72529-cae0-4b95-8e80-cee447b46ccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8527060
+        "gn:id":8527060,
+        "ovtr:id":"3cc72529-cae0-4b95-8e80-cee447b46ccd"
     },
     "wof:country":"ID",
     "wof:geomhash":"a534a25e33570f32459c98285ecff4c4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangpadang",
     "wof:parent_id":102072719,
     "wof:placetype":"locality",

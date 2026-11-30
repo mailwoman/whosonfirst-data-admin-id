@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720514022538: \"5c8f0315-2b20-4a49-9be6-f1c1093f2dbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8457866
+        "gn:id":8457866,
+        "ovtr:id":"5c8f0315-2b20-4a49-9be6-f1c1093f2dbe"
     },
     "wof:country":"ID",
     "wof:geomhash":"d579030ff3536ebe88a2c44c1aa223b0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pendunghilir",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

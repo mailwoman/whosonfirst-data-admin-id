@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708572326259: \"34a5f926-1f72-4db2-99b2-f41f1e6f5b65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711617
+        "gn:id":6711617,
+        "ovtr:id":"34a5f926-1f72-4db2-99b2-f41f1e6f5b65"
     },
     "wof:country":"ID",
     "wof:geomhash":"5064c84853ebf7d36ba8baabc3e66a94",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pante Cermin",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

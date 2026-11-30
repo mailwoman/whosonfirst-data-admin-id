@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301911337832: \"61f281cf-838e-493c-807d-9adc5eb08c44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713746
+        "gn:id":6713746,
+        "ovtr:id":"61f281cf-838e-493c-807d-9adc5eb08c44"
     },
     "wof:country":"ID",
     "wof:geomhash":"06fa3625962791f348ba0651a75f2db7",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panjangbaru",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370448056185: \"9a18b582-d974-420d-ad4c-cc80884325ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7334881
+        "gn:id":7334881,
+        "ovtr:id":"9a18b582-d974-420d-ad4c-cc80884325ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"cfd01e56f12f511ca4bf0e410c0a7ae9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiyinggading",
     "wof:parent_id":102072905,
     "wof:placetype":"locality",

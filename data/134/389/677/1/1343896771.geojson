@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675729122527: \"982af0b8-afa2-4995-95e9-b92fe4e30f5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732956
+        "gn:id":6732956,
+        "ovtr:id":"982af0b8-afa2-4995-95e9-b92fe4e30f5e"
     },
     "wof:country":"ID",
     "wof:geomhash":"7b954996fecb4bafebf2d6d6bf34f697",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borongbilalang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

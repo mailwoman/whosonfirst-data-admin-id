@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649723329031: \"bb3c5524-63de-41db-a2fb-ce1ab86e36c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714011
+        "gn:id":6714011,
+        "ovtr:id":"bb3c5524-63de-41db-a2fb-ce1ab86e36c1"
     },
     "wof:country":"ID",
     "wof:geomhash":"07898905827bac8bb3887dce49d1f4ef",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loupensiren",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

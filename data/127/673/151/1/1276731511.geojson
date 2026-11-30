@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613224204754: \"1c28f8f4-1f62-4611-87c0-28d8ab9dc7f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6984723
+        "gn:id":6984723,
+        "ovtr:id":"1c28f8f4-1f62-4611-87c0-28d8ab9dc7f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"fbd2d143b2d5ef0d0201ccae9eb9b101",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungpude",
     "wof:parent_id":102073371,
     "wof:placetype":"locality",

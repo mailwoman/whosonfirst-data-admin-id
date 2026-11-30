@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147431753248: \"1d6c10a9-f167-4df4-9828-c83a8ecfb15e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8627541
+        "gn:id":8627541,
+        "ovtr:id":"1d6c10a9-f167-4df4-9828-c83a8ecfb15e"
     },
     "wof:country":"ID",
     "wof:geomhash":"a8b837cdc0309a697a012d9064351247",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagottopongjae",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040665740008: \"b8a047c9-4ed8-4364-8637-14db89801f5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6775065
+        "gn:id":6775065,
+        "ovtr:id":"b8a047c9-4ed8-4364-8637-14db89801f5b"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8502a7c4c258f2e7ca80987663276f5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solowire",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

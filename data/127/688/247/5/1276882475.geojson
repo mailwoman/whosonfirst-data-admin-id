@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629747721835: \"2a82efed-4a9f-477e-aee1-30ecf5f270bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729893
+        "gn:id":6729893,
+        "ovtr:id":"2a82efed-4a9f-477e-aee1-30ecf5f270bf"
     },
     "wof:country":"ID",
     "wof:geomhash":"f40678ca9a769ae5535cb07452f0d185",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Kasab",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

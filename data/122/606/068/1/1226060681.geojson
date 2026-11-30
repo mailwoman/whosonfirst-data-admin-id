@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284663831872: \"275366ed-e7d2-4283-ad96-745eb47da2e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624065
+        "gn:id":1624065,
+        "ovtr:id":"275366ed-e7d2-4283-ad96-745eb47da2e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"6451e9aaf29fd2aa83da65f7fae9417e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terasterunjam",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370361196317: \"895352c6-52ae-4f07-b171-561dfb9adb99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8079196
+        "gn:id":8079196,
+        "ovtr:id":"895352c6-52ae-4f07-b171-561dfb9adb99"
     },
     "wof:country":"ID",
     "wof:geomhash":"263e710b4b1ba1da5f13bdb532869fec",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balerejo",
     "wof:parent_id":102073155,
     "wof:placetype":"locality",

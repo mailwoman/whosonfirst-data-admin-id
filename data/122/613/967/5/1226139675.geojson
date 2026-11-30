@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307732308122: \"2ff3bc8a-029e-4fd9-b40d-b278e310aaa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972278
+        "gn:id":1972278,
+        "ovtr:id":"2ff3bc8a-029e-4fd9-b40d-b278e310aaa1"
     },
     "wof:country":"ID",
     "wof:geomhash":"a1f0c091aab43d10ec952c3f40facd25",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjartengah",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

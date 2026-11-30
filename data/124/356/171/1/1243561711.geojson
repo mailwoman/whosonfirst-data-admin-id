@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015165255167: \"19d3f0d4-b09a-4f6c-a080-b29f14b5443b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1647663
+        "gn:id":1647663,
+        "ovtr:id":"19d3f0d4-b09a-4f6c-a080-b29f14b5443b"
     },
     "wof:country":"ID",
     "wof:geomhash":"dadc93b62056679db0ac8afb446fe0b2",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bungatanjung",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

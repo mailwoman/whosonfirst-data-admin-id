@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884868952546: \"7481a916-13a1-40f9-a0ad-a6227135e2b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721979
+        "gn:id":6721979,
+        "ovtr:id":"7481a916-13a1-40f9-a0ad-a6227135e2b3"
     },
     "wof:country":"ID",
     "wof:geomhash":"ea318f3dd7b59b0df0bca9938c958e48",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telokmengkudu",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

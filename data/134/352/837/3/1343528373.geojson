@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880727702511: \"eaf5fb54-eb9a-43d1-8646-d2db64853f11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706142
+        "gn:id":6706142,
+        "ovtr:id":"eaf5fb54-eb9a-43d1-8646-d2db64853f11"
     },
     "wof:country":"ID",
     "wof:geomhash":"86c073555ce2b0d11a8543c6f83e4b41",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunung Seribu",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

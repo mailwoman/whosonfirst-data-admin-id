@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298367940520: \"ff9caa0a-f0c7-4c0e-b87a-c669f9bdbe86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718740
+        "gn:id":6718740,
+        "ovtr:id":"ff9caa0a-f0c7-4c0e-b87a-c669f9bdbe86"
     },
     "wof:country":"ID",
     "wof:geomhash":"8ad291fec6a82f5b2df72e81c87a50a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Ado",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

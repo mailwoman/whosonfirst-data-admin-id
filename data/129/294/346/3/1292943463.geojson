@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926371243915: \"cfc0605c-bcc3-417f-b8f1-4e273c655290\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1902629
+        "gn:id":1902629,
+        "ovtr:id":"cfc0605c-bcc3-417f-b8f1-4e273c655290"
     },
     "wof:country":"ID",
     "wof:geomhash":"08ffc590568cd879292b36ce148b7fc5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mambua",
     "wof:parent_id":102073549,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739338667460: \"0e4fc549-d030-41ad-9463-39eab9f84c12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1968007
+        "gn:id":1968007,
+        "ovtr:id":"0e4fc549-d030-41ad-9463-39eab9f84c12"
     },
     "wof:country":"ID",
     "wof:geomhash":"3a1c2990bf609e43913e647594bac5e0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapaaog",
     "wof:parent_id":1108796955,
     "wof:placetype":"locality",

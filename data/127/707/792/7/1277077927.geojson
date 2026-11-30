@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768103213160: \"4ac0027c-f611-408a-b657-accfae81ca79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700959
+        "gn:id":6700959,
+        "ovtr:id":"4ac0027c-f611-408a-b657-accfae81ca79"
     },
     "wof:country":"ID",
     "wof:geomhash":"5bdff182fb7e09a7be30510b03327b8a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cotpetano",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

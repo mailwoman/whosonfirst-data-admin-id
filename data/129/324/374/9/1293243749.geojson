@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756867522103: \"e31d86d1-997b-45bf-a406-0cfd2f48e3a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1966905
+        "gn:id":1966905,
+        "ovtr:id":"e31d86d1-997b-45bf-a406-0cfd2f48e3a6"
     },
     "wof:country":"ID",
     "wof:geomhash":"336dc75646ace24ff05c9bb6759d1db9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padinging",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

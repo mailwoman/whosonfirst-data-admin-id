@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726487137227: \"9214fdf1-6bc8-4a0a-bc09-c44375f5a909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8599735
+        "gn:id":8599735,
+        "ovtr:id":"9214fdf1-6bc8-4a0a-bc09-c44375f5a909"
     },
     "wof:country":"ID",
     "wof:geomhash":"c7b1d82160ceeee3c7b8bcb9fa3e2a20",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rawangempat",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

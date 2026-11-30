@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311693517668: \"13896aa4-f348-44b2-af61-dee084bfdf56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731405
+        "gn:id":6731405,
+        "ovtr:id":"13896aa4-f348-44b2-af61-dee084bfdf56"
     },
     "wof:country":"ID",
     "wof:geomhash":"308951516bebd0fda5da0a07c0c27c79",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uleehat",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757619886509: \"3355c6c4-7021-492c-abe3-6a558ff92d5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647659
+        "gn:id":8647659,
+        "ovtr:id":"3355c6c4-7021-492c-abe3-6a558ff92d5f"
     },
     "wof:country":"ID",
     "wof:geomhash":"96d24dba6341b98f61fbc97b4b4b9431",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulurejo",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

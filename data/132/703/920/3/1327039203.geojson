@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467832130981: \"a5636c25-cb8f-41de-8f39-17ee8314f9ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705069
+        "gn:id":6705069,
+        "ovtr:id":"a5636c25-cb8f-41de-8f39-17ee8314f9ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"c1e78a1b18dc9bb1d250cf01dc0efaf0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambung",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

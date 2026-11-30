@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004781449120: \"e47e30da-8f3a-410a-8421-ee2b430a9c50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7086991
+        "gn:id":7086991,
+        "ovtr:id":"e47e30da-8f3a-410a-8421-ee2b430a9c50"
     },
     "wof:country":"ID",
     "wof:geomhash":"1b0e87dd9e011bf80c300ac201a9bd71",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahampo",
     "wof:parent_id":102073027,
     "wof:placetype":"locality",

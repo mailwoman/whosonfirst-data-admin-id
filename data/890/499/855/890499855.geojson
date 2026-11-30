@@ -14,6 +14,12 @@
     "gn:pop":0,
     "gp:adm0":23424846,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172376079376: \"89e75171-3fdc-4686-aa48-1d6370bbb907\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:concordances":{
         "gn:id":1636477,
         "gp:id":1037862,
+        "ovtr:id":"89e75171-3fdc-4686-aa48-1d6370bbb907",
         "qs:id":192768,
         "wd:id":"Q6487353",
         "wk:page":"Districts of Jambi"
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandiangin",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

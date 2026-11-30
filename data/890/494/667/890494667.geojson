@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252016285371: \"f569d902-90a1-472d-b1b4-710cd41ee50a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7528897,
+        "ovtr:id":"f569d902-90a1-472d-b1b4-710cd41ee50a",
         "qs:id":380875
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desa Dauhpuri Kelod",
     "wof:parent_id":102072583,
     "wof:placetype":"localadmin",

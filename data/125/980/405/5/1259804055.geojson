@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285697782232: \"bdb8cf77-fd20-4e91-8044-60d90ec8ed02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6760631
+        "gn:id":6760631,
+        "ovtr:id":"bdb8cf77-fd20-4e91-8044-60d90ec8ed02"
     },
     "wof:country":"ID",
     "wof:geomhash":"d082c12a2d96b594559e515b59566d76",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedongdong",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

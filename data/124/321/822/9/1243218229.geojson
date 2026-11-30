@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746122945754: \"72edd6c4-6956-47af-a26e-def83c2c0526\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725849
+        "gn:id":6725849,
+        "ovtr:id":"72edd6c4-6956-47af-a26e-def83c2c0526"
     },
     "wof:country":"ID",
     "wof:geomhash":"ec66b57d37f81b9d3190cdffcaa7b23f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujung Sampun",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

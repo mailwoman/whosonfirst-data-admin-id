@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468108834734: \"d384989a-75de-4e4f-919f-7651eba7cc88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646799
+        "gn:id":8646799,
+        "ovtr:id":"d384989a-75de-4e4f-919f-7651eba7cc88"
     },
     "wof:country":"ID",
     "wof:geomhash":"7fa037e26ec47d2f36b25ae5ee371725",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungintan",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

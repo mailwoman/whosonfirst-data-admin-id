@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570028492336: \"cc9cc8ad-6fca-4765-9c39-28af6c0bf09e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646797
+        "gn:id":8646797,
+        "ovtr:id":"cc9cc8ad-6fca-4765-9c39-28af6c0bf09e"
     },
     "wof:country":"ID",
     "wof:geomhash":"976fc4311370a4e814a9316f02453763",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babululaut",
     "wof:parent_id":102072757,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046052566772: \"708b00a6-4b49-4170-a9c8-7203f0a334b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214716
+        "gn:id":1214716,
+        "ovtr:id":"708b00a6-4b49-4170-a9c8-7203f0a334b6"
     },
     "wof:country":"ID",
     "wof:geomhash":"81cce3b91fa0c4e03f5de4e6e60ca843",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lapehan Mesjid",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

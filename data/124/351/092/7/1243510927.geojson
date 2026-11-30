@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448587149522: \"69672b18-17b4-4abd-8695-12a1f260dd55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7743888
+        "gn:id":7743888,
+        "ovtr:id":"69672b18-17b4-4abd-8695-12a1f260dd55"
     },
     "wof:country":"ID",
     "wof:geomhash":"f142430e9adb055986c68b92df8051c0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukit Rejo",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

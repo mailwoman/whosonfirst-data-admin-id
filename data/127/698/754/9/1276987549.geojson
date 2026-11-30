@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189437225926: \"4919eb8e-e9fb-492a-8733-8fac01e62f1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471688
+        "gn:id":8471688,
+        "ovtr:id":"4919eb8e-e9fb-492a-8733-8fac01e62f1e"
     },
     "wof:country":"ID",
     "wof:geomhash":"b48085969e71abd10945a0b6d0a091e7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungagung",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515123108802: \"a573f899-d1c2-4080-818c-e70b20a70bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625190
+        "gn:id":1625190,
+        "ovtr:id":"a573f899-d1c2-4080-818c-e70b20a70bfe"
     },
     "wof:country":"ID",
     "wof:geomhash":"0cca0c174febc2187626d7942f274505",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahabang",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

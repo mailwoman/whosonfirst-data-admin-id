@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8355157266592: \"f9bd6778-8c0d-4088-ace4-a95fa0bfb145\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722784
+        "gn:id":6722784,
+        "ovtr:id":"f9bd6778-8c0d-4088-ace4-a95fa0bfb145"
     },
     "wof:country":"ID",
     "wof:geomhash":"fd364a866055fb87aeca920767a6e029",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukrimbo",
     "wof:parent_id":1108796927,
     "wof:placetype":"locality",

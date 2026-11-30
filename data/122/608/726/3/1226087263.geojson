@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649469648644: \"2db4ee08-0cba-43a6-a88e-268fdc945465\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7781748
+        "gn:id":7781748,
+        "ovtr:id":"2db4ee08-0cba-43a6-a88e-268fdc945465"
     },
     "wof:country":"ID",
     "wof:geomhash":"8397decc4cd0f502062254e5be602738",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondokahuru",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

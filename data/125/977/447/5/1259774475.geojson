@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962748027234: \"e1853255-82ef-4073-9838-f9191c3f47a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6253277
+        "gn:id":6253277,
+        "ovtr:id":"e1853255-82ef-4073-9838-f9191c3f47a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"d570db52184d6c27285343bb3fb4b14f",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klumpitsetran",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

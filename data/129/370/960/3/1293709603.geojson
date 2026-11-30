@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811202453378: \"e581fb0b-9d0a-48d1-b50c-02238ddbc2fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6378183
+        "gn:id":6378183,
+        "ovtr:id":"e581fb0b-9d0a-48d1-b50c-02238ddbc2fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"c88138784ab1a83a24ddb7cb03824080",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gamelar",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

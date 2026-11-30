@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764454886751: \"81bc6f15-dd7f-424d-9ef3-73b2c95b4dbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2009465
+        "gn:id":2009465,
+        "ovtr:id":"81bc6f15-dd7f-424d-9ef3-73b2c95b4dbb"
     },
     "wof:country":"ID",
     "wof:geomhash":"854eaf4de3768cf3040c2ff8d9c9d743",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngargesari",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

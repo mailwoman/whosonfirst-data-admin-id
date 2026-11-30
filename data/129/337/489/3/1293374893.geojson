@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884976748179: \"a73c87f8-7ac4-465b-a582-9cd6e54806e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971535
+        "gn:id":1971535,
+        "ovtr:id":"a73c87f8-7ac4-465b-a582-9cd6e54806e4"
     },
     "wof:country":"ID",
     "wof:geomhash":"567da60a591d0780d808dbdb88d36cc5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarirogo",
     "wof:parent_id":102073553,
     "wof:placetype":"locality",

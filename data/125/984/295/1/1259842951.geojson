@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608201603457: \"d6f8b372-676c-422c-aa9b-91e1d85a74ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7377114
+        "gn:id":7377114,
+        "ovtr:id":"d6f8b372-676c-422c-aa9b-91e1d85a74ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"5f73363c8977a6f97a2e926127a76f72",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenggi",
     "wof:parent_id":102073213,
     "wof:placetype":"locality",

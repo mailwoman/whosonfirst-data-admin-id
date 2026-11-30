@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680684270384: \"61859e5d-3516-4bb9-ae00-aafb6be21355\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6404950
+        "gn:id":6404950,
+        "ovtr:id":"61859e5d-3516-4bb9-ae00-aafb6be21355"
     },
     "wof:country":"ID",
     "wof:geomhash":"16f0055fa29c193c4a0b5479898fcb1a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deroduwur",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960617382224: \"b421f52a-116d-4feb-a440-17c57617097d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8641970
+        "gn:id":8641970,
+        "ovtr:id":"b421f52a-116d-4feb-a440-17c57617097d"
     },
     "wof:country":"ID",
     "wof:geomhash":"172a36015060d6d9f1adcde69032816f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanibaru",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

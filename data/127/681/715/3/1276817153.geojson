@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369553842386: \"26bc05e8-c1f3-45c8-91da-89a72863413f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471374
+        "gn:id":8471374,
+        "ovtr:id":"26bc05e8-c1f3-45c8-91da-89a72863413f"
     },
     "wof:country":"ID",
     "wof:geomhash":"ebfb41078d1a9a44f0af26dbd365c9e9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantauserik",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

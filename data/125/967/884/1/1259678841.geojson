@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733638955168: \"f32db374-9bd7-47be-9de5-e5373f306eaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1969933
+        "gn:id":1969933,
+        "ovtr:id":"f32db374-9bd7-47be-9de5-e5373f306eaf"
     },
     "wof:country":"ID",
     "wof:geomhash":"253a3f6478dcba271ec39ecf84a592c0",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654423,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sembunganyar",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

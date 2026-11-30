@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810453009449: \"8a19fbd4-ed55-4d3e-a1f8-a0a5f0f8cb01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624816
+        "gn:id":1624816,
+        "ovtr:id":"8a19fbd4-ed55-4d3e-a1f8-a0a5f0f8cb01"
     },
     "wof:country":"ID",
     "wof:geomhash":"ded2be66b9956f6db7aceb3d3cb7e627",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjung Topos",
     "wof:parent_id":102073559,
     "wof:placetype":"locality",

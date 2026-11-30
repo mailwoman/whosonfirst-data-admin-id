@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146143340849: \"7805e10d-ac2b-469d-b493-ac2728ab66c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6867858
+        "gn:id":6867858,
+        "ovtr:id":"7805e10d-ac2b-469d-b493-ac2728ab66c3"
     },
     "wof:country":"ID",
     "wof:geomhash":"5906c3efe5e4e2aff8c8481e1d782507",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pojokrejo",
     "wof:parent_id":102073297,
     "wof:placetype":"locality",

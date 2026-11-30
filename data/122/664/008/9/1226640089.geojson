@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938335315080: \"04d6dac6-02fe-4dfb-a210-afd8fa3f1cc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732579
+        "gn:id":6732579,
+        "ovtr:id":"04d6dac6-02fe-4dfb-a210-afd8fa3f1cc8"
     },
     "wof:country":"ID",
     "wof:geomhash":"c69eb494068203d6a533209c0b8af416",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babadankauman",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

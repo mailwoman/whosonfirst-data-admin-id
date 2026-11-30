@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641378923746: \"7e9c8dc7-9168-47b2-b1d2-ebcc75393460\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702710
+        "gn:id":6702710,
+        "ovtr:id":"7e9c8dc7-9168-47b2-b1d2-ebcc75393460"
     },
     "wof:country":"ID",
     "wof:geomhash":"ea0e468a5f99032af0ea7909fdc9536e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suku Wih Ilang",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204945189331: \"163273ac-a40a-404f-bfd9-dc27c6afe402\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8432660
+        "gn:id":8432660,
+        "ovtr:id":"163273ac-a40a-404f-bfd9-dc27c6afe402"
     },
     "wof:country":"ID",
     "wof:geomhash":"03d9f040e68db64bd11511740e5ddfa2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614723055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parupukdjae",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

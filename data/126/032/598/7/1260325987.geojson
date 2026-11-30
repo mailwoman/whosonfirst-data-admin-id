@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417958504227: \"399d0547-83b4-4e84-8781-b0aa9f205e01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8432698
+        "gn:id":8432698,
+        "ovtr:id":"399d0547-83b4-4e84-8781-b0aa9f205e01"
     },
     "wof:country":"ID",
     "wof:geomhash":"305bfdb8e1de0772875a2cd750646090",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaikuning",
     "wof:parent_id":1108796925,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692383035148: \"95522e09-9b9a-4565-bd5b-2a907de95087\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647356
+        "gn:id":8647356,
+        "ovtr:id":"95522e09-9b9a-4565-bd5b-2a907de95087"
     },
     "wof:country":"ID",
     "wof:geomhash":"27f20de636f39218faeea8ca62203065",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mungkuruyam",
     "wof:parent_id":102072829,
     "wof:placetype":"locality",

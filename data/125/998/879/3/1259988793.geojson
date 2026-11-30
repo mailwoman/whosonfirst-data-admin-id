@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339014360019: \"1ef97b75-27a5-4c73-8f13-6674f55d776c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707734
+        "gn:id":6707734,
+        "ovtr:id":"1ef97b75-27a5-4c73-8f13-6674f55d776c"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d97afbd0907dc09d17246e48f2a02a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Keutapang",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

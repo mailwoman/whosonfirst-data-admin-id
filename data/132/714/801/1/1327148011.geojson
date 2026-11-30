@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002043236457: \"a4ea51d8-98eb-4749-ae0b-45ba246bc0ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729837
+        "gn:id":6729837,
+        "ovtr:id":"a4ea51d8-98eb-4749-ae0b-45ba246bc0ab"
     },
     "wof:country":"ID",
     "wof:geomhash":"69ae6bb3e511a2bc4438dab83d05243d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lipah Cut",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

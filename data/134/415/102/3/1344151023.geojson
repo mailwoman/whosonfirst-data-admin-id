@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406753623697: \"34dabccd-0aee-46ba-8458-0e340fd5e32b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624387
+        "gn:id":1624387,
+        "ovtr:id":"34dabccd-0aee-46ba-8458-0e340fd5e32b"
     },
     "wof:country":"ID",
     "wof:geomhash":"071009140b42fc9f8cba9ebd62644edf",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlogotirto",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

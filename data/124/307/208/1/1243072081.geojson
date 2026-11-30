@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249708698171: \"5956dd1f-390a-499d-877b-3ac8a28e3824\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651265
+        "gn:id":1651265,
+        "ovtr:id":"5956dd1f-390a-499d-877b-3ac8a28e3824"
     },
     "wof:country":"ID",
     "wof:geomhash":"cf42d5e2e9b2911ae04d60ee860c34cf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arangarang",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

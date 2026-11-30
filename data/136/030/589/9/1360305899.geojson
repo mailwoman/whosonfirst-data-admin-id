@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817277441519: \"88cb79ff-8fae-460c-b132-423bfad725fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792717
+        "gn:id":6792717,
+        "ovtr:id":"88cb79ff-8fae-460c-b132-423bfad725fd"
     },
     "wof:country":"ID",
     "wof:geomhash":"4cde2fe7b55cdd3fc955bcdbbaedbc0e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jung Kidul",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

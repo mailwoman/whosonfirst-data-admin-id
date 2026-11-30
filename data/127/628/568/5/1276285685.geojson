@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817882244648: \"f25dbc05-cd8c-427b-bcdf-dea456266b7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215619
+        "gn:id":1215619,
+        "ovtr:id":"f25dbc05-cd8c-427b-bcdf-dea456266b7e"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f76ba7e9949e1fb5346731bf21ed035",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aeknabaratonga",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

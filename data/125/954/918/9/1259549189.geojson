@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662061273841: \"e5620b86-7bd2-4e48-b4c9-194c0ba9f628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1951316
+        "gn:id":1951316,
+        "ovtr:id":"e5620b86-7bd2-4e48-b4c9-194c0ba9f628"
     },
     "wof:country":"ID",
     "wof:geomhash":"fc5b81f859c52debde91abb2b6815d49",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuanaek",
     "wof:parent_id":102073179,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914075158066: \"3d672500-1c04-4385-9216-caec8224bed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8776444
+        "gn:id":8776444,
+        "ovtr:id":"3d672500-1c04-4385-9216-caec8224bed2"
     },
     "wof:country":"ID",
     "wof:geomhash":"56f241cb7179f890e524cd3eb131465c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangbakung",
     "wof:parent_id":102073101,
     "wof:placetype":"locality",

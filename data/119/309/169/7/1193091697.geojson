@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891087775648: \"18c3e87b-c5e6-4bb5-ac36-b2ecc8c4c414\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8632763
+        "gn:id":8632763,
+        "ovtr:id":"18c3e87b-c5e6-4bb5-ac36-b2ecc8c4c414"
     },
     "wof:country":"ID",
     "wof:geomhash":"e465c12c1845c31f32f6fd786700dc77",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pidoilombang",
     "wof:parent_id":102073109,
     "wof:placetype":"locality",

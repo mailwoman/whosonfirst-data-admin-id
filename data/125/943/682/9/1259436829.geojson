@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986090779454: \"e5f8d0c6-7b76-463d-babf-8954fb77033e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6767956
+        "gn:id":6767956,
+        "ovtr:id":"e5f8d0c6-7b76-463d-babf-8954fb77033e"
     },
     "wof:country":"ID",
     "wof:geomhash":"8aaa0f4096bafb20c6faf73b803daf39",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perumahan Krakatausteel",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

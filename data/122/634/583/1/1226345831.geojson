@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338058990090: \"e75e8100-1d39-42b7-94df-94000387481d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700539
+        "gn:id":6700539,
+        "ovtr:id":"e75e8100-1d39-42b7-94df-94000387481d"
     },
     "wof:country":"ID",
     "wof:geomhash":"1870e84622f2b670546d7d9ab641d0e2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keude Aron",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

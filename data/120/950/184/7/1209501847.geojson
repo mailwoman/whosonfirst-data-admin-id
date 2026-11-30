@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640256927716: \"6a957461-7abc-454f-be83-0cbc8b23ebf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647233
+        "gn:id":8647233,
+        "ovtr:id":"6a957461-7abc-454f-be83-0cbc8b23ebf0"
     },
     "wof:country":"ID",
     "wof:geomhash":"721163de38b23db447e25cae9d887cd3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lokpikat",
     "wof:parent_id":102073345,
     "wof:placetype":"locality",

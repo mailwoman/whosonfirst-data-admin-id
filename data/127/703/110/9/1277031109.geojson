@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003925535323: \"af8220ed-67b2-4388-b536-92a40105587b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719323
+        "gn:id":6719323,
+        "ovtr:id":"af8220ed-67b2-4388-b536-92a40105587b"
     },
     "wof:country":"ID",
     "wof:geomhash":"c7b9cd3a75ae4f317092c3837894f4e9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stabatlama",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

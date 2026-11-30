@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036961638881: \"92112bbf-2eaf-4402-85bb-a6b214f771e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700305
+        "gn:id":6700305,
+        "ovtr:id":"92112bbf-2eaf-4402-85bb-a6b214f771e8"
     },
     "wof:country":"ID",
     "wof:geomhash":"6174a18a4afe8c5a268f212cfc9e60d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Buluh",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

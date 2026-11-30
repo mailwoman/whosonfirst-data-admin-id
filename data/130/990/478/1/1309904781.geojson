@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156418286486: \"373b8aaa-3e9c-4066-813a-9f5b8af1310d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467271
+        "gn:id":8467271,
+        "ovtr:id":"373b8aaa-3e9c-4066-813a-9f5b8af1310d"
     },
     "wof:country":"ID",
     "wof:geomhash":"bdee3c25bdc370af1f0138612fcc2a61",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaradanau",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842630892040: \"a804389d-ce9e-4426-b8d2-cbe719949919\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6567478
+        "gn:id":6567478,
+        "ovtr:id":"a804389d-ce9e-4426-b8d2-cbe719949919"
     },
     "wof:country":"ID",
     "wof:geomhash":"df69ad2d1ea7dd1ba6b98ccd34856b67",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wonosoroyo Kidul",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

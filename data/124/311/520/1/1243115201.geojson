@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237945394382: \"20ee97d1-3b3c-4f53-b66e-afc7439c53bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1635735
+        "gn:id":1635735,
+        "ovtr:id":"20ee97d1-3b3c-4f53-b66e-afc7439c53bd"
     },
     "wof:country":"ID",
     "wof:geomhash":"87cf8da35ddb122e84f68cd6e721374a",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medang",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

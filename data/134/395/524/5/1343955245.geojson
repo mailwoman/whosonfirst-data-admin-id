@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983537495398: \"0d376823-7344-4a4d-b3db-1f53fedfd720\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6829355
+        "gn:id":6829355,
+        "ovtr:id":"0d376823-7344-4a4d-b3db-1f53fedfd720"
     },
     "wof:country":"ID",
     "wof:geomhash":"dbe6d049edc14d161c0ee32d3ac83da5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Opoopo",
     "wof:parent_id":102073157,
     "wof:placetype":"locality",

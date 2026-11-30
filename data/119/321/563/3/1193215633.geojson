@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639963089908: \"2a9d9eb8-307e-4ce2-9ce2-d941601f4c5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733499
+        "gn:id":6733499,
+        "ovtr:id":"2a9d9eb8-307e-4ce2-9ce2-d941601f4c5a"
     },
     "wof:country":"ID",
     "wof:geomhash":"f3d746573c67080fadbe5285db3f4670",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangintungan Utara",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075625328701: \"8c4b25d5-9a04-4fa0-a956-1cad4ef20512\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508735
+        "gn:id":8508735,
+        "ovtr:id":"8c4b25d5-9a04-4fa0-a956-1cad4ef20512"
     },
     "wof:country":"ID",
     "wof:geomhash":"c1b03898f9d8c52b34086729324a4931",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungbulan",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",

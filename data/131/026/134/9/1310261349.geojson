@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827723496257: \"7676bb7b-fedf-411a-b82b-028043550e32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703332
+        "gn:id":6703332,
+        "ovtr:id":"7676bb7b-fedf-411a-b82b-028043550e32"
     },
     "wof:country":"ID",
     "wof:geomhash":"29a9a1b9fcf9948297493c84526d2e62",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumuan holbung",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

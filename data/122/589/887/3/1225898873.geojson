@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765104905857: \"a148d664-a92f-41ee-962e-35fe77fc5ec0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706116
+        "gn:id":6706116,
+        "ovtr:id":"a148d664-a92f-41ee-962e-35fe77fc5ec0"
     },
     "wof:country":"ID",
     "wof:geomhash":"04d1f3cd2ee208796f9fc872cf4b306b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lausimomo",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

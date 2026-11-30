@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505128167657: \"9dad1c17-f6c7-4da8-9015-8a0172644ef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651527
+        "gn:id":1651527,
+        "ovtr:id":"9dad1c17-f6c7-4da8-9015-8a0172644ef8"
     },
     "wof:country":"ID",
     "wof:geomhash":"185706ad1ba4524fffbdd875194e6de1",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambopadang",
     "wof:parent_id":102073105,
     "wof:placetype":"locality",

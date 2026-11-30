@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789043671439: \"44cb0a33-7fb0-43d2-ba17-458ec46ca9ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724694
+        "gn:id":6724694,
+        "ovtr:id":"44cb0a33-7fb0-43d2-ba17-458ec46ca9ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"08e4598a971cd0269847a19e66a35b27",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perdamean",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

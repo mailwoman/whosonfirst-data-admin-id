@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905072304633: \"cc1f0a24-2019-4ade-a80a-6b097138f71a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624685
+        "gn:id":1624685,
+        "ovtr:id":"cc1f0a24-2019-4ade-a80a-6b097138f71a"
     },
     "wof:country":"ID",
     "wof:geomhash":"e7dc2ddcd86ec40658318ed5aa4c41f3",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taritip",
     "wof:parent_id":102073357,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186042169994: \"218cc5fa-8573-4922-8ea3-7ebb9b1e84d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1969796
+        "gn:id":1969796,
+        "ovtr:id":"218cc5fa-8573-4922-8ea3-7ebb9b1e84d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a47d102b5c6c1d5fe512aeec61d376b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panyura",
     "wof:parent_id":102073379,
     "wof:placetype":"locality",

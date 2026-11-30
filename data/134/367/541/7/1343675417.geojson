@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041359231667: \"5062c5fe-2e99-4a1b-b67b-f819fe8f29c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1213652
+        "gn:id":1213652,
+        "ovtr:id":"5062c5fe-2e99-4a1b-b67b-f819fe8f29c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"9d09ff9d323161b94558250660e593e0",
@@ -67,7 +74,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suwatimah",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

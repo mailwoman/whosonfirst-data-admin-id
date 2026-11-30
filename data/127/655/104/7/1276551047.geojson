@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679170102541: \"9db2ed1a-6cc2-48c0-8522-de62c3c086e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706382
+        "gn:id":6706382,
+        "ovtr:id":"9db2ed1a-6cc2-48c0-8522-de62c3c086e3"
     },
     "wof:country":"ID",
     "wof:geomhash":"66ac742066329a4a6edefc36cae45dff",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Datagasue",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

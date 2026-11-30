@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090759010120: \"94286d01-54ac-4af7-8eb7-a829acbbf9b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971264
+        "gn:id":1971264,
+        "ovtr:id":"94286d01-54ac-4af7-8eb7-a829acbbf9b4"
     },
     "wof:country":"ID",
     "wof:geomhash":"16cff6c37f82f1c933a13a4532bef85b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srabi-barat",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

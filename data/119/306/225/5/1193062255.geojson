@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179476342174: \"5e74e4ed-1e24-47ff-a3ab-64cd1a59e912\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1902461
+        "gn:id":1902461,
+        "ovtr:id":"5e74e4ed-1e24-47ff-a3ab-64cd1a59e912"
     },
     "wof:country":"ID",
     "wof:geomhash":"0fdc95d69fd3d8f0488a9395de7102f5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumpangminangae",
     "wof:parent_id":102073531,
     "wof:placetype":"locality",

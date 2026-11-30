@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947749678230: \"ea8dfa3c-e200-46b6-887f-1a191115e8dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7764659
+        "gn:id":7764659,
+        "ovtr:id":"ea8dfa3c-e200-46b6-887f-1a191115e8dc"
     },
     "wof:country":"ID",
     "wof:geomhash":"f6171cac692689b46bc931c904db35fb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pamatangtengah",
     "wof:parent_id":102073053,
     "wof:placetype":"locality",

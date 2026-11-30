@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975244552236: \"247da08d-0ce2-40c8-9ee3-bc48c67b57d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728181
+        "gn:id":6728181,
+        "ovtr:id":"247da08d-0ce2-40c8-9ee3-bc48c67b57d3"
     },
     "wof:country":"ID",
     "wof:geomhash":"79bdf8503b61acbff66461aabe95d143",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ie Rhob Timur",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938727496066: \"62b35ba2-c037-421d-84f1-fa175b997dac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8627162
+        "gn:id":8627162,
+        "ovtr:id":"62b35ba2-c037-421d-84f1-fa175b997dac"
     },
     "wof:country":"ID",
     "wof:geomhash":"c14ddc02c37ac71df986dfdb863da8a6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pagaran Tonga",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110183611331: \"73529e9b-e546-42a7-967a-a8a971394c42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8361856
+        "gn:id":8361856,
+        "ovtr:id":"73529e9b-e546-42a7-967a-a8a971394c42"
     },
     "wof:country":"ID",
     "wof:geomhash":"e11a49da65328ae3084f8fabb99a1323",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuknipis",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

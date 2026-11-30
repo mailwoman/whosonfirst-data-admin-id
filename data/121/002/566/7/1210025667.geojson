@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463561782715: \"cbde84e6-2bcc-4777-a1a3-3c996d8028dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714534
+        "gn:id":6714534,
+        "ovtr:id":"cbde84e6-2bcc-4777-a1a3-3c996d8028dc"
     },
     "wof:country":"ID",
     "wof:geomhash":"c35a0659d6c425998c8c6b59e77557b2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peulalu",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

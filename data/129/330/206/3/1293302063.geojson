@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101220429528: \"f8215c4c-f392-4717-a8a3-8664bc3bf716\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708168
+        "gn:id":6708168,
+        "ovtr:id":"f8215c4c-f392-4717-a8a3-8664bc3bf716"
     },
     "wof:country":"ID",
     "wof:geomhash":"a3c6356a5f85d004d91e53ba0a907c7f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Geulumpang",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

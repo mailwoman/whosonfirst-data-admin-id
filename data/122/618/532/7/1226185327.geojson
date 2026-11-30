@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430710920759: \"08abf46c-9ef9-48af-be5f-6e9f0d6d4c59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8599807
+        "gn:id":8599807,
+        "ovtr:id":"08abf46c-9ef9-48af-be5f-6e9f0d6d4c59"
     },
     "wof:country":"ID",
     "wof:geomhash":"2195d2d976608787515b5d889af0dcb9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungairhitam",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696861129794: \"49d095b0-f7c1-4032-b243-9d01a344c2a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704048
+        "gn:id":6704048,
+        "ovtr:id":"49d095b0-f7c1-4032-b243-9d01a344c2a0"
     },
     "wof:country":"ID",
     "wof:geomhash":"38a06a82bca1de425db08afb6756a6f6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Nibong",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

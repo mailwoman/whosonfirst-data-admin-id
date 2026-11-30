@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855810752291: \"c16c1278-278f-4299-996f-6017964dada5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700552
+        "gn:id":6700552,
+        "ovtr:id":"c16c1278-278f-4299-996f-6017964dada5"
     },
     "wof:country":"ID",
     "wof:geomhash":"c1418a6f7107fd7ef3256cea73e4086a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Rayeuk",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

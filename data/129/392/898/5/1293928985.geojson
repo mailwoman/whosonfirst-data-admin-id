@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978446408271: \"754fd8bc-82d6-4439-acd3-75b432619d48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758292
+        "gn:id":6758292,
+        "ovtr:id":"754fd8bc-82d6-4439-acd3-75b432619d48"
     },
     "wof:country":"ID",
     "wof:geomhash":"39661a33e1ec9ffdd994141d1b5bc570",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cirunten Girang",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

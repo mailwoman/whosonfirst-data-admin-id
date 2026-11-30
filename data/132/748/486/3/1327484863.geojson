@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881362963100: \"c722e6a2-3426-457f-ab9f-5e6755c5e6c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1975928
+        "gn:id":1975928,
+        "ovtr:id":"c722e6a2-3426-457f-ab9f-5e6755c5e6c1"
     },
     "wof:country":"ID",
     "wof:geomhash":"c6568c6317768b20760645b964f2745d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontopadang",
     "wof:parent_id":102073433,
     "wof:placetype":"locality",

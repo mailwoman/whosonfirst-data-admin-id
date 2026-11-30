@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931179618957: \"ff18d772-e3ad-42e2-aa28-69440dcb50b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8074356
+        "gn:id":8074356,
+        "ovtr:id":"ff18d772-e3ad-42e2-aa28-69440dcb50b8"
     },
     "wof:country":"ID",
     "wof:geomhash":"9d76a2967e6324a2a6c845b46a524e22",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidadadi Wetan",
     "wof:parent_id":102072819,
     "wof:placetype":"locality",

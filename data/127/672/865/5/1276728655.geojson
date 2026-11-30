@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529816229548: \"9de80c7b-ff9c-4563-85cb-04e37aeeeb0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7586988
+        "gn:id":7586988,
+        "ovtr:id":"9de80c7b-ff9c-4563-85cb-04e37aeeeb0d"
     },
     "wof:country":"ID",
     "wof:geomhash":"b54a6e92f2e53105ae96c77969e7fb95",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontoranu",
     "wof:parent_id":102073031,
     "wof:placetype":"locality",

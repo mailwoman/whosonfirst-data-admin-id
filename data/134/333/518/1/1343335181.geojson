@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436305896545: \"17fc5846-80e2-42ae-869f-66e58370d3a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637517
+        "gn:id":1637517,
+        "ovtr:id":"17fc5846-80e2-42ae-869f-66e58370d3a9"
     },
     "wof:country":"ID",
     "wof:geomhash":"344deb71a3af8e5426384da77ffb646a",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loabakung",
     "wof:parent_id":102073389,
     "wof:placetype":"locality",

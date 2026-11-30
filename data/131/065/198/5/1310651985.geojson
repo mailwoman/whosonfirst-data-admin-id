@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086261558396: \"9984a330-fd51-4977-926d-4606d23fb4c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736071
+        "gn:id":6736071,
+        "ovtr:id":"9984a330-fd51-4977-926d-4606d23fb4c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"8c62d26750e9a35f39c6d4cddbbc3623",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buloia",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

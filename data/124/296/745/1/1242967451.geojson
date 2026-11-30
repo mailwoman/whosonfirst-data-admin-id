@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129606694010: \"30c9322f-e45e-4ade-bf8a-d12f4f25330b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6566507
+        "gn:id":6566507,
+        "ovtr:id":"30c9322f-e45e-4ade-bf8a-d12f4f25330b"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf00636556993544ce31ca8f9e1a5f91",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semawungkembaran",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

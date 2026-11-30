@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392811402935: \"b584f311-4a88-4235-a1da-2b93d13341da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6735972
+        "gn:id":6735972,
+        "ovtr:id":"b584f311-4a88-4235-a1da-2b93d13341da"
     },
     "wof:country":"ID",
     "wof:geomhash":"83fa7d00b58424272915789050276046",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bisorang",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

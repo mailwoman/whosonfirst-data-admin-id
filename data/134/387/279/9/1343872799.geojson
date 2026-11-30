@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378801336830: \"b8faaacc-75a1-46a8-b58c-17ea59d66409\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -30,7 +36,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639720
+        "gn:id":1639720,
+        "ovtr:id":"b8faaacc-75a1-46a8-b58c-17ea59d66409"
     },
     "wof:country":"ID",
     "wof:geomhash":"6f3b815f2b02946065500dd0f9cb5db3",
@@ -50,7 +57,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolorai",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459473691463: \"a5c545ab-a22f-49cc-ae15-db167ec328c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718649
+        "gn:id":6718649,
+        "ovtr:id":"a5c545ab-a22f-49cc-ae15-db167ec328c3"
     },
     "wof:country":"ID",
     "wof:geomhash":"14bc3beac4af33a2c99f87d5c2b20555",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Lawang",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

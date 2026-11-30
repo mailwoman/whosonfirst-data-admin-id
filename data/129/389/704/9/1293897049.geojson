@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453954692956: \"4c7b071b-a990-4de9-a847-e252ee8a2f22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711922
+        "gn:id":6711922,
+        "ovtr:id":"4c7b071b-a990-4de9-a847-e252ee8a2f22"
     },
     "wof:country":"ID",
     "wof:geomhash":"7424e8977eb06738d54d9ad2b731ae43",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keumuneng",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

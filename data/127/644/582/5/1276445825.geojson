@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238547705917: \"b70698fb-f45c-4869-9b20-bde8963772f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707694
+        "gn:id":6707694,
+        "ovtr:id":"b70698fb-f45c-4869-9b20-bde8963772f9"
     },
     "wof:country":"ID",
     "wof:geomhash":"bb74d0c6833e5ad09dc7a1c2b1f44145",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tongperia",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198646014316: \"19df9874-a396-4033-b737-ff0c4e37b4ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1638429
+        "gn:id":1638429,
+        "ovtr:id":"19df9874-a396-4033-b737-ff0c4e37b4ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd5c6d7511fcf2bff3be5857a9c5f5ab",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lantong",
     "wof:parent_id":102072655,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416152891904: \"77ff2227-ef84-430e-9687-a74cecd1368a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085868
+        "gn:id":7085868,
+        "ovtr:id":"77ff2227-ef84-430e-9687-a74cecd1368a"
     },
     "wof:country":"ID",
     "wof:geomhash":"35b168f4b7716cbcbde8aa5f5c0cd73f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perapen",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

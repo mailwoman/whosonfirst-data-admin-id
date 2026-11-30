@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893308585621: \"70a01571-8b4a-4858-9f3e-be3b6362434c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6258806
+        "gn:id":6258806,
+        "ovtr:id":"70a01571-8b4a-4858-9f3e-be3b6362434c"
     },
     "wof:country":"ID",
     "wof:geomhash":"b17d1766c543a3de485d51a94b4e3830",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bencak Wetan",
     "wof:parent_id":102072857,
     "wof:placetype":"locality",

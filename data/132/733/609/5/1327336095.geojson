@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538759995450: \"4834489b-65c2-4bb2-9f67-4af01c83775f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7056108
+        "gn:id":7056108,
+        "ovtr:id":"4834489b-65c2-4bb2-9f67-4af01c83775f"
     },
     "wof:country":"ID",
     "wof:geomhash":"e50586743b9d5ecd21be8da0a989a7d2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tegallinggah",
     "wof:parent_id":102072859,
     "wof:placetype":"locality",

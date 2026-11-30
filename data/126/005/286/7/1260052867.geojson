@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648274470188: \"cff757d3-02e5-444c-87d0-f32f0e56ab67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665523
+        "gn:id":7665523,
+        "ovtr:id":"cff757d3-02e5-444c-87d0-f32f0e56ab67"
     },
     "wof:country":"ID",
     "wof:geomhash":"72bd9e9d3cc9d53729cd7a55a6f6a00a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tridarmayuga",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

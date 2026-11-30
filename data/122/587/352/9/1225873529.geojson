@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727893791907: \"e681d721-4e43-4b9f-9310-faf6d9d5e853\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632074
+        "gn:id":1632074,
+        "ovtr:id":"e681d721-4e43-4b9f-9310-faf6d9d5e853"
     },
     "wof:country":"ID",
     "wof:geomhash":"2d91353a12f0d0ad1ed4a68a1e0f1655",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirputih",
     "wof:parent_id":102073049,
     "wof:placetype":"locality",

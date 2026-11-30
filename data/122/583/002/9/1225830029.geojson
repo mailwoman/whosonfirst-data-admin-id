@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380431242407: \"eb0084d0-9eb3-4d3a-a12f-86426bdc6df2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6821387
+        "gn:id":6821387,
+        "ovtr:id":"eb0084d0-9eb3-4d3a-a12f-86426bdc6df2"
     },
     "wof:country":"ID",
     "wof:geomhash":"9648cf060a18590cdccc8d24351c6f6f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatigunting",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

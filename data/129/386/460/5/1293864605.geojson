@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317961454477: \"ce371636-cd17-439b-a5f7-9b7c962da95d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9018133
+        "gn:id":9018133,
+        "ovtr:id":"ce371636-cd17-439b-a5f7-9b7c962da95d"
     },
     "wof:country":"ID",
     "wof:geomhash":"bd1741e992f3f1ac09ea6604864b377d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungbaru",
     "wof:parent_id":1108796797,
     "wof:placetype":"locality",

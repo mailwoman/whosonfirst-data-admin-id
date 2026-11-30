@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157045666154: \"7c3631b7-2b06-4a23-9206-b7e21bfd4a2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7058940
+        "gn:id":7058940,
+        "ovtr:id":"7c3631b7-2b06-4a23-9206-b7e21bfd4a2d"
     },
     "wof:country":"ID",
     "wof:geomhash":"03b3521134f55875d167f81cee7fc24f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Compangruteng",
     "wof:parent_id":102073439,
     "wof:placetype":"locality",

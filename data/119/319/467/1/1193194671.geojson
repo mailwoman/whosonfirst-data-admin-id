@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672100061843: \"11f5892b-6f65-4c03-8060-3e9d8d51d3f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568960
+        "gn:id":8568960,
+        "ovtr:id":"11f5892b-6f65-4c03-8060-3e9d8d51d3f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"9953b7208d635b4a9a65bb8c76e4b6b7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukjira",
     "wof:parent_id":1108796905,
     "wof:placetype":"locality",

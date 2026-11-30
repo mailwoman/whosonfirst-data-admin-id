@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745533725276: \"33df69b0-d154-4504-b7c5-0e496b19e264\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651454
+        "gn:id":1651454,
+        "ovtr:id":"33df69b0-d154-4504-b7c5-0e496b19e264"
     },
     "wof:country":"ID",
     "wof:geomhash":"1aa969684eef2bd07ba67964e2267396",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anabanua",
     "wof:parent_id":102073393,
     "wof:placetype":"locality",

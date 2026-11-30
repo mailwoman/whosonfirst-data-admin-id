@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770278288800: \"d2df5225-9eb6-4419-af26-e31fab22d571\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640593
+        "gn:id":8640593,
+        "ovtr:id":"d2df5225-9eb6-4419-af26-e31fab22d571"
     },
     "wof:country":"ID",
     "wof:geomhash":"8ecc04e315a2793aad12fba1f482b7ce",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungailingkar",
     "wof:parent_id":102073285,
     "wof:placetype":"locality",

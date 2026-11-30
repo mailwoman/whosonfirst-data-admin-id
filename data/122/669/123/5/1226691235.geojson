@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951887150434: \"e686a33c-5f2b-40c4-b62f-bdc2902cda19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758382
+        "gn:id":6758382,
+        "ovtr:id":"e686a33c-5f2b-40c4-b62f-bdc2902cda19"
     },
     "wof:country":"ID",
     "wof:geomhash":"c0231c5681cf339a249622e6d304ec23",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kopocibodas",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036714238367: \"89998e5a-f2d9-498c-a1e8-5f7b9fc65b83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8642058
+        "gn:id":8642058,
+        "ovtr:id":"89998e5a-f2d9-498c-a1e8-5f7b9fc65b83"
     },
     "wof:country":"ID",
     "wof:geomhash":"70cefe44176ec654c6760eea5a95daa5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarijaya",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581951895705: \"da9b8882-f146-48b8-b44e-8f96d1e94501\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732919
+        "gn:id":6732919,
+        "ovtr:id":"da9b8882-f146-48b8-b44e-8f96d1e94501"
     },
     "wof:country":"ID",
     "wof:geomhash":"e75e81a7cf8cd39362f50d51bc4f4853",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pabineang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

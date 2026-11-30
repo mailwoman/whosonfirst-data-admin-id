@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606307845032: \"391b2790-fa7f-4aa2-b10d-dc33ef7dc725\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8423212
+        "gn:id":8423212,
+        "ovtr:id":"391b2790-fa7f-4aa2-b10d-dc33ef7dc725"
     },
     "wof:country":"ID",
     "wof:geomhash":"6efcfd1da2dfc16cf51812aca556d4c5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulanganbaru",
     "wof:parent_id":102072703,
     "wof:placetype":"locality",

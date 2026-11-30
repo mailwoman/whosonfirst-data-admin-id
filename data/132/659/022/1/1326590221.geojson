@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574669269911: \"dbb2b1ed-0543-41e9-a5c3-4901a583e81c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7860183
+        "gn:id":7860183,
+        "ovtr:id":"dbb2b1ed-0543-41e9-a5c3-4901a583e81c"
     },
     "wof:country":"ID",
     "wof:geomhash":"0152a931a1e7a4c133b0cc1533d0c263",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cipanaruban",
     "wof:parent_id":102073529,
     "wof:placetype":"locality",

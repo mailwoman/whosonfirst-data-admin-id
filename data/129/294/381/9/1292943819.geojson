@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862738059802: \"9802aec4-7942-44ee-83ee-686327b508c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8624906
+        "gn:id":8624906,
+        "ovtr:id":"9802aec4-7942-44ee-83ee-686327b508c0"
     },
     "wof:country":"ID",
     "wof:geomhash":"b5c563ca139274f2b438f26c25f50740",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuksoting",
     "wof:parent_id":1108796925,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656152148479: \"586c5c4a-ac50-40de-93c5-2ed8ee0f0952\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8361493
+        "gn:id":8361493,
+        "ovtr:id":"586c5c4a-ac50-40de-93c5-2ed8ee0f0952"
     },
     "wof:country":"ID",
     "wof:geomhash":"0c81ed727e9a43f3d032946a605519cd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pajarbulan",
     "wof:parent_id":102072985,
     "wof:placetype":"locality",

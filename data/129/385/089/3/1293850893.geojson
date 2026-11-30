@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247402207966: \"46de21a3-df00-4280-a3e4-6ac2428ee855\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721310
+        "gn:id":6721310,
+        "ovtr:id":"46de21a3-df00-4280-a3e4-6ac2428ee855"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee126a4d32d36d43ba5f1b86a6fc5c1c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naga Timbol",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

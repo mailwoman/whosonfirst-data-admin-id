@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743269385074: \"40272865-327f-4f87-972b-bf7c25c140d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712596
+        "gn:id":6712596,
+        "ovtr:id":"40272865-327f-4f87-972b-bf7c25c140d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"71eddf7c45a3237aa4031e3559febc63",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantan Kemuning",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

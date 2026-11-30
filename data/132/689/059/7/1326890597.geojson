@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700901933057: \"ecd80e7b-22ae-4c4f-b59b-7a662dda83cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6593468
+        "gn:id":6593468,
+        "ovtr:id":"ecd80e7b-22ae-4c4f-b59b-7a662dda83cd"
     },
     "wof:country":"ID",
     "wof:geomhash":"4406563b02855628c1f6b4fea974b0b9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancabayawak",
     "wof:parent_id":102073449,
     "wof:placetype":"locality",

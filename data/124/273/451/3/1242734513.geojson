@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942995210561: \"b3871363-742e-4cde-b415-17beb4376bd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716157
+        "gn:id":6716157,
+        "ovtr:id":"b3871363-742e-4cde-b415-17beb4376bd6"
     },
     "wof:country":"ID",
     "wof:geomhash":"aef64abbb5ae9409e8772b471c59e7ba",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Mainu",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

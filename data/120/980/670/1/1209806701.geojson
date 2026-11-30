@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126564530047: \"75b91f1e-8bbb-4bab-8828-26a8ebf11e9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381595
+        "gn:id":6381595,
+        "ovtr:id":"75b91f1e-8bbb-4bab-8828-26a8ebf11e9e"
     },
     "wof:country":"ID",
     "wof:geomhash":"e5f375282f029fc40d9ddd4973061618",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jlamprang",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

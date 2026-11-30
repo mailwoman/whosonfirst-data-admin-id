@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562394526645: \"3f5eca4d-fc13-4c1b-9f05-fbf70b126911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624248
+        "gn:id":1624248,
+        "ovtr:id":"3f5eca4d-fc13-4c1b-9f05-fbf70b126911"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e6e8d794b3ab8943ab561bc0e9767cc",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teluktenggirik",
     "wof:parent_id":102072629,
     "wof:placetype":"locality",

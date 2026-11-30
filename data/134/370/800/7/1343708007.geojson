@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939812183012: \"93a21424-93d5-4102-b5c8-230b590f17ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6753778
+        "gn:id":6753778,
+        "ovtr:id":"93a21424-93d5-4102-b5c8-230b590f17ed"
     },
     "wof:country":"ID",
     "wof:geomhash":"518affe0d80197b47d1754198c77bd20",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leuwengdatar",
     "wof:parent_id":102072949,
     "wof:placetype":"locality",

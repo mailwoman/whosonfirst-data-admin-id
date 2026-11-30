@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589688966798: \"65312549-626b-48b9-90bc-d720aeb9386d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714443
+        "gn:id":6714443,
+        "ovtr:id":"65312549-626b-48b9-90bc-d720aeb9386d"
     },
     "wof:country":"ID",
     "wof:geomhash":"5a9f6906ea33786f9937e5e465ddb7e2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matangseuping",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

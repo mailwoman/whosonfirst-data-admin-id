@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964706299149: \"2ec8f76b-7240-4486-b68c-79070d9695aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6983619
+        "gn:id":6983619,
+        "ovtr:id":"2ec8f76b-7240-4486-b68c-79070d9695aa"
     },
     "wof:country":"ID",
     "wof:geomhash":"5681feca45eba505cf0cc37dfde7cb83",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Betebete",
     "wof:parent_id":102072695,
     "wof:placetype":"locality",

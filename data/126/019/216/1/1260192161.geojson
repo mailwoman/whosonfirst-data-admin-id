@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612428166556: \"0d0d80b1-00b6-4434-85c5-f9fd057b0779\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1213554
+        "gn:id":1213554,
+        "ovtr:id":"0d0d80b1-00b6-4434-85c5-f9fd057b0779"
     },
     "wof:country":"ID",
     "wof:geomhash":"303471db2a80783361a7068b3f2cba2f",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjung Damai",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

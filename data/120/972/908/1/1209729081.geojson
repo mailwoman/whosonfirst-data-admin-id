@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545044381904: \"483dada2-1984-4283-a37a-1369a73d4d41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214531
+        "gn:id":1214531,
+        "ovtr:id":"483dada2-1984-4283-a37a-1369a73d4d41"
     },
     "wof:country":"ID",
     "wof:geomhash":"f542e14712acf5dfb8a8fbe84ecddf60",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Sijuk Barat",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

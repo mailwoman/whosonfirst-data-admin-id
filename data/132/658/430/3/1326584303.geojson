@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158960961253: \"d920d8d9-66f4-4cbb-9484-08f3cf0f3db1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6720884
+        "gn:id":6720884,
+        "ovtr:id":"d920d8d9-66f4-4cbb-9484-08f3cf0f3db1"
     },
     "wof:country":"ID",
     "wof:geomhash":"7bd9fd550e36f1deb91590f20c738113",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatirejo",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

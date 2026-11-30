@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174977521951: \"73d8bdc1-aa31-49e1-a21e-56fe60fe69d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1638280
+        "gn:id":1638280,
+        "ovtr:id":"73d8bdc1-aa31-49e1-a21e-56fe60fe69d2"
     },
     "wof:country":"ID",
     "wof:geomhash":"f450f44bf563f577a4bf2f439533a7a6",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614714640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lawangguru",
     "wof:parent_id":102072585,
     "wof:placetype":"locality",

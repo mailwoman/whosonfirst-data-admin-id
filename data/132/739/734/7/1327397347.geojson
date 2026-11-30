@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231159984606: \"0e825b9f-4eaa-4753-9001-edc7a0e3b1c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085367
+        "gn:id":7085367,
+        "ovtr:id":"0e825b9f-4eaa-4753-9001-edc7a0e3b1c4"
     },
     "wof:country":"ID",
     "wof:geomhash":"47650bf64727620eee91e16fcf487c15",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mertakwaru",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

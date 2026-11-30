@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316927622211: \"8c5a5869-7cfe-4f8e-8552-264e3a836b08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7335000
+        "gn:id":7335000,
+        "ovtr:id":"8c5a5869-7cfe-4f8e-8552-264e3a836b08"
     },
     "wof:country":"ID",
     "wof:geomhash":"7e54091e9ac468d604e1198b8af127b7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mundukdawa",
     "wof:parent_id":102072905,
     "wof:placetype":"locality",

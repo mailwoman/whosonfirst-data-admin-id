@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024891813862: \"13014c52-650a-49cf-bc5d-1c62fe3a1e1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708135
+        "gn:id":6708135,
+        "ovtr:id":"13014c52-650a-49cf-bc5d-1c62fe3a1e1a"
     },
     "wof:country":"ID",
     "wof:geomhash":"b6412586ff806a3abc38f9a3fdb758a5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bintangku",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

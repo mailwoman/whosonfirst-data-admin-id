@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539964938704: \"264a4ff3-12b7-46b3-976d-93b9b3b78aaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1962786
+        "gn:id":1962786,
+        "ovtr:id":"264a4ff3-12b7-46b3-976d-93b9b3b78aaa"
     },
     "wof:country":"ID",
     "wof:geomhash":"fb012df3865a787ecb62c28abf3ef327",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semenggah Kidul",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

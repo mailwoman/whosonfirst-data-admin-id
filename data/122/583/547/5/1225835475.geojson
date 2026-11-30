@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531894201431: \"c6753309-0c89-4856-8bc4-bf938b2ea364\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6781949
+        "gn:id":6781949,
+        "ovtr:id":"c6753309-0c89-4856-8bc4-bf938b2ea364"
     },
     "wof:country":"ID",
     "wof:geomhash":"8874c1a06a2a03c0f1793b0f11d75087",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sembung Lor",
     "wof:parent_id":102073377,
     "wof:placetype":"locality",

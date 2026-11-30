@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709524399266: \"9045dfe4-1801-4c40-98fe-f294a816db57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8563117
+        "gn:id":8563117,
+        "ovtr:id":"9045dfe4-1801-4c40-98fe-f294a816db57"
     },
     "wof:country":"ID",
     "wof:geomhash":"40adb4f4b04c95d13cdc704218612f49",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siaroaro",
     "wof:parent_id":102072683,
     "wof:placetype":"locality",

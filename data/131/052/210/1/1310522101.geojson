@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021718655251: \"63cda7e6-b398-491c-91ad-a63d665bb02c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745732
+        "gn:id":6745732,
+        "ovtr:id":"63cda7e6-b398-491c-91ad-a63d665bb02c"
     },
     "wof:country":"ID",
     "wof:geomhash":"e64d3a29eac1a10f4a8fc93c3556922f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kemiriciut",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

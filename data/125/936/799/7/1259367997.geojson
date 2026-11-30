@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740121647815: \"93ba95bb-d323-4ba7-b65c-0048fee208ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1642953,
+        "ovtr:id":"93ba95bb-d323-4ba7-b65c-0048fee208ac",
         "wk:page":"Jabung"
     },
     "wof:country":"ID",
@@ -73,7 +80,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jabungsisir",
     "wof:parent_id":102073157,
     "wof:placetype":"locality",

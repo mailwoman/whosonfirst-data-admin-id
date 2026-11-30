@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567071384139: \"4a28c6c0-e7fb-41d0-8f6d-94b2adb8996d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526938
+        "gn:id":8526938,
+        "ovtr:id":"4a28c6c0-e7fb-41d0-8f6d-94b2adb8996d"
     },
     "wof:country":"ID",
     "wof:geomhash":"e36a7e921028474517bcc8755055d82e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaratengah",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

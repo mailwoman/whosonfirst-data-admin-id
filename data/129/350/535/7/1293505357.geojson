@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115935876803: \"53e36365-2d1e-4204-a79c-eaf33d6d52f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632611
+        "gn:id":1632611,
+        "ovtr:id":"53e36365-2d1e-4204-a79c-eaf33d6d52f9"
     },
     "wof:country":"ID",
     "wof:geomhash":"427a529455d821c02a3af6fac1c88a9c",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paninjawan",
     "wof:parent_id":102072683,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030052413475: \"deb0f4ff-c98b-46ff-ae7f-77aa433909ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647626
+        "gn:id":8647626,
+        "ovtr:id":"deb0f4ff-c98b-46ff-ae7f-77aa433909ae"
     },
     "wof:country":"ID",
     "wof:geomhash":"c459ff5797f1fc0dec5f8bc09a653bfa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukmesjid",
     "wof:parent_id":102072791,
     "wof:placetype":"locality",

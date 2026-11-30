@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765444670414: \"df3260d2-98a3-4b40-aae4-8dc91ec04e3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640594
+        "gn:id":8640594,
+        "ovtr:id":"df3260d2-98a3-4b40-aae4-8dc91ec04e3b"
     },
     "wof:country":"ID",
     "wof:geomhash":"95fd61faaf0c6862a0cbe304eecac0c8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantaugedang",
     "wof:parent_id":102073285,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770083923416: \"ac9012be-9027-45b7-860a-ce262127562f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1645034
+        "gn:id":1645034,
+        "ovtr:id":"ac9012be-9027-45b7-860a-ce262127562f"
     },
     "wof:country":"ID",
     "wof:geomhash":"6ec12d4d84830380bd168ffafd5608c0",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dusuntua",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593452601971: \"bd8b0ff9-6818-4f49-b8ab-f96e409a02fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8530692
+        "gn:id":8530692,
+        "ovtr:id":"bd8b0ff9-6818-4f49-b8ab-f96e409a02fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"22d9506466814a8634462faf1f1ef309",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bofuer",
     "wof:parent_id":102073445,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964722372742: \"a5bda0a4-fb6e-4a03-8023-b94e2b9d7d69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471222
+        "gn:id":8471222,
+        "ovtr:id":"a5bda0a4-fb6e-4a03-8023-b94e2b9d7d69"
     },
     "wof:country":"ID",
     "wof:geomhash":"690b045f5266305b0640ec3dc056ac1f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sebrangtunggal",
     "wof:parent_id":102073577,
     "wof:placetype":"locality",

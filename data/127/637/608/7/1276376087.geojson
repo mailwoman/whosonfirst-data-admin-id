@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173963515743: \"f8c979c6-7b90-4dbd-b843-b0c0febaa626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736315
+        "gn:id":6736315,
+        "ovtr:id":"f8c979c6-7b90-4dbd-b843-b0c0febaa626"
     },
     "wof:country":"ID",
     "wof:geomhash":"80a30888a973b387aa954c8af671fdff",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Homebase",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

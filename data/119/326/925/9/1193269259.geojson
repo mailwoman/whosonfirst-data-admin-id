@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923537659900: \"1be81461-408c-4617-a375-d1f04fd53d92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1933632
+        "gn:id":1933632,
+        "ovtr:id":"1be81461-408c-4617-a375-d1f04fd53d92"
     },
     "wof:country":"ID",
     "wof:geomhash":"54837603e960ed310c3e0ca4cc8baf19",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Setabalan",
     "wof:parent_id":102072907,
     "wof:placetype":"locality",

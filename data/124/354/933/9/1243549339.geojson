@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557857600141: \"cb04fb1c-8cf6-4c86-a412-34fe6883290f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6828803
+        "gn:id":6828803,
+        "ovtr:id":"cb04fb1c-8cf6-4c86-a412-34fe6883290f"
     },
     "wof:country":"ID",
     "wof:geomhash":"d21d5600ef7f5dac2f8997caf79e8a0d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bugul Lor",
     "wof:parent_id":102072669,
     "wof:placetype":"locality",

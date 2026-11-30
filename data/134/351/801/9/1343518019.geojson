@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949080751920: \"7a9e5582-3e9c-4b62-8137-551fc16fe380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215521
+        "gn:id":1215521,
+        "ovtr:id":"7a9e5582-3e9c-4b62-8137-551fc16fe380"
     },
     "wof:country":"ID",
     "wof:geomhash":"72c105c27b546a5f9698cbe6c34a2e6c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondok Bahlias",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

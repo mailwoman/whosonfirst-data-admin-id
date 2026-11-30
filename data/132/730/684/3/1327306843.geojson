@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404996462847: \"9cda0622-89b0-41ef-a15a-020e169d9bf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8363940
+        "gn:id":8363940,
+        "ovtr:id":"9cda0622-89b0-41ef-a15a-020e169d9bf4"
     },
     "wof:country":"ID",
     "wof:geomhash":"e5325fbe0b24c61179cbae22ffed06d0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungaman",
     "wof:parent_id":102072989,
     "wof:placetype":"locality",

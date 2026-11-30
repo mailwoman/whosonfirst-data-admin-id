@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993588921089: \"3ee89b46-a070-4d2c-98e8-31b065b4ee96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1636730
+        "gn:id":1636730,
+        "ovtr:id":"3ee89b46-a070-4d2c-98e8-31b065b4ee96"
     },
     "wof:country":"ID",
     "wof:geomhash":"88a97d232eb7e6319e2e048bfdb7380b",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungsawah",
     "wof:parent_id":102073501,
     "wof:placetype":"locality",

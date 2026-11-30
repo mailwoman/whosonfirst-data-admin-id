@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466299097592: \"0403559b-c3e1-44b3-aa65-68d140157dc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711585
+        "gn:id":6711585,
+        "ovtr:id":"0403559b-c3e1-44b3-aa65-68d140157dc2"
     },
     "wof:country":"ID",
     "wof:geomhash":"5c7a5da74a8423806fb6a46ee5ff5388",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunung Samarenda",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

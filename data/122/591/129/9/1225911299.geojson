@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808963733725: \"5987ab3c-d6ed-4112-8a93-9893cf002fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702326
+        "gn:id":6702326,
+        "ovtr:id":"5987ab3c-d6ed-4112-8a93-9893cf002fbf"
     },
     "wof:country":"ID",
     "wof:geomhash":"9a602accec06cc32f3fe74ea42bf52bf",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayubesar",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635261337361: \"eff43cdb-8860-407a-b3c3-8f4f8da34727\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736240
+        "gn:id":6736240,
+        "ovtr:id":"eff43cdb-8860-407a-b3c3-8f4f8da34727"
     },
     "wof:country":"ID",
     "wof:geomhash":"e54bc6926419976d93b4736be51d25a5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tammuloe",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

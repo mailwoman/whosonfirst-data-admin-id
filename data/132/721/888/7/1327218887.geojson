@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891940050530: \"ed9297bb-ac62-4d9d-8bef-10867ee11fb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6865320
+        "gn:id":6865320,
+        "ovtr:id":"ed9297bb-ac62-4d9d-8bef-10867ee11fb9"
     },
     "wof:country":"ID",
     "wof:geomhash":"b5d17bdf2f0986c048de06d200fe43be",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangpacar",
     "wof:parent_id":102073377,
     "wof:placetype":"locality",

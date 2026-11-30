@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179947726565: \"c0da0b68-31e1-49f3-873e-8962b050f1bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644627
+        "gn:id":1644627,
+        "ovtr:id":"c0da0b68-31e1-49f3-873e-8962b050f1bf"
     },
     "wof:country":"ID",
     "wof:geomhash":"a51a7dd447d53cc787d2e5cda5163325",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gajahmati",
     "wof:parent_id":102073247,
     "wof:placetype":"locality",

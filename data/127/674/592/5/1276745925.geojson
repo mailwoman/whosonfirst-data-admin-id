@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617030205574: \"53ae4e41-cd75-4a4c-ae83-fd3f3870e25f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639517
+        "gn:id":1639517,
+        "ovtr:id":"53ae4e41-cd75-4a4c-ae83-fd3f3870e25f"
     },
     "wof:country":"ID",
     "wof:geomhash":"cffa0e6151021e8e9e10e2e81576461d",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotadalam",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

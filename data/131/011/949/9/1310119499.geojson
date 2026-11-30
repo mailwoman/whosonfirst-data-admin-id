@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057724561402: \"d7fcab38-8973-4a39-81e8-d4c59a84852d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721911
+        "gn:id":6721911,
+        "ovtr:id":"d7fcab38-8973-4a39-81e8-d4c59a84852d"
     },
     "wof:country":"ID",
     "wof:geomhash":"d4a90202b97aca7b19e73db845000526",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lidahtanah",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

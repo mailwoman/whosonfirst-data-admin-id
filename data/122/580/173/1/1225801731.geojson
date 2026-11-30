@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761227913779: \"b5500b1e-eb81-4b62-85c2-2b3694eb0e1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721220
+        "gn:id":6721220,
+        "ovtr:id":"b5500b1e-eb81-4b62-85c2-2b3694eb0e1a"
     },
     "wof:country":"ID",
     "wof:geomhash":"6dbf4d1b2cc009916dd5700dc1412a70",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematang Biara Dua",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

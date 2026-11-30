@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056962306749: \"4be37a95-dc81-474b-a285-da62f9867614\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471668
+        "gn:id":8471668,
+        "ovtr:id":"4be37a95-dc81-474b-a285-da62f9867614"
     },
     "wof:country":"ID",
     "wof:geomhash":"91de5e1f4152419056fb7980782cf2f6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panembang",
     "wof:parent_id":1108796789,
     "wof:placetype":"locality",

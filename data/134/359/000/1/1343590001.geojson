@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878330175757: \"ea6f1958-b7d6-42b0-a698-2cbe3d86d1fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634251
+        "gn:id":1634251,
+        "ovtr:id":"ea6f1958-b7d6-42b0-a698-2cbe3d86d1fc"
     },
     "wof:country":"ID",
     "wof:geomhash":"954f269c99c649f8ad56e4f58b8893c9",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1795729658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Negeribesar",
     "wof:parent_id":102072635,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029959908496: \"eb87b74c-f4ef-46e1-98d2-065810dcaa1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630693
+        "gn:id":1630693,
+        "ovtr:id":"eb87b74c-f4ef-46e1-98d2-065810dcaa1b"
     },
     "wof:country":"ID",
     "wof:geomhash":"20f3b3815444ce75f2eb3a68c7347921",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prabumenang Lama",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923185111281: \"37fd5b7a-a6c6-4c41-80c4-34e865c4385b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7780579
+        "gn:id":7780579,
+        "ovtr:id":"37fd5b7a-a6c6-4c41-80c4-34e865c4385b"
     },
     "wof:country":"ID",
     "wof:geomhash":"149750dbb22fd7ac9f33a378faca2953",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hariang",
     "wof:parent_id":102073209,
     "wof:placetype":"locality",

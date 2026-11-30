@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762669678030: \"c50e6ddf-06c5-4122-ab96-d55ef76f89cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8641898
+        "gn:id":8641898,
+        "ovtr:id":"c50e6ddf-06c5-4122-ab96-d55ef76f89cc"
     },
     "wof:country":"ID",
     "wof:geomhash":"9f7d479316c870312906e1abd5fbc8ae",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giriagung",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256601402304: \"8b5456a8-8ff8-49c3-bf20-d1f101e39ad4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702538
+        "gn:id":6702538,
+        "ovtr:id":"8b5456a8-8ff8-49c3-bf20-d1f101e39ad4"
     },
     "wof:country":"ID",
     "wof:geomhash":"4a398d1c387d49784370f331b40855e4",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Tampu",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

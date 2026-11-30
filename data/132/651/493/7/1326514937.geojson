@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139833201581: \"fe44c898-0ab2-43af-a6b5-3500a6852d3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6832534
+        "gn:id":6832534,
+        "ovtr:id":"fe44c898-0ab2-43af-a6b5-3500a6852d3a"
     },
     "wof:country":"ID",
     "wof:geomhash":"2d94ac69f2c965cf7be05c4802e87a29",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambikerep",
     "wof:parent_id":102072747,
     "wof:placetype":"locality",

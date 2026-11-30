@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337819690648: \"fc1b62ce-b37f-4b1d-9b35-131070e8b20f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1961498
+        "gn:id":1961498,
+        "ovtr:id":"fc1b62ce-b37f-4b1d-9b35-131070e8b20f"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd1d1d8ce24875d9bdda61b68587a88b",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cireod",
     "wof:parent_id":1108796793,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805127576006: \"49ec8abb-43b9-4204-a5f0-8801d67ef716\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2012184
+        "gn:id":2012184,
+        "ovtr:id":"49ec8abb-43b9-4204-a5f0-8801d67ef716"
     },
     "wof:country":"ID",
     "wof:geomhash":"502292f8910376ed712c7076fbff34ae",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pucungsawit",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

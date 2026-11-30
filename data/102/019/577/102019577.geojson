@@ -13,6 +13,12 @@
     "iso:country":"ID",
     "lbl:latitude":-7.651097,
     "lbl:longitude":112.687787,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109174281430: \"de5c688e-eedd-474c-a257-f74ca2fc3075\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-7.651097,
     "mps:longitude":112.687787,
     "mz:hierarchy_label":1,
@@ -52,6 +58,7 @@
     "wof:concordances":{
         "gn:id":1632859,
         "gp:id":1044069,
+        "ovtr:id":"de5c688e-eedd-474c-a257-f74ca2fc3075",
         "qs:id":133688,
         "qs_pg:id":133688
     },
@@ -78,7 +85,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614713068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandakan",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

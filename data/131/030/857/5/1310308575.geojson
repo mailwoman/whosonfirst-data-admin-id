@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622235788515: \"cb12bb51-20bf-4914-bb8d-4b7a6c65cf93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711865
+        "gn:id":6711865,
+        "ovtr:id":"cb12bb51-20bf-4914-bb8d-4b7a6c65cf93"
     },
     "wof:country":"ID",
     "wof:geomhash":"f0936a53b07cf7fb9d5da2b6d4468b09",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Gajah",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

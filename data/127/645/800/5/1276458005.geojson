@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013559014461: \"116f0a53-458d-4a39-b331-d94014f71af9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624281
+        "gn:id":1624281,
+        "ovtr:id":"116f0a53-458d-4a39-b331-d94014f71af9"
     },
     "wof:country":"ID",
     "wof:geomhash":"2798975a531a8ada57a6cb26e2713337",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukmelano",
     "wof:parent_id":1108796795,
     "wof:placetype":"locality",

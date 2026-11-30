@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871259227349: \"eb33122b-be0a-4b27-9b2b-3aa729c6ba11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562753
+        "gn:id":6562753,
+        "ovtr:id":"eb33122b-be0a-4b27-9b2b-3aa729c6ba11"
     },
     "wof:country":"ID",
     "wof:geomhash":"aee979186ed5ce24c3bb886b334a0247",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalibeninggunung",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

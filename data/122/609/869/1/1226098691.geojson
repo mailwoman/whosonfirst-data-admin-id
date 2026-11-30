@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898054766576: \"7d43a2c2-046b-465f-8bb4-b2fdc5af97e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704385
+        "gn:id":6704385,
+        "ovtr:id":"7d43a2c2-046b-465f-8bb4-b2fdc5af97e1"
     },
     "wof:country":"ID",
     "wof:geomhash":"59b898e5e7e9f0606c643b7f8f7c0b55",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sigiriinggiring",
     "wof:parent_id":102073175,
     "wof:placetype":"locality",

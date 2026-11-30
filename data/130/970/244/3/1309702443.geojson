@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289376747775: \"9c8c2682-c3e5-495b-b1fd-09df99a82940\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971679
+        "gn:id":1971679,
+        "ovtr:id":"9c8c2682-c3e5-495b-b1fd-09df99a82940"
     },
     "wof:country":"ID",
     "wof:geomhash":"b40f8d3dc54fb0dc7844cf556bccc447",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mojo Tengah",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

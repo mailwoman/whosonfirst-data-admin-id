@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742707044467: \"56382173-8b17-4269-baba-f71623188acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568806
+        "gn:id":8568806,
+        "ovtr:id":"56382173-8b17-4269-baba-f71623188acc"
     },
     "wof:country":"ID",
     "wof:geomhash":"842673fefdb019edc8ce9ccb2d2ad9a5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batupapan",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

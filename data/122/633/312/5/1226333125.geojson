@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436091557166: \"67ec5c97-6bb5-41f8-b593-2aa85837f62b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257290
+        "gn:id":6257290,
+        "ovtr:id":"67ec5c97-6bb5-41f8-b593-2aa85837f62b"
     },
     "wof:country":"ID",
     "wof:geomhash":"11acfcfeadfe44a50f97e7f0e1226a8a",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krikisan",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

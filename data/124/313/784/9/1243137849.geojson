@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275251168292: \"ca2b4b0d-c89b-4ae5-a449-9cc4b3356c80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8433374
+        "gn:id":8433374,
+        "ovtr:id":"ca2b4b0d-c89b-4ae5-a449-9cc4b3356c80"
     },
     "wof:country":"ID",
     "wof:geomhash":"cab899617aa82b3d4a6f88d4ea25e4d5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lewobele",
     "wof:parent_id":102072817,
     "wof:placetype":"locality",

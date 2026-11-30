@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786108475229: \"8a7d5976-d0d1-4934-af03-a0a9769b76b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526872
+        "gn:id":8526872,
+        "ovtr:id":"8a7d5976-d0d1-4934-af03-a0a9769b76b3"
     },
     "wof:country":"ID",
     "wof:geomhash":"b26b0b0b872a95f3e3dca4bbe2e90835",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pagerdin",
     "wof:parent_id":102073409,
     "wof:placetype":"locality",

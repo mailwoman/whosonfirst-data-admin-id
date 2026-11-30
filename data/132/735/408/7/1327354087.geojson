@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448798547295: \"dd9e04bc-7be1-4bb4-a429-c55000f1bad8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6743039
+        "gn:id":6743039,
+        "ovtr:id":"dd9e04bc-7be1-4bb4-a429-c55000f1bad8"
     },
     "wof:country":"ID",
     "wof:geomhash":"45934aa01a6222245a1ef9aebcd0f827",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sekoplah",
     "wof:parent_id":102072913,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315023155843: \"0f7ce8bf-4221-494e-8eb9-78c8e6cba9ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8636593
+        "gn:id":8636593,
+        "ovtr:id":"0f7ce8bf-4221-494e-8eb9-78c8e6cba9ec"
     },
     "wof:country":"ID",
     "wof:geomhash":"e0c6f7e6207e9f888d642479765f741f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumban Matung",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356338643528: \"ecea5ca8-0095-465f-80c0-335f53fff529\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085726
+        "gn:id":7085726,
+        "ovtr:id":"ecea5ca8-0095-465f-80c0-335f53fff529"
     },
     "wof:country":"ID",
     "wof:geomhash":"6860889566ee4c16f41f146a70c9cc19",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abiantubuh",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

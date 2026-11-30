@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622507007830: \"03d18498-667f-41c0-a710-2221b7f9281d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8362526
+        "gn:id":8362526,
+        "ovtr:id":"03d18498-667f-41c0-a710-2221b7f9281d"
     },
     "wof:country":"ID",
     "wof:geomhash":"d389a738cc94c02c53d4b83f800c9a12",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pisangbaru",
     "wof:parent_id":102072943,
     "wof:placetype":"locality",

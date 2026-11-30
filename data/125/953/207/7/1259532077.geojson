@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743631468158: \"ff205d8d-ab10-4abd-a3c8-5f73afcba589\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758546
+        "gn:id":6758546,
+        "ovtr:id":"ff205d8d-ab10-4abd-a3c8-5f73afcba589"
     },
     "wof:country":"ID",
     "wof:geomhash":"32a3ac113789290338185ec3691e0bde",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirbotung",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

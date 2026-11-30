@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576645985854: \"32fac7b2-5a9a-42ce-b8c0-706edd641c81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733283
+        "gn:id":6733283,
+        "ovtr:id":"32fac7b2-5a9a-42ce-b8c0-706edd641c81"
     },
     "wof:country":"ID",
     "wof:geomhash":"ca4d3e6ff986bc839f81427ee1bafeef",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karampa",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

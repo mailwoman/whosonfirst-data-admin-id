@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322432528410: \"b1290c95-92a3-43de-b03d-dbacd49a0c39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708186
+        "gn:id":6708186,
+        "ovtr:id":"b1290c95-92a3-43de-b03d-dbacd49a0c39"
     },
     "wof:country":"ID",
     "wof:geomhash":"a7394cd7dee379dd1a83b0dbb931b8bc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blangpaseh",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

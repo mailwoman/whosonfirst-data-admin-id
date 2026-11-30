@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718722806009: \"ef935b87-9040-4ab4-bd07-30e1536ca845\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7339584
+        "gn:id":7339584,
+        "ovtr:id":"ef935b87-9040-4ab4-bd07-30e1536ca845"
     },
     "wof:country":"ID",
     "wof:geomhash":"4be3c0b4a8cd8dcd2c36bef7209e7342",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Setiling",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

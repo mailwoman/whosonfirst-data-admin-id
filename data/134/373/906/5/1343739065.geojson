@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171656711486: \"11720592-803d-4943-b1f8-528539403b57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8476682
+        "gn:id":8476682,
+        "ovtr:id":"11720592-803d-4943-b1f8-528539403b57"
     },
     "wof:country":"ID",
     "wof:geomhash":"a1ec33d12ce6787b7cb95c47130a881e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukkemuning",
     "wof:parent_id":102072791,
     "wof:placetype":"locality",

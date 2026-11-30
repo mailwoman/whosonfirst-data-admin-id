@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160335311810: \"bd890e6d-086b-41f5-8087-e2860d357a16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721163
+        "gn:id":6721163,
+        "ovtr:id":"bd890e6d-086b-41f5-8087-e2860d357a16"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a9fb3c617c526bfd7b5c89c913688f1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paluh Sebaji",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

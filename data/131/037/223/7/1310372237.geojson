@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885208442999: \"c08d7e81-dfce-4b25-8a40-8ee5e7ccc5e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8636919
+        "gn:id":8636919,
+        "ovtr:id":"c08d7e81-dfce-4b25-8a40-8ee5e7ccc5e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"a8980999785af6f00cb8f7bb95cd4c48",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Janjimarapat",
     "wof:parent_id":102072711,
     "wof:placetype":"locality",

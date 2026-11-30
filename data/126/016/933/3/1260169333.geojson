@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473586788859: \"8f2cfc7c-4aa3-4190-be27-55a0211948c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9022261
+        "gn:id":9022261,
+        "ovtr:id":"8f2cfc7c-4aa3-4190-be27-55a0211948c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b7dfd81ab769683cbd6e160db6425ca",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaibetung",
     "wof:parent_id":102073007,
     "wof:placetype":"locality",

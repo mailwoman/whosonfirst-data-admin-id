@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167366584927: \"1a5b1c5c-c14a-4f14-bd24-7a3fea92e4ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6735913
+        "gn:id":6735913,
+        "ovtr:id":"1a5b1c5c-c14a-4f14-bd24-7a3fea92e4ac"
     },
     "wof:country":"ID",
     "wof:geomhash":"a024db7c349043581785d0ab8eca9dbc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karabosi",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

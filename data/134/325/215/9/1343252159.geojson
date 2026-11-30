@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136621466100: \"012fbfb2-4923-4d71-9d9a-a53a08aa94b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7084798
+        "gn:id":7084798,
+        "ovtr:id":"012fbfb2-4923-4d71-9d9a-a53a08aa94b3"
     },
     "wof:country":"ID",
     "wof:geomhash":"ff3b203b86b9020af24b9b9b6a1c5503",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badolan",
     "wof:parent_id":102073373,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225960875257: \"1408167a-5666-4b93-8a62-67187add377b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7051554
+        "gn:id":7051554,
+        "ovtr:id":"1408167a-5666-4b93-8a62-67187add377b"
     },
     "wof:country":"ID",
     "wof:geomhash":"fe0cb956a31513bfac2a5cd65c4bcd34",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kepanjen Kidul",
     "wof:parent_id":102072967,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320138221273: \"da9e2b6e-d4cc-4146-a157-62f6ea5af5cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721912
+        "gn:id":6721912,
+        "ovtr:id":"da9e2b6e-d4cc-4146-a157-62f6ea5af5cb"
     },
     "wof:country":"ID",
     "wof:geomhash":"6e300c453cffad8d9f66fc1f0d1d3195",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Delimuda Ilir",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

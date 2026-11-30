@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269283317427: \"805212b1-ed3c-4c2f-8bce-8aac613e77b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215339
+        "gn:id":1215339,
+        "ovtr:id":"805212b1-ed3c-4c2f-8bce-8aac613e77b5"
     },
     "wof:country":"ID",
     "wof:geomhash":"ed0733db968be1e9d049119d9570a8c0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Jruen",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

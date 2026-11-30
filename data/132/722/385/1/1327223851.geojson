@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871107244308: \"1f070642-196e-4e9a-9fa8-aa2589bc50da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8080544
+        "gn:id":8080544,
+        "ovtr:id":"1f070642-196e-4e9a-9fa8-aa2589bc50da"
     },
     "wof:country":"ID",
     "wof:geomhash":"1aa201f3bd1f66b997ed887191721b58",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandangmerak",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

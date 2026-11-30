@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036441680892: \"7900d117-fe42-4514-8f75-4b73d6a300df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719180
+        "gn:id":6719180,
+        "ovtr:id":"7900d117-fe42-4514-8f75-4b73d6a300df"
     },
     "wof:country":"ID",
     "wof:geomhash":"17279d20148cfb616798b2ea5a9f1b79",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uteun Gelinggang",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

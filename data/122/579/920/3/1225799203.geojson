@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256323415324: \"8c37d031-9b48-43c2-aafa-99d0bca4bfad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6753457
+        "gn:id":6753457,
+        "ovtr:id":"8c37d031-9b48-43c2-aafa-99d0bca4bfad"
     },
     "wof:country":"ID",
     "wof:geomhash":"d6886d80b573695ff03fbd5a699b9f8d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tegallongok",
     "wof:parent_id":102073053,
     "wof:placetype":"locality",

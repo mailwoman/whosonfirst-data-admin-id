@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327680530210: \"cb2db81a-7c4f-4e38-93f1-c1c45035aafb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6768057
+        "gn:id":6768057,
+        "ovtr:id":"cb2db81a-7c4f-4e38-93f1-c1c45035aafb"
     },
     "wof:country":"ID",
     "wof:geomhash":"27ffcbcdaea7caf63bd1eb2f9c0e6ba6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leuwijawa",
     "wof:parent_id":102073417,
     "wof:placetype":"locality",

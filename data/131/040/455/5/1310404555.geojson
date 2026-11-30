@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354326335945: \"9110a038-a725-4f02-b8d1-30d7b7a5f71f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454102
+        "gn:id":8454102,
+        "ovtr:id":"9110a038-a725-4f02-b8d1-30d7b7a5f71f"
     },
     "wof:country":"ID",
     "wof:geomhash":"152e67cfd87561bfea50576638b2a482",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangkemuning",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

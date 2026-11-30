@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092701587594: \"2c113301-5b7d-4ab7-a6a1-8ea8cf4eae55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716660
+        "gn:id":6716660,
+        "ovtr:id":"2c113301-5b7d-4ab7-a6a1-8ea8cf4eae55"
     },
     "wof:country":"ID",
     "wof:geomhash":"136bccc669c6ad8567a31aa035b7018e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dusunpengkolan",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

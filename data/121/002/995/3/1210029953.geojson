@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917372716675: \"788b0786-5b16-44d9-8638-1f4e3f3ddfaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1473527
+        "gn:id":1473527,
+        "ovtr:id":"788b0786-5b16-44d9-8638-1f4e3f3ddfaf"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f051d1593a607aa79f75ffab86a9f93",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasir Putih",
     "wof:parent_id":102072659,
     "wof:placetype":"locality",

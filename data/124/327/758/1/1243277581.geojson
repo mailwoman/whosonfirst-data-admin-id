@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615049261879: \"49f5dc51-07f4-4b72-93c4-e68621f339f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706360
+        "gn:id":6706360,
+        "ovtr:id":"49f5dc51-07f4-4b72-93c4-e68621f339f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"7b6bb2c280b37d15c55fff42aa6c656b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keunatoi",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

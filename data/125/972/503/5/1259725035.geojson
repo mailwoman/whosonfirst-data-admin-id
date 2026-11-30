@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279483278607: \"8f314121-7dd6-4de5-a090-7db8ae890501\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -98,7 +104,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471488
+        "gn:id":8471488,
+        "ovtr:id":"8f314121-7dd6-4de5-a090-7db8ae890501"
     },
     "wof:country":"ID",
     "wof:geomhash":"486b0deaf80fb628662e40fa6e931a92",
@@ -119,7 +126,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1636502455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Martapura",
     "wof:parent_id":1108796969,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775150026468: \"dafcf6e1-a279-4be5-a73c-12a4b1827f57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701860
+        "gn:id":6701860,
+        "ovtr:id":"dafcf6e1-a279-4be5-a73c-12a4b1827f57"
     },
     "wof:country":"ID",
     "wof:geomhash":"fb712edbc99b2b1e46b23abe39a635b3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotarih Baru",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

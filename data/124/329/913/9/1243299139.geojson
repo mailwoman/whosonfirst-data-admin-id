@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431422213768: \"5fa3e175-cad3-4a13-b881-8630a0a2fcd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6698243
+        "gn:id":6698243,
+        "ovtr:id":"5fa3e175-cad3-4a13-b881-8630a0a2fcd7"
     },
     "wof:country":"ID",
     "wof:geomhash":"3d1f3146bf6c339be850c844e95d89a3",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ranoiapo",
     "wof:parent_id":1108796957,
     "wof:placetype":"locality",

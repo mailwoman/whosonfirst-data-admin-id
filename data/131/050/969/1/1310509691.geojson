@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261391452679: \"181c788e-4811-4cb6-a115-57d61a78ee38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8423198
+        "gn:id":8423198,
+        "ovtr:id":"181c788e-4811-4cb6-a115-57d61a78ee38"
     },
     "wof:country":"ID",
     "wof:geomhash":"71c0d13c15ccbd1d47cc9f10ec964f2a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sebonipil",
     "wof:parent_id":102072703,
     "wof:placetype":"locality",

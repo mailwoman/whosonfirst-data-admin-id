@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075050076429: \"b6d66bd5-1dbb-40c1-add7-f38096799891\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6832524
+        "gn:id":6832524,
+        "ovtr:id":"b6d66bd5-1dbb-40c1-add7-f38096799891"
     },
     "wof:country":"ID",
     "wof:geomhash":"6e508f3b48450fe7c3e0b3bdefbb1241",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jelumpang",
     "wof:parent_id":102072747,
     "wof:placetype":"locality",

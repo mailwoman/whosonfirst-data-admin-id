@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651416976990: \"7ab0e195-c009-4f6f-adb5-8d685eeb5f23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508557
+        "gn:id":8508557,
+        "ovtr:id":"7ab0e195-c009-4f6f-adb5-8d685eeb5f23"
     },
     "wof:country":"ID",
     "wof:geomhash":"98a98da6e178a8c7ee36d8b9a9387d75",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payuputat",
     "wof:parent_id":102072815,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241945467622: \"a055d589-df4a-4a26-b785-6d9b44cca7be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715271
+        "gn:id":6715271,
+        "ovtr:id":"a055d589-df4a-4a26-b785-6d9b44cca7be"
     },
     "wof:country":"ID",
     "wof:geomhash":"747bde99d94773cc26d45bf1793883c1",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutambaru",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

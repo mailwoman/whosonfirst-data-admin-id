@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849687970042: \"00808e54-61c4-46f3-bf52-10753645416b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827098
+        "gn:id":6827098,
+        "ovtr:id":"00808e54-61c4-46f3-bf52-10753645416b"
     },
     "wof:country":"ID",
     "wof:geomhash":"b590e3129d303793662dd8e14c8ddf88",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Getan Kidul",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

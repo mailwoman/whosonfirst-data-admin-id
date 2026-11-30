@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722095066414: \"acfa10ef-cade-4348-b5b5-975011c900e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252475
+        "gn:id":6252475,
+        "ovtr:id":"acfa10ef-cade-4348-b5b5-975011c900e5"
     },
     "wof:country":"ID",
     "wof:geomhash":"e93163f55582e04483126755672e6672",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dersan Kulon",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025586843408: \"88534376-7f13-4c3a-955a-8e1cb993ea6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7335614
+        "gn:id":7335614,
+        "ovtr:id":"88534376-7f13-4c3a-955a-8e1cb993ea6f"
     },
     "wof:country":"ID",
     "wof:geomhash":"2010071c333a4769b315974ab551b34d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balelando",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

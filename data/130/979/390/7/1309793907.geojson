@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653549141540: \"0434c4ab-e55f-43a2-8580-64943bfdee43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8430911
+        "gn:id":8430911,
+        "ovtr:id":"0434c4ab-e55f-43a2-8580-64943bfdee43"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ac43895c25ee48ac3cbd45a39f3d110",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayutanam",
     "wof:parent_id":102073323,
     "wof:placetype":"locality",

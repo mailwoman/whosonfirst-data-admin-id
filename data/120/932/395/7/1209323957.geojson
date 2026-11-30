@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607668051939: \"aea4ea7f-4b85-43af-9b6a-2dcb6f294683\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718587
+        "gn:id":6718587,
+        "ovtr:id":"aea4ea7f-4b85-43af-9b6a-2dcb6f294683"
     },
     "wof:country":"ID",
     "wof:geomhash":"79b072813ccf1ae46712ecbe23398abf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Meucat",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

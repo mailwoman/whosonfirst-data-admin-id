@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890266092578: \"d1e3ac45-0df2-415a-8b09-ab41918c9b44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454273
+        "gn:id":8454273,
+        "ovtr:id":"d1e3ac45-0df2-415a-8b09-ab41918c9b44"
     },
     "wof:country":"ID",
     "wof:geomhash":"8366c2aba23281e78646a1607f55ad23",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondokkandang",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

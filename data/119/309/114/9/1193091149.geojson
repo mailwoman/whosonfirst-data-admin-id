@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237085654125: \"3e3f33b7-6c06-426e-ba88-5568cb5501a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6767911
+        "gn:id":6767911,
+        "ovtr:id":"3e3f33b7-6c06-426e-ba88-5568cb5501a1"
     },
     "wof:country":"ID",
     "wof:geomhash":"fb1911a24872eea3690e0f86c637cc41",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangrango",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

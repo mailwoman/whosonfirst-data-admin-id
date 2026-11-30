@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295765865562: \"cdf5f560-6ad8-4246-9834-d6771036cb03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455479
+        "gn:id":7455479,
+        "ovtr:id":"cdf5f560-6ad8-4246-9834-d6771036cb03"
     },
     "wof:country":"ID",
     "wof:geomhash":"22c312f76cb71dc0de1843b0bf5aeedd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teresgenit",
     "wof:parent_id":1108796847,
     "wof:placetype":"locality",

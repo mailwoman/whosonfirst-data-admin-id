@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8652699638067: \"656fc4a4-9318-4061-aa3c-e722aea714dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7666501
+        "gn:id":7666501,
+        "ovtr:id":"656fc4a4-9318-4061-aa3c-e722aea714dd"
     },
     "wof:country":"ID",
     "wof:geomhash":"720bc3008ada4effda169eea01ff14d5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungrejo",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

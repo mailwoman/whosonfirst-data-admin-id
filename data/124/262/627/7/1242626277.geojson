@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729166461210: \"d0a1c2de-c355-40a2-b65c-a7e678b93f1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8529305
+        "gn:id":8529305,
+        "ovtr:id":"d0a1c2de-c355-40a2-b65c-a7e678b93f1b"
     },
     "wof:country":"ID",
     "wof:geomhash":"2480048b8efd90146c8d7c994e21cbe5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasihdewa",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

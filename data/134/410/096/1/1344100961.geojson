@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866512900597: \"684db0e9-fb7d-4c25-b839-17c24fbc265d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11467922
+        "gn:id":11467922,
+        "ovtr:id":"684db0e9-fb7d-4c25-b839-17c24fbc265d"
     },
     "wof:country":"ID",
     "wof:geomhash":"62db21182a6e66a6fa6c4c2a369c7e1c",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baberongko",
     "wof:parent_id":102073081,
     "wof:placetype":"locality",

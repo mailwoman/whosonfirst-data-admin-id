@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342523238812: \"d9c1802e-4564-4adb-becb-7e1d48a04510\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6791494
+        "gn:id":6791494,
+        "ovtr:id":"d9c1802e-4564-4adb-becb-7e1d48a04510"
     },
     "wof:country":"ID",
     "wof:geomhash":"a4f14bd262703c21a8fd1de2653f7eb5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bembem",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

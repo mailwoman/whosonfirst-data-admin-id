@@ -14,6 +14,12 @@
     "iso:country":"ID",
     "lbl:latitude":0.664658,
     "lbl:longitude":100.848999,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654074409866: \"203a2133-944f-4096-ba84-77f7f26d7a9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":0.664658,
     "mps:longitude":100.848999,
     "mz:hierarchy_label":1,
@@ -45,7 +51,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6722332,
-        "gp:id":56006015
+        "gp:id":56006015,
+        "ovtr:id":"203a2133-944f-4096-ba84-77f7f26d7a9c"
     },
     "wof:country":"ID",
     "wof:geom_alt":[
@@ -69,7 +76,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614714208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukaramai",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

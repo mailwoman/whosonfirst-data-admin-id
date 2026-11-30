@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156599265315: \"b5293b0c-4f3c-4f5c-b4f8-e9be32998c01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6770855
+        "gn:id":6770855,
+        "ovtr:id":"b5293b0c-4f3c-4f5c-b4f8-e9be32998c01"
     },
     "wof:country":"ID",
     "wof:geomhash":"eb28b728f90d3e95a1e83469ea972d8e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jerukgulung",
     "wof:parent_id":102072913,
     "wof:placetype":"locality",

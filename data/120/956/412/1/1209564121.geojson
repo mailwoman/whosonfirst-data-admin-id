@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516448474939: \"933c03e8-369f-4543-a99e-816630a39b18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1648732
+        "gn:id":1648732,
+        "ovtr:id":"933c03e8-369f-4543-a99e-816630a39b18"
     },
     "wof:country":"ID",
     "wof:geomhash":"39d66f67d20c35ef477819a48f98b6a1",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bingintelok",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134883299848: \"bea7f91d-d824-4102-95dd-a7422d08f286\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1935935
+        "gn:id":1935935,
+        "ovtr:id":"bea7f91d-d824-4102-95dd-a7422d08f286"
     },
     "wof:country":"ID",
     "wof:geomhash":"c397b61e39ecfabc8aeca0d08dabd904",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kingkang",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

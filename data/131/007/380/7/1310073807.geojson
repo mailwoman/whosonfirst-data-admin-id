@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089635417224: \"85fd7cec-6dc2-47e7-b4b2-e756f9244b7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7102844
+        "gn:id":7102844,
+        "ovtr:id":"85fd7cec-6dc2-47e7-b4b2-e756f9244b7e"
     },
     "wof:country":"ID",
     "wof:geomhash":"8844ce5c8da153ab6cb751e9f2bea0ca",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaigurah",
     "wof:parent_id":102072691,
     "wof:placetype":"locality",

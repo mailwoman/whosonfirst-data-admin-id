@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345396848735: \"e27a62f0-107d-42b7-b991-86971083bc48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736067
+        "gn:id":6736067,
+        "ovtr:id":"e27a62f0-107d-42b7-b991-86971083bc48"
     },
     "wof:country":"ID",
     "wof:geomhash":"41a4aed01867eff2468c901edc17973d",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahukahu",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

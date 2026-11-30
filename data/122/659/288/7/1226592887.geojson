@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440023123568: \"e151c9c7-ad96-4cac-aa35-6ef9c54d9b19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626937
+        "gn:id":1626937,
+        "ovtr:id":"e151c9c7-ad96-4cac-aa35-6ef9c54d9b19"
     },
     "wof:country":"ID",
     "wof:geomhash":"a1ca3b90a475e81c5497229437765ac6",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungainaik",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

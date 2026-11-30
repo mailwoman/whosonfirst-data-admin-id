@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438125929499: \"475774f1-0956-417d-822d-b9a7f8c2060c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1968564
+        "gn:id":1968564,
+        "ovtr:id":"475774f1-0956-417d-822d-b9a7f8c2060c"
     },
     "wof:country":"ID",
     "wof:geomhash":"61f2b704ff53f38f1cbd22aca721705a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungtibu",
     "wof:parent_id":102073371,
     "wof:placetype":"locality",

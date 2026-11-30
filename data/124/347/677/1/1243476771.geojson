@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319679517132: \"e3fb4977-18f9-4bfa-93b6-f19d82d3b212\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8529419
+        "gn:id":8529419,
+        "ovtr:id":"e3fb4977-18f9-4bfa-93b6-f19d82d3b212"
     },
     "wof:country":"ID",
     "wof:geomhash":"8e22aea8a867878b74fc4f1f66de6874",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paallima",
     "wof:parent_id":102073101,
     "wof:placetype":"locality",

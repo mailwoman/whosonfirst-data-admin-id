@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563853703702: \"f0535e9b-f8d8-43db-9a7d-cbf3fa1740d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792145
+        "gn:id":6792145,
+        "ovtr:id":"f0535e9b-f8d8-43db-9a7d-cbf3fa1740d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd0e01d16c7c2c6fd1a8359347288347",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakisireng",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

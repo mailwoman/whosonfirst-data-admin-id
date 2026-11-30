@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600372827165: \"1b90fecb-6fab-4d6b-96ce-c48329cd3b02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624868
+        "gn:id":1624868,
+        "ovtr:id":"1b90fecb-6fab-4d6b-96ce-c48329cd3b02"
     },
     "wof:country":"ID",
     "wof:geomhash":"b271bc0b6c8f17a85b572fe041cb817e",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungpelanduk",
     "wof:parent_id":102073089,
     "wof:placetype":"locality",

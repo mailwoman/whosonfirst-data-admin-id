@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303143493476: \"22c3ec9f-5cb6-4bb9-83b0-5b870960badd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508578
+        "gn:id":8508578,
+        "ovtr:id":"22c3ec9f-5cb6-4bb9-83b0-5b870960badd"
     },
     "wof:country":"ID",
     "wof:geomhash":"bbd95313f6035f8714fc557c1efec704",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungibul",
     "wof:parent_id":102072815,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193365587468: \"0ccfb2f0-8655-42cc-9bfb-0fe2bcfafc46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702498
+        "gn:id":6702498,
+        "ovtr:id":"0ccfb2f0-8655-42cc-9bfb-0fe2bcfafc46"
     },
     "wof:country":"ID",
     "wof:geomhash":"bd0836273dba27b7d1fdfeb67f723b02",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandartinggi",
     "wof:parent_id":1108796975,
     "wof:placetype":"locality",

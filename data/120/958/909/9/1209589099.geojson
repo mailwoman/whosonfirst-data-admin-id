@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860283357182: \"46eda063-2834-4b44-b37a-b1f17e65810f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647066
+        "gn:id":8647066,
+        "ovtr:id":"46eda063-2834-4b44-b37a-b1f17e65810f"
     },
     "wof:country":"ID",
     "wof:geomhash":"bb9a7322c253457d211d44c36310d2b4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungsari Ilir",
     "wof:parent_id":102073357,
     "wof:placetype":"locality",

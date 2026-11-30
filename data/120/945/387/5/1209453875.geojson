@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470466738869: \"c17ca12d-6157-40b8-b3ba-8e0cf0cb64a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8562990
+        "gn:id":8562990,
+        "ovtr:id":"c17ca12d-6157-40b8-b3ba-8e0cf0cb64a9"
     },
     "wof:country":"ID",
     "wof:geomhash":"05d4b2cf03bdf848ff1d81b2e0b43f2c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarusan",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520433995298: \"1ddc9b25-1172-4b36-8990-5d52a1d9fda7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647029
+        "gn:id":8647029,
+        "ovtr:id":"1ddc9b25-1172-4b36-8990-5d52a1d9fda7"
     },
     "wof:country":"ID",
     "wof:geomhash":"b21cda68084a5110ae3307c6b6d0fc80",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batuampar",
     "wof:parent_id":102073357,
     "wof:placetype":"locality",

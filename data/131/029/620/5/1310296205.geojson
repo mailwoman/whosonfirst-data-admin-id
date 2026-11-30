@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125686702447: \"c902bb1e-1c0c-4950-ba7f-f7c9cc610042\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2008095
+        "gn:id":2008095,
+        "ovtr:id":"c902bb1e-1c0c-4950-ba7f-f7c9cc610042"
     },
     "wof:country":"ID",
     "wof:geomhash":"76473b50234e53c926e7751e5a83b661",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gedongan",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

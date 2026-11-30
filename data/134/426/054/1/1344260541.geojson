@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264554670620: \"772bc656-3b8c-4ce3-a44e-d2faf2ee25f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702645
+        "gn:id":6702645,
+        "ovtr:id":"772bc656-3b8c-4ce3-a44e-d2faf2ee25f2"
     },
     "wof:country":"ID",
     "wof:geomhash":"c8c8018041d9021b21f164d04b4d66f0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panjimulya Dua",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

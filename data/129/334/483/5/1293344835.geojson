@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524431268713: \"336b9e4a-988a-459a-964e-df31d702a98c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713216
+        "gn:id":6713216,
+        "ovtr:id":"336b9e4a-988a-459a-964e-df31d702a98c"
     },
     "wof:country":"ID",
     "wof:geomhash":"bfc571b9d743226aa88667294d5cd7ad",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laupranggunen",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

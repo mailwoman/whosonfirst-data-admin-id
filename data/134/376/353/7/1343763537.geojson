@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372323757979: \"7352d0da-d11a-496e-bc63-e920208479b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454271
+        "gn:id":8454271,
+        "ovtr:id":"7352d0da-d11a-496e-bc63-e920208479b6"
     },
     "wof:country":"ID",
     "wof:geomhash":"565ff66003e6a2bceba6fab57d04375e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondoksuguh",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

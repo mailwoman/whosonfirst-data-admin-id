@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551190707598: \"83bb7b3a-5c6b-4862-a32b-60e7c1138d5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9014700
+        "gn:id":9014700,
+        "ovtr:id":"83bb7b3a-5c6b-4862-a32b-60e7c1138d5a"
     },
     "wof:country":"ID",
     "wof:geomhash":"4bde61367c3c0e5bc7d2005b7c51e3cf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungmaju",
     "wof:parent_id":102072839,
     "wof:placetype":"locality",

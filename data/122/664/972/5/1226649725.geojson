@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458847121786: \"3cc93704-7125-4d1c-8dcf-840a718f00f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6730203
+        "gn:id":6730203,
+        "ovtr:id":"3cc93704-7125-4d1c-8dcf-840a718f00f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"843bf93690dc57ecd7813bc4f5939112",
@@ -58,7 +65,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamasin",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

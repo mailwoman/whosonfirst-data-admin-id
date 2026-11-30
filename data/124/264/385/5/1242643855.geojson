@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119294587158: \"e0d3bdc2-97d1-4223-8168-e2fcac16784e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7056870
+        "gn:id":7056870,
+        "ovtr:id":"e0d3bdc2-97d1-4223-8168-e2fcac16784e"
     },
     "wof:country":"ID",
     "wof:geomhash":"452d0845b107d474c9a82143b1a92a6b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuangrundun",
     "wof:parent_id":102073213,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543135102686: \"f2de0305-712d-46c2-8d87-b47ce7572d56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9007422
+        "gn:id":9007422,
+        "ovtr:id":"f2de0305-712d-46c2-8d87-b47ce7572d56"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf37fa50d384c0086930f39f84364261",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sekana",
     "wof:parent_id":102073517,
     "wof:placetype":"locality",

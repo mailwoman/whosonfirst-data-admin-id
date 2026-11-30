@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856421853887: \"75da9c10-2a99-4035-8748-a2d6ec630bd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632990
+        "gn:id":1632990,
+        "ovtr:id":"75da9c10-2a99-4035-8748-a2d6ec630bd8"
     },
     "wof:country":"ID",
     "wof:geomhash":"e503ad2043e38ed70f5965297650b623",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangpanjang",
     "wof:parent_id":102072835,
     "wof:placetype":"locality",

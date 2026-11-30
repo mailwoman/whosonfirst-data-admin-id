@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178311787955: \"63e08583-bc48-4c44-9609-b1da8e7babde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104154
+        "gn:id":7104154,
+        "ovtr:id":"63e08583-bc48-4c44-9609-b1da8e7babde"
     },
     "wof:country":"ID",
     "wof:geomhash":"5faaf3242f66e53ef6efe71da5fd1627",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Secincin",
     "wof:parent_id":102073381,
     "wof:placetype":"locality",

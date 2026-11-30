@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812146709424: \"f9c96d14-8484-4bd5-90a7-c0ecd9e1ecfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976453
+        "gn:id":1976453,
+        "ovtr:id":"f9c96d14-8484-4bd5-90a7-c0ecd9e1ecfa"
     },
     "wof:country":"ID",
     "wof:geomhash":"6754383cdf7608df9133f1fd6cc2bdfe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wadonggo",
     "wof:parent_id":1108796939,
     "wof:placetype":"locality",

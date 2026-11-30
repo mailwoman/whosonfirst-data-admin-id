@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480663830522: \"3b2b4fac-8c8e-4dd1-b630-d7329f254fc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6740044
+        "gn:id":6740044,
+        "ovtr:id":"3b2b4fac-8c8e-4dd1-b630-d7329f254fc2"
     },
     "wof:country":"ID",
     "wof:geomhash":"0706f8c6d4310f3a860d0bd87db87271",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lengkong Kulon",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

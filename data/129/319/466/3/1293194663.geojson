@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681722403423: \"c6824624-517e-466f-b507-91ce3a640f89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563771
+        "gn:id":6563771,
+        "ovtr:id":"c6824624-517e-466f-b507-91ce3a640f89"
     },
     "wof:country":"ID",
     "wof:geomhash":"193ebb32eeb4f730f275a51b5d2c63db",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumenggo",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

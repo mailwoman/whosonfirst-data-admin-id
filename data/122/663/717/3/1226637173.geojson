@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895102694005: \"ec272902-4626-406e-b589-1334398ece25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2009197
+        "gn:id":2009197,
+        "ovtr:id":"ec272902-4626-406e-b589-1334398ece25"
     },
     "wof:country":"ID",
     "wof:geomhash":"786eee6fe4d0bdf07d44f054a695efa4",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidotopo Lor",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

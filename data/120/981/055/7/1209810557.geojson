@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541386735820: \"e6038217-5f24-48dc-affd-6fc9302d65ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8358576
+        "gn:id":8358576,
+        "ovtr:id":"e6038217-5f24-48dc-affd-6fc9302d65ef"
     },
     "wof:country":"ID",
     "wof:geomhash":"481ff78b0c543f2e99e96e884b8e6e91",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Curahkalong",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899369459742: \"e0ee1867-ed46-4092-9179-00b2fb31f661\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624899
+        "gn:id":1624899,
+        "ovtr:id":"e0ee1867-ed46-4092-9179-00b2fb31f661"
     },
     "wof:country":"ID",
     "wof:geomhash":"6f70f5f4a958742f9b2ad48ec64c5ef8",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjunglago",
     "wof:parent_id":102072629,
     "wof:placetype":"locality",

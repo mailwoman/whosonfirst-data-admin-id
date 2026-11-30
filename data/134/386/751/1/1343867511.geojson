@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744621900138: \"62d288ec-1886-40f2-9556-aeba6e111764\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719108
+        "gn:id":6719108,
+        "ovtr:id":"62d288ec-1886-40f2-9556-aeba6e111764"
     },
     "wof:country":"ID",
     "wof:geomhash":"f1df80cee73b95c661087c7fa2216c8e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Teungoh",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

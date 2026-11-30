@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401078648976: \"a76fde33-b2d8-42bd-bfdb-cdf339c0a3eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967441
+        "gn:id":1967441,
+        "ovtr:id":"a76fde33-b2d8-42bd-bfdb-cdf339c0a3eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b74ab36e9f66845dbcf5d0f178b3dbc",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangalasiang",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

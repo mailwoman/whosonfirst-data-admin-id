@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031739813532: \"c223be12-1bce-4f36-849b-e6be3f2d94b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8529245
+        "gn:id":8529245,
+        "ovtr:id":"c223be12-1bce-4f36-849b-e6be3f2d94b7"
     },
     "wof:country":"ID",
     "wof:geomhash":"c199ccacb5ecbc6567bc5b2b9f5ff99b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangbuluh",
     "wof:parent_id":102072953,
     "wof:placetype":"locality",

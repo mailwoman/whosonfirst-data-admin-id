@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849274526288: \"e1e82c4e-798d-42db-8c66-0718d80e6ace\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8464161
+        "gn:id":8464161,
+        "ovtr:id":"e1e82c4e-798d-42db-8c66-0718d80e6ace"
     },
     "wof:country":"ID",
     "wof:geomhash":"ab6e5e8972a5b2e09f947f18b28ca6c2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saurenu",
     "wof:parent_id":102072697,
     "wof:placetype":"locality",

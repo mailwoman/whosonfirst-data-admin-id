@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004389079912: \"278bc498-f5a1-46e5-adf3-54495f89cc38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1969948
+        "gn:id":1969948,
+        "ovtr:id":"278bc498-f5a1-46e5-adf3-54495f89cc38"
     },
     "wof:country":"ID",
     "wof:geomhash":"78e9e07f607a6ffea8fb08d5330d4fb8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abarabir",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

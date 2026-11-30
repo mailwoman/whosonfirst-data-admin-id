@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570017976615: \"564605fb-1c21-4e2d-b102-cd1bd87ac926\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967052
+        "gn:id":1967052,
+        "ovtr:id":"564605fb-1c21-4e2d-b102-cd1bd87ac926"
     },
     "wof:country":"ID",
     "wof:geomhash":"1ba77ebf1756595856b1b015513f2a58",
@@ -71,7 +78,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lapara",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

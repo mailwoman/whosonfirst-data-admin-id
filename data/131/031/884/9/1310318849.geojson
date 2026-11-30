@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626993776857: \"84d8939d-5023-4576-bcdc-a5d1e55285c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215516
+        "gn:id":1215516,
+        "ovtr:id":"84d8939d-5023-4576-bcdc-a5d1e55285c3"
     },
     "wof:country":"ID",
     "wof:geomhash":"c7a75694e2410a9b94ae0504b7958be8",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakungan",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

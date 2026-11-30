@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015511814010: \"cb887c7e-03a6-4004-9a98-4b286c4426ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8776458
+        "gn:id":8776458,
+        "ovtr:id":"cb887c7e-03a6-4004-9a98-4b286c4426ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"e197dc5fc81981a4dc5b121a5575ada4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penyengatolak",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

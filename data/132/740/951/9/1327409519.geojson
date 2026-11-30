@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365452072870: \"f76ed1f5-f0b4-449c-9807-b79dd864ad9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639351
+        "gn:id":1639351,
+        "ovtr:id":"f76ed1f5-f0b4-449c-9807-b79dd864ad9d"
     },
     "wof:country":"ID",
     "wof:geomhash":"b75aa2f09788b57cca0f57838e4d34c6",
@@ -89,7 +96,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kringa",
     "wof:parent_id":102073235,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070305906338: \"3ba403c7-e66a-48cb-acfb-0dc27b309871\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6699792
+        "gn:id":6699792,
+        "ovtr:id":"3ba403c7-e66a-48cb-acfb-0dc27b309871"
     },
     "wof:country":"ID",
     "wof:geomhash":"47bbd9970391e1549211fbf5d109a17b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keudetrienggadeng",
     "wof:parent_id":1108796777,
     "wof:placetype":"locality",

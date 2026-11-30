@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070803352708: \"8cdcce6f-8a62-41d8-a4b6-b1456d0f4f5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665826
+        "gn:id":7665826,
+        "ovtr:id":"8cdcce6f-8a62-41d8-a4b6-b1456d0f4f5c"
     },
     "wof:country":"ID",
     "wof:geomhash":"0bd7ced14168437d3d9ee8abdfbf84bd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purwasari",
     "wof:parent_id":102073429,
     "wof:placetype":"locality",

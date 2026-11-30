@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435641411283: \"56eb89c1-ff83-4f71-9db5-5dbfaaae3fe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827518
+        "gn:id":6827518,
+        "ovtr:id":"56eb89c1-ff83-4f71-9db5-5dbfaaae3fe2"
     },
     "wof:country":"ID",
     "wof:geomhash":"53fae38767702ef475f33651cee29012",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mapagan",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

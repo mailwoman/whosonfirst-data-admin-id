@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005980692125: \"b10c78a9-4708-4f9b-9694-970a94155156\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737448
+        "gn:id":6737448,
+        "ovtr:id":"b10c78a9-4708-4f9b-9694-970a94155156"
     },
     "wof:country":"ID",
     "wof:geomhash":"c4d225fe948f419cefd62e8c9958ae81",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlahab Kidul",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474818366085: \"cf4c5ff3-9104-40c5-9681-53788faae694\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455556
+        "gn:id":7455556,
+        "ovtr:id":"cf4c5ff3-9104-40c5-9681-53788faae694"
     },
     "wof:country":"ID",
     "wof:geomhash":"ffc290ddde7c6dd4d54b11b3837dc995",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lendangmamben",
     "wof:parent_id":1108796847,
     "wof:placetype":"locality",

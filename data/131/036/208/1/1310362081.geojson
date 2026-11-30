@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177340376352: \"ffdddf24-6ab2-4fb8-8d25-1ad1cc93f5c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611175
+        "gn:id":8611175,
+        "ovtr:id":"ffdddf24-6ab2-4fb8-8d25-1ad1cc93f5c1"
     },
     "wof:country":"ID",
     "wof:geomhash":"b7fa02fd61d84e1f52cb2d6bd74cb012",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silantomjulu",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730022489954: \"a320577a-79cc-40c1-a2e6-aa508f3ff346\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2011160
+        "gn:id":2011160,
+        "ovtr:id":"a320577a-79cc-40c1-a2e6-aa508f3ff346"
     },
     "wof:country":"ID",
     "wof:geomhash":"31010ea76334c7720016e26be3bb3266",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mancetan",
     "wof:parent_id":102073469,
     "wof:placetype":"locality",

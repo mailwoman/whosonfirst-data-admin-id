@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204935151530: \"9e81bdaa-3e29-455e-8a11-18cf0e0137a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647682
+        "gn:id":8647682,
+        "ovtr:id":"9e81bdaa-3e29-455e-8a11-18cf0e0137a5"
     },
     "wof:country":"ID",
     "wof:geomhash":"1bfa7ba5fddce372cb1273c3fca156cc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjarsari",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

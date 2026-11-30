@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297042207046: \"2683f185-52c2-45f9-8e5b-dd7f1b1b6721\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6565985
+        "gn:id":6565985,
+        "ovtr:id":"2683f185-52c2-45f9-8e5b-dd7f1b1b6721"
     },
     "wof:country":"ID",
     "wof:geomhash":"ced458ab0a71176a84f1a00f16ccfac3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangbongkeng",
     "wof:parent_id":102072639,
     "wof:placetype":"locality",

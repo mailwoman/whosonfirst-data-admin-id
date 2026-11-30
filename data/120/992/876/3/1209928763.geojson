@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609317705369: \"706dbac4-a573-489f-8953-a51b43ae53ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1650595
+        "gn:id":1650595,
+        "ovtr:id":"706dbac4-a573-489f-8953-a51b43ae53ff"
     },
     "wof:country":"ID",
     "wof:geomhash":"e229d05a28fa62d758b2fe3396650a4c",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaitangah",
     "wof:parent_id":102073501,
     "wof:placetype":"locality",

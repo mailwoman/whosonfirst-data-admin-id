@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817118127875: \"fd41d233-6fc4-4acd-908b-f716a465ddb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629447
+        "gn:id":1629447,
+        "ovtr:id":"fd41d233-6fc4-4acd-908b-f716a465ddb2"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f4cacab648a677819a920e8bbc40a06",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumahtewang Kecil",
     "wof:parent_id":1108796831,
     "wof:placetype":"locality",

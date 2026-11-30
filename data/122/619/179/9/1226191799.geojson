@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631253609478: \"818d8018-ce50-4832-b356-be222c069d98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1643599
+        "gn:id":1643599,
+        "ovtr:id":"818d8018-ce50-4832-b356-be222c069d98"
     },
     "wof:country":"ID",
     "wof:geomhash":"fd2e9f212994e668d9bba9fd9688ecf2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungmalang",
     "wof:parent_id":102072855,
     "wof:placetype":"locality",

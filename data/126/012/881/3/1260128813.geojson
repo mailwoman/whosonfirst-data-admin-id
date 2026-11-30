@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356385468143: \"c4f05f93-bd62-441d-b42b-86f6de34b453\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8363722
+        "gn:id":8363722,
+        "ovtr:id":"c4f05f93-bd62-441d-b42b-86f6de34b453"
     },
     "wof:country":"ID",
     "wof:geomhash":"a4b907a50b3dc8c60cb7d081dd4619eb",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandandulang",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493217313095: \"0580b5d2-95ca-4583-9ee2-9a9c1e693844\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737420
+        "gn:id":6737420,
+        "ovtr:id":"0580b5d2-95ca-4583-9ee2-9a9c1e693844"
     },
     "wof:country":"ID",
     "wof:geomhash":"a7571dc72d05471a84cb84d07dad635c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gempolkuning",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

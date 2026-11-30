@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262890101234: \"804e2c49-b447-4fb4-aa31-e004bfc7d3e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647523
+        "gn:id":8647523,
+        "ovtr:id":"804e2c49-b447-4fb4-aa31-e004bfc7d3e4"
     },
     "wof:country":"ID",
     "wof:geomhash":"53197630dae43114127eda7e47209192",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantaimangkiling",
     "wof:parent_id":102073427,
     "wof:placetype":"locality",

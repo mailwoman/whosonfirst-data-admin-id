@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266185733837: \"5f63ef72-8c44-4188-b6e6-197ac24dee16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142448
+        "gn:id":8142448,
+        "ovtr:id":"5f63ef72-8c44-4188-b6e6-197ac24dee16"
     },
     "wof:country":"ID",
     "wof:geomhash":"81740cc502a17af5202dd43d12684e96",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungtomo",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

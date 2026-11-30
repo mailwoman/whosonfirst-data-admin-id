@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814781069999: \"89120343-cd49-4935-bc66-0ba07bcd5f37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8361854
+        "gn:id":8361854,
+        "ovtr:id":"89120343-cd49-4935-bc66-0ba07bcd5f37"
     },
     "wof:country":"ID",
     "wof:geomhash":"ba9bf6db795ee8abb64608bc77508e46",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungagung",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

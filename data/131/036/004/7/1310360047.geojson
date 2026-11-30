@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868009774000: \"8ef0e4b6-30ee-4945-b6b8-cb5bc93d02fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713178
+        "gn:id":6713178,
+        "ovtr:id":"8ef0e4b6-30ee-4945-b6b8-cb5bc93d02fa"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4e3a9b8c59cf3defac4b152bf1d86b7",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungmerlah",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

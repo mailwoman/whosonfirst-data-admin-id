@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071995018731: \"74fe6385-1aa7-48c4-b562-046619599eba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6384114
+        "gn:id":6384114,
+        "ovtr:id":"74fe6385-1aa7-48c4-b562-046619599eba"
     },
     "wof:country":"ID",
     "wof:geomhash":"5894d147dca77516c5346bb9030b2ade",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arjowinangun",
     "wof:parent_id":102073013,
     "wof:placetype":"locality",

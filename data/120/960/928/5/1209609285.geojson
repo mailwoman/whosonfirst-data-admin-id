@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774643327698: \"9dddd695-16cc-4541-aadf-0069f842c7d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963303
+        "gn:id":1963303,
+        "ovtr:id":"9dddd695-16cc-4541-aadf-0069f842c7d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"3b21178fce6b61126236734fb1e033af",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614715588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wonoreja",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

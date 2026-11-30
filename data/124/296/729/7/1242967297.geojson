@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136827004872: \"7a5bb717-c2b8-4a92-bdd7-e959707e0d7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1962844
+        "gn:id":1962844,
+        "ovtr:id":"7a5bb717-c2b8-4a92-bdd7-e959707e0d7f"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee964d7466cdc39adcd317166cd22aa1",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebontaman",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

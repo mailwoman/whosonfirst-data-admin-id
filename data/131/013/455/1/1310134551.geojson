@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169219248462: \"63b068d6-f670-4511-87d1-5fd22ef3e394\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967953
+        "gn:id":1967953,
+        "ovtr:id":"63b068d6-f670-4511-87d1-5fd22ef3e394"
     },
     "wof:country":"ID",
     "wof:geomhash":"5a3b854615fa69646bfd3bac9061f860",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jikobelanga",
     "wof:parent_id":1108796945,
     "wof:placetype":"locality",

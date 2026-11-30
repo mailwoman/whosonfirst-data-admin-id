@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712896859589: \"374892dc-7df1-4733-8b1d-91d672e8c9b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8527030
+        "gn:id":8527030,
+        "ovtr:id":"374892dc-7df1-4733-8b1d-91d672e8c9b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"e8e131e21177a1fc33d05a30ebb742fc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangnibung",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

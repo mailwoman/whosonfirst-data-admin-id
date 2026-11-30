@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141650726786: \"6a159fa7-e4e8-47da-8171-b423e4485c2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637186
+        "gn:id":1637186,
+        "ovtr:id":"6a159fa7-e4e8-47da-8171-b423e4485c2e"
     },
     "wof:country":"ID",
     "wof:geomhash":"bb2046e4c39ea921bf8690971589bff2",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukbesar",
     "wof:parent_id":1108796905,
     "wof:placetype":"locality",

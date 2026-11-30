@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010414443976: \"0ebe9a25-e97e-4fe3-8828-da19ec19588a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729858
+        "gn:id":6729858,
+        "ovtr:id":"0ebe9a25-e97e-4fe3-8828-da19ec19588a"
     },
     "wof:country":"ID",
     "wof:geomhash":"2650996c46c9eca5477805348d95aa10",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Tarum Baroh",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

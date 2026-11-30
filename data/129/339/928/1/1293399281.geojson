@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361898632554: \"5b45f1eb-03ca-4c98-84db-e9059af0ccb8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6699790
+        "gn:id":6699790,
+        "ovtr:id":"5b45f1eb-03ca-4c98-84db-e9059af0ccb8"
     },
     "wof:country":"ID",
     "wof:geomhash":"e7980e41b5dacdfffc2e2f59e944a6ee",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teungah",
     "wof:parent_id":1108796777,
     "wof:placetype":"locality",

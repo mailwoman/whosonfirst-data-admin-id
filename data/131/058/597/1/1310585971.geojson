@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314755171555: \"b36eb2ea-56f7-4341-9ef7-00a7dcde30ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140905
+        "gn:id":8140905,
+        "ovtr:id":"b36eb2ea-56f7-4341-9ef7-00a7dcde30ed"
     },
     "wof:country":"ID",
     "wof:geomhash":"75d7f8ed3dfc622a35bebce6c3aaa253",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campurrejo",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

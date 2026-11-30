@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995315892250: \"0c2f128a-0f3c-42f9-ab43-907997a20b80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8420772
+        "gn:id":8420772,
+        "ovtr:id":"0c2f128a-0f3c-42f9-ab43-907997a20b80"
     },
     "wof:country":"ID",
     "wof:geomhash":"5e688deda9970e266f65fbe20f1e7347",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuleng",
     "wof:parent_id":102072777,
     "wof:placetype":"locality",

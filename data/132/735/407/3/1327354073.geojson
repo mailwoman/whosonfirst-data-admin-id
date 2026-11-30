@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790376602738: \"e4c3c4ba-39c6-4371-8859-3877b8f61013\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1964033
+        "gn:id":1964033,
+        "ovtr:id":"e4c3c4ba-39c6-4371-8859-3877b8f61013"
     },
     "wof:country":"ID",
     "wof:geomhash":"c6d413126b0f43a3abb448afad07bfd3",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giri Wetan",
     "wof:parent_id":102072857,
     "wof:placetype":"locality",

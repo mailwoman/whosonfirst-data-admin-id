@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753065186509: \"9983ea7f-c0b4-4204-93ce-d6551a8f5d45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721251
+        "gn:id":6721251,
+        "ovtr:id":"9983ea7f-c0b4-4204-93ce-d6551a8f5d45"
     },
     "wof:country":"ID",
     "wof:geomhash":"569354957f4608aeb4239ff43f82efed",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubok Padang",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

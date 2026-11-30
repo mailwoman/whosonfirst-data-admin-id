@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136834898820: \"fbeac31f-c162-40cb-bb5d-e7232a259b7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705083
+        "gn:id":6705083,
+        "ovtr:id":"fbeac31f-c162-40cb-bb5d-e7232a259b7a"
     },
     "wof:country":"ID",
     "wof:geomhash":"50df741ce0aad3a2929f49166fb9c130",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Geamparaya",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

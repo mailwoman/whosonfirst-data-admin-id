@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159737667881: \"a538ac3e-3978-4c36-89e8-9fc4c8c6bf6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704757
+        "gn:id":6704757,
+        "ovtr:id":"a538ac3e-3978-4c36-89e8-9fc4c8c6bf6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"e6896c0ad39db2afd19b364920f9783d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manggang",
     "wof:parent_id":102072659,
     "wof:placetype":"locality",

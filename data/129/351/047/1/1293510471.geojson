@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133153776601: \"332ead80-d4bc-4233-b6d9-56443f9c1380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6567435
+        "gn:id":6567435,
+        "ovtr:id":"332ead80-d4bc-4233-b6d9-56443f9c1380"
     },
     "wof:country":"ID",
     "wof:geomhash":"caa0d282a64d2c4fe037802bd667fc80",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumbungsari",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

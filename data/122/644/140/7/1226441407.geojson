@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918734080027: \"d375e8b8-e2c0-422d-9bd1-c40faa1cc9bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630502
+        "gn:id":1630502,
+        "ovtr:id":"d375e8b8-e2c0-422d-9bd1-c40faa1cc9bb"
     },
     "wof:country":"ID",
     "wof:geomhash":"f7cbeaba28c32166c7abdd1c7604b980",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulausangkar",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

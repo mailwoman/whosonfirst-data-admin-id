@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838853171324: \"b4575c32-7117-4f81-acf9-05b9daadbeda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562380
+        "gn:id":6562380,
+        "ovtr:id":"b4575c32-7117-4f81-acf9-05b9daadbeda"
     },
     "wof:country":"ID",
     "wof:geomhash":"78afa170216b3d6d6460126b660e9ff4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bojongireng Selatan",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

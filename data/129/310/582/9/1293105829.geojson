@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535618479621: \"86dbd903-264e-4e02-9fe3-edfbdf8a403d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471663
+        "gn:id":8471663,
+        "ovtr:id":"86dbd903-264e-4e02-9fe3-edfbdf8a403d"
     },
     "wof:country":"ID",
     "wof:geomhash":"0962f00e2d35ff2923d1758b01cb0882",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukpuar",
     "wof:parent_id":1108796789,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369059698740: \"c08e859c-98ba-49b6-9e12-d016f4e7d0cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568834
+        "gn:id":8568834,
+        "ovtr:id":"c08e859c-98ba-49b6-9e12-d016f4e7d0cf"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee84ce4d334197e35fd77a95a54e68f8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petalungan",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

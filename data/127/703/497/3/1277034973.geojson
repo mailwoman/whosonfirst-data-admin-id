@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495141108051: \"2d417d4d-01c7-4971-87b3-0ef49ba6eb47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6584663
+        "gn:id":6584663,
+        "ovtr:id":"2d417d4d-01c7-4971-87b3-0ef49ba6eb47"
     },
     "wof:country":"ID",
     "wof:geomhash":"f3801dd8c40d1f1f531c1d3714e10e18",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cibogo Girang",
     "wof:parent_id":102073471,
     "wof:placetype":"locality",

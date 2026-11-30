@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440405285430: \"6f28ab4a-4056-4d5d-a0e9-7b8545c496cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7862792
+        "gn:id":7862792,
+        "ovtr:id":"6f28ab4a-4056-4d5d-a0e9-7b8545c496cc"
     },
     "wof:country":"ID",
     "wof:geomhash":"91d9c07d34925936495557ba570d02e4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panjirejo",
     "wof:parent_id":1108796811,
     "wof:placetype":"locality",

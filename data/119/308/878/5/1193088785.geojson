@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474307817984: \"48a224c2-7a08-4f1e-ae02-8286d5cab0e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8597161
+        "gn:id":8597161,
+        "ovtr:id":"48a224c2-7a08-4f1e-ae02-8286d5cab0e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"382016377d647e566107af433459eea1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukterap",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

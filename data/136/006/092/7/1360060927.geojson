@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505774516046: \"06f2598d-f250-4362-af93-e6817714cd1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8425013
+        "gn:id":8425013,
+        "ovtr:id":"06f2598d-f250-4362-af93-e6817714cd1f"
     },
     "wof:country":"ID",
     "wof:geomhash":"f30879ad37d1b7afb172166920e89358",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimakamak",
     "wof:parent_id":102072817,
     "wof:placetype":"locality",

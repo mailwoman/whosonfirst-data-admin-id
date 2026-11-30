@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995032764610: \"4f4acfca-826e-4d9d-8d87-bf1d13b22047\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6580813
+        "gn:id":6580813,
+        "ovtr:id":"4f4acfca-826e-4d9d-8d87-bf1d13b22047"
     },
     "wof:country":"ID",
     "wof:geomhash":"4f25f06885140201eb459d70b45fa20a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirbiru",
     "wof:parent_id":102072739,
     "wof:placetype":"locality",

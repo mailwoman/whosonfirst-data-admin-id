@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348593263186: \"554aea19-31fd-4feb-9f34-45788164fd11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703868
+        "gn:id":6703868,
+        "ovtr:id":"554aea19-31fd-4feb-9f34-45788164fd11"
     },
     "wof:country":"ID",
     "wof:geomhash":"6cb7b83c01eb67ee849f1d1814daeceb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Krueb",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308973200427: \"75b9d0b0-d48f-4de6-ba71-a35967e093b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665676
+        "gn:id":7665676,
+        "ovtr:id":"75b9d0b0-d48f-4de6-ba71-a35967e093b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"a11aaf7b73da5f2685a5bfb31ef75354",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjunggading",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

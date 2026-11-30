@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192621079221: \"a4983a3b-b14f-4139-975e-c823b46a9ea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215103
+        "gn:id":1215103,
+        "ovtr:id":"a4983a3b-b14f-4139-975e-c823b46a9ea2"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b33ffb7c8b67e1152eaf1146fb5aaf1",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunung Rintih",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

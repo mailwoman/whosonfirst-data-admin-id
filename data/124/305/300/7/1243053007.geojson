@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712259464894: \"a3528f21-7cfa-4212-ac69-c3247f216721\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1628852
+        "gn:id":1628852,
+        "ovtr:id":"a3528f21-7cfa-4212-ac69-c3247f216721"
     },
     "wof:country":"ID",
     "wof:geomhash":"5f736d210ccf5dc26c7bb575cc08bc45",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanan Kulon",
     "wof:parent_id":102073155,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341405402789: \"bf5c6651-681d-41ad-8b1a-7c5dd8456bea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6752450
+        "gn:id":6752450,
+        "ovtr:id":"bf5c6651-681d-41ad-8b1a-7c5dd8456bea"
     },
     "wof:country":"ID",
     "wof:geomhash":"612bbb14b99325181ceec27ec3f044d9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jumo Lor",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

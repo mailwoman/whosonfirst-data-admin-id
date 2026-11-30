@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153260996079: \"a38b8122-4f54-4239-a1e0-a20d3fce6a6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647690
+        "gn:id":8647690,
+        "ovtr:id":"a38b8122-4f54-4239-a1e0-a20d3fce6a6d"
     },
     "wof:country":"ID",
     "wof:geomhash":"314ee313f747a129b4ed301ce79b8d97",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kertabuana",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875459831728: \"02155b81-a17c-4649-b592-167f1b1e2cbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630278
+        "gn:id":1630278,
+        "ovtr:id":"02155b81-a17c-4649-b592-167f1b1e2cbb"
     },
     "wof:country":"ID",
     "wof:geomhash":"7259b062680968dbc8686c430295fdc3",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panggolaka",
     "wof:parent_id":102072877,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917974878596: \"3f91f0a1-285d-4342-bd89-77a0c6343027\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632219
+        "gn:id":1632219,
+        "ovtr:id":"3f91f0a1-285d-4342-bd89-77a0c6343027"
     },
     "wof:country":"ID",
     "wof:geomhash":"a83de21a1fccce3561a447d6ba85d5d3",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642322,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasarpino",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

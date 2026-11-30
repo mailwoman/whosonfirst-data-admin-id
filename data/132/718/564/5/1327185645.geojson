@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503242386040: \"19f63680-c876-4e58-9bf5-1b9fbf1fe096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649857
+        "gn:id":1649857,
+        "ovtr:id":"19f63680-c876-4e58-9bf5-1b9fbf1fe096"
     },
     "wof:country":"ID",
     "wof:geomhash":"5df260609cc7e9861509d91417b56640",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batangtongka",
     "wof:parent_id":1108796929,
     "wof:placetype":"locality",

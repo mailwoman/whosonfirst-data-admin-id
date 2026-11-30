@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239386195270: \"c9e1dfd1-2ade-44f3-a39e-179e0532b92a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215346
+        "gn:id":1215346,
+        "ovtr:id":"c9e1dfd1-2ade-44f3-a39e-179e0532b92a"
     },
     "wof:country":"ID",
     "wof:geomhash":"492c2e414d08c765bdf152735a552ec5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Bladeh",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

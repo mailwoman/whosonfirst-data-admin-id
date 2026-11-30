@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170535175839: \"a1c6656e-aa95-487f-b3e7-b93e6cc4e111\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665748
+        "gn:id":7665748,
+        "ovtr:id":"a1c6656e-aa95-487f-b3e7-b93e6cc4e111"
     },
     "wof:country":"ID",
     "wof:geomhash":"9781e39220f1195b4adf98f349c0cc7e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pekonsusuk",
     "wof:parent_id":102073429,
     "wof:placetype":"locality",

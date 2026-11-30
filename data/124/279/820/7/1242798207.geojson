@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207372710389: \"312a5a79-beeb-4f31-b77a-0c88831a4e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2009344
+        "gn:id":2009344,
+        "ovtr:id":"312a5a79-beeb-4f31-b77a-0c88831a4e1b"
     },
     "wof:country":"ID",
     "wof:geomhash":"d3c4d77a388ef45250925a3714a580b5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dungean",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

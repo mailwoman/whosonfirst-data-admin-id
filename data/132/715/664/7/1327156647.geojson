@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981648908356: \"0fb52f84-ad72-4592-b478-cb9040052332\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467194
+        "gn:id":8467194,
+        "ovtr:id":"0fb52f84-ad72-4592-b478-cb9040052332"
     },
     "wof:country":"ID",
     "wof:geomhash":"4720ecb8da54b9da01d2953ad6127b05",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjunglamin",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

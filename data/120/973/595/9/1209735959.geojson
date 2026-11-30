@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617741483697: \"ef5cdb78-3540-4b99-8804-fcc9b95968c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562480
+        "gn:id":6562480,
+        "ovtr:id":"ef5cdb78-3540-4b99-8804-fcc9b95968c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"b80fefb96d5d91b356ce000d0ea5bc3e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokayasa",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

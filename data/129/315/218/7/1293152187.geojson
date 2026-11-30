@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504140390722: \"40f2d69c-5454-49ab-9a03-fc354a24654a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6735928
+        "gn:id":6735928,
+        "ovtr:id":"40f2d69c-5454-49ab-9a03-fc354a24654a"
     },
     "wof:country":"ID",
     "wof:geomhash":"b4af51941a9a36f9243c4c52d1ae5716",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontonaraja",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832988887398: \"58fd1013-020e-4816-afcf-42102880f295\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562671
+        "gn:id":6562671,
+        "ovtr:id":"58fd1013-020e-4816-afcf-42102880f295"
     },
     "wof:country":"ID",
     "wof:geomhash":"5d8c3a4259514e983c944d707a1bba20",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timbulan",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

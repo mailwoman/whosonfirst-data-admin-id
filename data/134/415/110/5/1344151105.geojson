@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607081716651: \"dff3ad84-2576-4952-a76d-f29361099599\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6259528
+        "gn:id":6259528,
+        "ovtr:id":"dff3ad84-2576-4952-a76d-f29361099599"
     },
     "wof:country":"ID",
     "wof:geomhash":"2975b36b8d8dd1914d1029f2a5385f35",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blambangah",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

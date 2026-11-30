@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851162001136: \"38d1a75c-cc3c-4643-ad46-0bb0c5221ec9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700333
+        "gn:id":6700333,
+        "ovtr:id":"38d1a75c-cc3c-4643-ad46-0bb0c5221ec9"
     },
     "wof:country":"ID",
     "wof:geomhash":"25772836c27c127b9fa8f555d4cda604",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lawe Kulok",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

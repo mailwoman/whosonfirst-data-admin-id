@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081897288216: \"33f8c69c-08dd-46f7-a69a-f90f16edbeac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736179
+        "gn:id":6736179,
+        "ovtr:id":"33f8c69c-08dd-46f7-a69a-f90f16edbeac"
     },
     "wof:country":"ID",
     "wof:geomhash":"e470feff8bde6c57b8caa0f1098d52ad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baratlambongan",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

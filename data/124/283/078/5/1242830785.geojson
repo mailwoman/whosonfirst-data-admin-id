@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224346401700: \"170ee10a-b947-4cde-bded-0f3bacc7a454\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976640
+        "gn:id":1976640,
+        "ovtr:id":"170ee10a-b947-4cde-bded-0f3bacc7a454"
     },
     "wof:country":"ID",
     "wof:geomhash":"ec45d26ed54885275cc18199c7c6c8df",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anekamarga",
     "wof:parent_id":102073425,
     "wof:placetype":"locality",

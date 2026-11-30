@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480275329524: \"d3311d06-7bab-401c-a5cf-0d6e14aa63d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381484
+        "gn:id":6381484,
+        "ovtr:id":"d3311d06-7bab-401c-a5cf-0d6e14aa63d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"696bfe45bb2d4e7b48b828d29f4b9907",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanggulangin",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

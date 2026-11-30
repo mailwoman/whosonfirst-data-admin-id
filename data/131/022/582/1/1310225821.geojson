@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809278012898: \"212c581f-2a4c-4537-ba7a-3bb110505cc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252590
+        "gn:id":6252590,
+        "ovtr:id":"212c581f-2a4c-4537-ba7a-3bb110505cc9"
     },
     "wof:country":"ID",
     "wof:geomhash":"01c9ab84bacd3fd221222d9ac5061395",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prampelan",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

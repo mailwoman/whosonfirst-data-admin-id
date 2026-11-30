@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279362254508: \"dc89fb8d-0c1b-46d4-965c-277244af5cd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700362
+        "gn:id":6700362,
+        "ovtr:id":"dc89fb8d-0c1b-46d4-965c-277244af5cd3"
     },
     "wof:country":"ID",
     "wof:geomhash":"51d00581cd6d383667ed584bd7520fe6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muharabaru",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

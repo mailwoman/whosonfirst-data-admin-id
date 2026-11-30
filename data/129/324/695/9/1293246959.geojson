@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752756639541: \"b23dfcf8-c893-4040-aef5-980ae044cb6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715594
+        "gn:id":6715594,
+        "ovtr:id":"b23dfcf8-c893-4040-aef5-980ae044cb6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"f720c0afa7d265b2568d8b9d74c47022",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangmerbau",
     "wof:parent_id":102072941,
     "wof:placetype":"locality",

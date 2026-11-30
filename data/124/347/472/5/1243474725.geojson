@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814578094115: \"6466abf7-d93f-45b4-805d-2a8aa3a7ec7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737438
+        "gn:id":6737438,
+        "ovtr:id":"6466abf7-d93f-45b4-805d-2a8aa3a7ec7b"
     },
     "wof:country":"ID",
     "wof:geomhash":"862d39048166f6ae391993379b9b32b0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Getasombo",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

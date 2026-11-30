@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240300322380: \"4217d191-131b-450c-b61a-f23ea80fe606\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6773432
+        "gn:id":6773432,
+        "ovtr:id":"4217d191-131b-450c-b61a-f23ea80fe606"
     },
     "wof:country":"ID",
     "wof:geomhash":"855bd26326dcfeca54f0a27ffd9224d1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyormanis",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

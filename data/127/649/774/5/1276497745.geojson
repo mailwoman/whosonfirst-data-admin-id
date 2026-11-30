@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851012743518: \"828290ee-de17-4ed7-98da-709f3b701627\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724521
+        "gn:id":6724521,
+        "ovtr:id":"828290ee-de17-4ed7-98da-709f3b701627"
     },
     "wof:country":"ID",
     "wof:geomhash":"bb774bffd593e999cc5c345d204e1d5a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungrambutan",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326779410926: \"4dd7e859-b8ab-4479-aed7-babad9a3308f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381570
+        "gn:id":6381570,
+        "ovtr:id":"4dd7e859-b8ab-4479-aed7-babad9a3308f"
     },
     "wof:country":"ID",
     "wof:geomhash":"683bddd57bccdf9745b6b6dfc9da0713",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gribig Wetan",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357454818429: \"6c77a570-a0ca-4b63-98e6-227777975247\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8531902,
+        "ovtr:id":"6c77a570-a0ca-4b63-98e6-227777975247",
         "wk:page":"Long_Apung"
     },
     "wof:country":"ID",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Long Apung",
     "wof:parent_id":102073283,
     "wof:placetype":"locality",

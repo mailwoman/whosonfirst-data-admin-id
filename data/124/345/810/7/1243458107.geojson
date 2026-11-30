@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185396834242: \"ba4214a5-29ce-4d80-8c05-8f99015edd9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214545
+        "gn:id":1214545,
+        "ovtr:id":"ba4214a5-29ce-4d80-8c05-8f99015edd9c"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e78d0cad06b19208ca5ca90dac196a3",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Keulayu",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

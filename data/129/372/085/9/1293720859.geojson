@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904303997388: \"5af4b7e5-3027-4c47-93b0-2000ce097112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467222
+        "gn:id":8467222,
+        "ovtr:id":"5af4b7e5-3027-4c47-93b0-2000ce097112"
     },
     "wof:country":"ID",
     "wof:geomhash":"d16b5bca5167deeac904a05c8826c726",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Airbatu",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

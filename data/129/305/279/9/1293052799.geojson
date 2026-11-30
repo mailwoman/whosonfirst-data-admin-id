@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466339402721: \"71785a47-5935-43c0-bc67-975d7702a004\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722407
+        "gn:id":6722407,
+        "ovtr:id":"71785a47-5935-43c0-bc67-975d7702a004"
     },
     "wof:country":"ID",
     "wof:geomhash":"847cc61685d6e3c5ff87386d5525e689",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangdanto",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

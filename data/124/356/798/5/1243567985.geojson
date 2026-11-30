@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328962975160: \"55bf106e-1327-420b-a74b-84c6fcb39592\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702081
+        "gn:id":6702081,
+        "ovtr:id":"55bf106e-1327-420b-a74b-84c6fcb39592"
     },
     "wof:country":"ID",
     "wof:geomhash":"09ef76f901ccaa3eb68f640cd90ee0a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Sialang Cut",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

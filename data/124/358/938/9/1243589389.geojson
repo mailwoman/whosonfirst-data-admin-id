@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465666890677: \"f0ad01bb-7192-4d68-a44e-dc8d489e72a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6923773
+        "gn:id":6923773,
+        "ovtr:id":"f0ad01bb-7192-4d68-a44e-dc8d489e72a4"
     },
     "wof:country":"ID",
     "wof:geomhash":"ac35e3b7e3aa88493236b2f8e6ef0b54",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sawangbendar",
     "wof:parent_id":102073137,
     "wof:placetype":"locality",

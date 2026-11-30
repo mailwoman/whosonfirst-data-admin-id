@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125440324613: \"2cb8133b-a02c-49ee-a870-c407745c4c91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706051
+        "gn:id":6706051,
+        "ovtr:id":"2cb8133b-a02c-49ee-a870-c407745c4c91"
     },
     "wof:country":"ID",
     "wof:geomhash":"9a52e901f21e08f33d20abab80828c22",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutam Baru",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

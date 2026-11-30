@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279241886727: \"8f65e575-7b3b-489c-8f75-6e23c92d484e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712856
+        "gn:id":6712856,
+        "ovtr:id":"8f65e575-7b3b-489c-8f75-6e23c92d484e"
     },
     "wof:country":"ID",
     "wof:geomhash":"1ef6170d1d08f54eb45a25f3a240ff66",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baru",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847127248982: \"341a62aa-c8d9-4211-91ce-86c9255dfa49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732574
+        "gn:id":6732574,
+        "ovtr:id":"341a62aa-c8d9-4211-91ce-86c9255dfa49"
     },
     "wof:country":"ID",
     "wof:geomhash":"c210defcbbb9ea83c4e11d18f3ade179",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambung",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

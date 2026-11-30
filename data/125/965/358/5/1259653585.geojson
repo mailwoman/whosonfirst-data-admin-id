@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605455855878: \"26ce7fe5-74c6-4222-9715-9df07bdf6cab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7666892
+        "gn:id":7666892,
+        "ovtr:id":"26ce7fe5-74c6-4222-9715-9df07bdf6cab"
     },
     "wof:country":"ID",
     "wof:geomhash":"c495fb06b92934e7c9cf28153b5c63b2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinarjati",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

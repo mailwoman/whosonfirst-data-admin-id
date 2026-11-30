@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179221602815: \"23990e51-091b-44c8-838d-f560ec877a9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611853
+        "gn:id":8611853,
+        "ovtr:id":"23990e51-091b-44c8-838d-f560ec877a9c"
     },
     "wof:country":"ID",
     "wof:geomhash":"1f80a212c3aea4978a042ace7b97a4e8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harangjae",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

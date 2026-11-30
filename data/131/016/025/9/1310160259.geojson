@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997948501662: \"14455df4-60d9-47cd-bf1b-79fafb1710ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8616709
+        "gn:id":8616709,
+        "ovtr:id":"14455df4-60d9-47cd-bf1b-79fafb1710ba"
     },
     "wof:country":"ID",
     "wof:geomhash":"279d7313e68ff0970313230b07fd9274",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sihambeng",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170511930856: \"eadce884-ec5b-4c4d-a400-2e0a651bb86b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725741
+        "gn:id":6725741,
+        "ovtr:id":"eadce884-ec5b-4c4d-a400-2e0a651bb86b"
     },
     "wof:country":"ID",
     "wof:geomhash":"44069aa1d940fae90a3a708523ea8910",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durian Tinggung",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

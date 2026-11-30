@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036418142068: \"ef4cf901-61bd-48a0-96d6-b38105a2f492\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257851
+        "gn:id":6257851,
+        "ovtr:id":"ef4cf901-61bd-48a0-96d6-b38105a2f492"
     },
     "wof:country":"ID",
     "wof:geomhash":"b40273edf1d55d4d968976bd3037579b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bungkan Lor",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

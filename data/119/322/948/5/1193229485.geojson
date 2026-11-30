@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869940852975: \"c24065f9-bb3b-4774-9bb7-2721eec0f6f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7609090
+        "gn:id":7609090,
+        "ovtr:id":"c24065f9-bb3b-4774-9bb7-2721eec0f6f3"
     },
     "wof:country":"ID",
     "wof:geomhash":"22736f3d10c1a9d72858ecbd377923d6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barribatu",
     "wof:parent_id":102073379,
     "wof:placetype":"locality",

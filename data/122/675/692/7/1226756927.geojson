@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704496689270: \"7851797f-8b97-4a25-b47a-3b2e40cfff22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1473457
+        "gn:id":1473457,
+        "ovtr:id":"7851797f-8b97-4a25-b47a-3b2e40cfff22"
     },
     "wof:country":"ID",
     "wof:geomhash":"595984645ac04997a865da5823a47cc2",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Keh",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

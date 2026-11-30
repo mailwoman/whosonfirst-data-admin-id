@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382995992660: \"d2752b65-b76a-4a33-b43e-ebb05010e2c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1966863
+        "gn:id":1966863,
+        "ovtr:id":"d2752b65-b76a-4a33-b43e-ebb05010e2c7"
     },
     "wof:country":"ID",
     "wof:geomhash":"aee663f4de9e71a52644123a927bd20c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakattocaddi",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

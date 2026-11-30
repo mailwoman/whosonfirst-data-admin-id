@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413470479200: \"1f0b95e4-a640-4f5a-b733-509febf860d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705201
+        "gn:id":6705201,
+        "ovtr:id":"1f0b95e4-a640-4f5a-b733-509febf860d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"1a3ab978889617211f2305598d059f1d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beurawang",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

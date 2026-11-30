@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265367363226: \"f318b436-936c-48ae-869f-edef6473f8c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6812353
+        "gn:id":6812353,
+        "ovtr:id":"f318b436-936c-48ae-869f-edef6473f8c0"
     },
     "wof:country":"ID",
     "wof:geomhash":"e6d83623ca2b9ebcd9a166e5d0377316",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulakkelor",
     "wof:parent_id":102073119,
     "wof:placetype":"locality",

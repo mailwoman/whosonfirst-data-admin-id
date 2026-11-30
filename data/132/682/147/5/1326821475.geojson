@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939762762540: \"71efcf15-bb24-44d1-a26b-8f3864e24c6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963235
+        "gn:id":1963235,
+        "ovtr:id":"71efcf15-bb24-44d1-a26b-8f3864e24c6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"08f64630b927842f46dc3974cfa0e38f",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gedopon Satu",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

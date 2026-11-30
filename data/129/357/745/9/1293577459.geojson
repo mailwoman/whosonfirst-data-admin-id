@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115670390658: \"564e8ae2-d442-413e-a253-80df7d0520e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9015363
+        "gn:id":9015363,
+        "ovtr:id":"564e8ae2-d442-413e-a253-80df7d0520e9"
     },
     "wof:country":"ID",
     "wof:geomhash":"db9c5add8768389a9887636b79e9278c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Senangah",
     "wof:parent_id":102073399,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418712303866: \"089efcb3-16a0-44d4-9076-4acfdddf46eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630154
+        "gn:id":1630154,
+        "ovtr:id":"089efcb3-16a0-44d4-9076-4acfdddf46eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"31a2e8bea73205cdb6db0d2448818c95",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rampalcelaket",
     "wof:parent_id":102072917,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482877345782: \"7272b687-a63c-4add-901a-ec1b37b9e0a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649160
+        "gn:id":1649160,
+        "ovtr:id":"7272b687-a63c-4add-901a-ec1b37b9e0a1"
     },
     "wof:country":"ID",
     "wof:geomhash":"1da1e4f9220cd482e91f8353d1b8242b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mengkikit",
     "wof:parent_id":1108796911,
     "wof:placetype":"locality",

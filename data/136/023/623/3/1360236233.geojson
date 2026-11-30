@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728199708676: \"b53e61a4-f85e-4d64-a15d-751e2e901b80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1642222
+        "gn:id":1642222,
+        "ovtr:id":"b53e61a4-f85e-4d64-a15d-751e2e901b80"
     },
     "wof:country":"ID",
     "wof:geomhash":"b61fb102189fa3f6bfefac88e26101d9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadempa",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

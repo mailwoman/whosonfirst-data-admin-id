@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497988455748: \"9316d018-d5ee-4395-9a81-f10983c793b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7589441
+        "gn:id":7589441,
+        "ovtr:id":"9316d018-d5ee-4395-9a81-f10983c793b6"
     },
     "wof:country":"ID",
     "wof:geomhash":"96087ec1186ee5ae801d00266e18eba9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pekkabara",
     "wof:parent_id":102073105,
     "wof:placetype":"locality",

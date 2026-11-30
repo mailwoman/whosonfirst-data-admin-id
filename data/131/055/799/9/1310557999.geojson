@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481298092643: \"c785afa1-dac5-4e62-bdf1-552d05efc059\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706606
+        "gn:id":6706606,
+        "ovtr:id":"c785afa1-dac5-4e62-bdf1-552d05efc059"
     },
     "wof:country":"ID",
     "wof:geomhash":"127d191714783c13a6ea2ab24335e3c4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Berahang",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

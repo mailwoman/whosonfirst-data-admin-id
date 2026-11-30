@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994464246715: \"9230482f-a56a-48ea-a62d-aa958845df32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8562799
+        "gn:id":8562799,
+        "ovtr:id":"9230482f-a56a-48ea-a62d-aa958845df32"
     },
     "wof:country":"ID",
     "wof:geomhash":"33cc911c6c19b29897f43fabd5164626",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungmedang",
     "wof:parent_id":1108796919,
     "wof:placetype":"locality",

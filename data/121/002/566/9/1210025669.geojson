@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422836918348: \"39f31f8a-00cb-41e4-83cd-afb8e6c59246\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712871
+        "gn:id":6712871,
+        "ovtr:id":"39f31f8a-00cb-41e4-83cd-afb8e6c59246"
     },
     "wof:country":"ID",
     "wof:geomhash":"baf06a5ef9f1a622f15d6335834d6c37",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payawe",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

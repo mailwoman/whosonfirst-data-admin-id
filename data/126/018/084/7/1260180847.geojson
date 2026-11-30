@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275451106872: \"a3d42c97-966a-470e-a077-13371c70adb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1631620
+        "gn:id":1631620,
+        "ovtr:id":"a3d42c97-966a-470e-a077-13371c70adb3"
     },
     "wof:country":"ID",
     "wof:geomhash":"239ec9a4633fce5db309d3bd68779e84",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangraman",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

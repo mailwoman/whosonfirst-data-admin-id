@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679413567176: \"b8c73f28-5b7e-409c-980b-7b9b2a15bed3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716241
+        "gn:id":6716241,
+        "ovtr:id":"b8c73f28-5b7e-409c-980b-7b9b2a15bed3"
     },
     "wof:country":"ID",
     "wof:geomhash":"fcbbe06887a67d77b87d76d07e518a6d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolokmaraja",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

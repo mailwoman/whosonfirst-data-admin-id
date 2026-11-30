@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718801316989: \"bff91cb7-2f4a-40e1-b836-9f99e40b5ee9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7550762
+        "gn:id":7550762,
+        "ovtr:id":"bff91cb7-2f4a-40e1-b836-9f99e40b5ee9"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e1de8421d9da02fe97c8b41b5648be1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maddenra",
     "wof:parent_id":102072745,
     "wof:placetype":"locality",

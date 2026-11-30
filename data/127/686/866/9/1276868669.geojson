@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924559987552: \"8f21ec3c-8f2e-49e7-bd4f-d50fa4177767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737472
+        "gn:id":6737472,
+        "ovtr:id":"8f21ec3c-8f2e-49e7-bd4f-d50fa4177767"
     },
     "wof:country":"ID",
     "wof:geomhash":"b241ab1a59a11c1ea20c5690361f49a1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krajan",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

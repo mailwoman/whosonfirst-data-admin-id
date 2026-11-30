@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842384708079: \"19d6fdc1-56a4-40fd-9ce3-7926fd5e59ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8305229
+        "gn:id":8305229,
+        "ovtr:id":"19d6fdc1-56a4-40fd-9ce3-7926fd5e59ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"671fc51e3cd6ac29acf6e6f7cbf73e62",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lampoara",
     "wof:parent_id":102072833,
     "wof:placetype":"locality",

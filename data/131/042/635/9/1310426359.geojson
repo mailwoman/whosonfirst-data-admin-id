@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693519645290: \"68fd136e-dad0-4d18-a8fb-cfba373070b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8058401
+        "gn:id":8058401,
+        "ovtr:id":"68fd136e-dad0-4d18-a8fb-cfba373070b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"8bace3ab4b02dbeb59cee644c20eff29",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondohan",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261748973268: \"ba35038f-0548-4405-bb0a-41708a7facb8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715861
+        "gn:id":6715861,
+        "ovtr:id":"ba35038f-0548-4405-bb0a-41708a7facb8"
     },
     "wof:country":"ID",
     "wof:geomhash":"68f17edb74aa403383ffd7621e1bd7f2",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serangjaya",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

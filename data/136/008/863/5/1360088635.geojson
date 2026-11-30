@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828007951665: \"02644dbb-1658-4432-aa5e-0e7f7adec513\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702080
+        "gn:id":6702080,
+        "ovtr:id":"02644dbb-1658-4432-aa5e-0e7f7adec513"
     },
     "wof:country":"ID",
     "wof:geomhash":"a921882050d6391fe86146f16ae01c67",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiupingajah",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

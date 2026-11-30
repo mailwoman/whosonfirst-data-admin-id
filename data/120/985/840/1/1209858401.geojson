@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8419973433906: \"12985032-2d54-4789-895f-8f0632d23686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736390
+        "gn:id":6736390,
+        "ovtr:id":"12985032-2d54-4789-895f-8f0632d23686"
     },
     "wof:country":"ID",
     "wof:geomhash":"96844561941758c4d709200a2774a553",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumelu",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

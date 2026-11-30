@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855255843086: \"128cc970-e419-4a33-8eb5-926bd4b30471\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364224
+        "gn:id":8364224,
+        "ovtr:id":"128cc970-e419-4a33-8eb5-926bd4b30471"
     },
     "wof:country":"ID",
     "wof:geomhash":"b5c0e91e07cf0dfee078c0e384c1ff71",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candimas",
     "wof:parent_id":102072989,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650852665466: \"dbeb4069-3233-4c57-b3b3-e050b1d9f597\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721891
+        "gn:id":6721891,
+        "ovtr:id":"dbeb4069-3233-4c57-b3b3-e050b1d9f597"
     },
     "wof:country":"ID",
     "wof:geomhash":"9518e7d145b09ba40df63b4641c97bc8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arapayung",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719986639486: \"8975650d-7c5a-4a9a-92ab-3c0780b3a72e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649690
+        "gn:id":1649690,
+        "ovtr:id":"8975650d-7c5a-4a9a-92ab-3c0780b3a72e"
     },
     "wof:country":"ID",
     "wof:geomhash":"1a63aebc0c2d82b0647eb33db852ba42",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batula",
     "wof:parent_id":102072885,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774283449274: \"dafc1f49-a4ae-4002-a879-103b87bfca80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508756
+        "gn:id":8508756,
+        "ovtr:id":"dafc1f49-a4ae-4002-a879-103b87bfca80"
     },
     "wof:country":"ID",
     "wof:geomhash":"b1fa90bb95fd27474b3df6f2c2908379",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sugihwaras",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689350054404: \"cfae78fa-b142-4397-a821-d2bed456901e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7030447
+        "gn:id":7030447,
+        "ovtr:id":"cfae78fa-b142-4397-a821-d2bed456901e"
     },
     "wof:country":"ID",
     "wof:geomhash":"958b5af16b9a6577f1afe5724de34258",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kembangmerta",
     "wof:parent_id":1108796943,
     "wof:placetype":"locality",

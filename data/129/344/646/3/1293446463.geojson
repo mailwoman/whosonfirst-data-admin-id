@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651903861439: \"b8bea85a-7610-4cf7-bfac-bba67066d849\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706097
+        "gn:id":6706097,
+        "ovtr:id":"b8bea85a-7610-4cf7-bfac-bba67066d849"
     },
     "wof:country":"ID",
     "wof:geomhash":"5838f6c4012f19b684164a6c3a5ae4e8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangbelawan",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

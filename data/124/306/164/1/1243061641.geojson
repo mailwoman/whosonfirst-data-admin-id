@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554168888111: \"eea126b8-2244-49b5-8e1d-0f66df295396\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6373441
+        "gn:id":6373441,
+        "ovtr:id":"eea126b8-2244-49b5-8e1d-0f66df295396"
     },
     "wof:country":"ID",
     "wof:geomhash":"11c71340ad356fe960e7011194a1a465",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalilunjar",
     "wof:parent_id":102072639,
     "wof:placetype":"locality",

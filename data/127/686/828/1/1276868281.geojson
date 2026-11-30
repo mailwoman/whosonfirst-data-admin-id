@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059432547150: \"7b353bd9-d67a-4992-9ed9-f38cef87fdaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963369
+        "gn:id":1963369,
+        "ovtr:id":"7b353bd9-d67a-4992-9ed9-f38cef87fdaf"
     },
     "wof:country":"ID",
     "wof:geomhash":"ed9f0fa1a39ce88f28410ab4b16dc853",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebonkliwon",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

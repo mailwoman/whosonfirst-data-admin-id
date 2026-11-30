@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802140690273: \"a6fae268-0b53-4643-b609-44691edc96c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085737
+        "gn:id":7085737,
+        "ovtr:id":"a6fae268-0b53-4643-b609-44691edc96c9"
     },
     "wof:country":"ID",
     "wof:geomhash":"8d14297a656bad3b90545f79dba74b11",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paoktawah",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273885580632: \"f504a1df-2e51-4a45-87c8-ddaf75512475\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1345905
+        "gn:id":1345905,
+        "ovtr:id":"f504a1df-2e51-4a45-87c8-ddaf75512475"
     },
     "wof:country":"ID",
     "wof:geomhash":"f5fd99c1e737d06e259db80b265edfa5",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Bengkuang",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766183206273: \"fde64375-15fa-4917-ab35-f9ff712fa259\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646779
+        "gn:id":8646779,
+        "ovtr:id":"fde64375-15fa-4917-ab35-f9ff712fa259"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf9e7eb14ae165e338cbc242d17d2a88",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiparit",
     "wof:parent_id":102072757,
     "wof:placetype":"locality",

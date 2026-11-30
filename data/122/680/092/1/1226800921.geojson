@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495075871369: \"fad33d6e-33dd-4a8c-a04c-afd527e30689\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630387
+        "gn:id":1630387,
+        "ovtr:id":"fad33d6e-33dd-4a8c-a04c-afd527e30689"
     },
     "wof:country":"ID",
     "wof:geomhash":"664dcf49963df489685995d7e577acaa",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puntikayu",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

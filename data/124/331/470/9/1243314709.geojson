@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516022712811: \"29bb22a7-8346-497a-903e-539c6113c88d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6966889
+        "gn:id":6966889,
+        "ovtr:id":"29bb22a7-8346-497a-903e-539c6113c88d"
     },
     "wof:country":"ID",
     "wof:geomhash":"8c70b3fe712b28e5839dea8e3cb0b6ad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontobonto",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

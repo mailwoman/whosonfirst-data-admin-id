@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642665426555: \"dc3406ff-8ed8-42a2-a30e-2f86b3d5b303\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792585
+        "gn:id":6792585,
+        "ovtr:id":"dc3406ff-8ed8-42a2-a30e-2f86b3d5b303"
     },
     "wof:country":"ID",
     "wof:geomhash":"429c9161e836c2c1f5881a4c8f5ad488",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kendayaan",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

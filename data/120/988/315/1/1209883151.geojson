@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511304425664: \"ac3df89d-6e8f-4922-9dea-ca79eda145d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8633019
+        "gn:id":8633019,
+        "ovtr:id":"ac3df89d-6e8f-4922-9dea-ca79eda145d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"e0f39d3bb4447dff334e0935891ab144",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manambin",
     "wof:parent_id":102073109,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291962868385: \"b55e4a24-02d3-4e30-a241-5f9ddb04515c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640744
+        "gn:id":1640744,
+        "ovtr:id":"b55e4a24-02d3-4e30-a241-5f9ddb04515c"
     },
     "wof:country":"ID",
     "wof:geomhash":"e3f0a37e3c51aa58bb135510c6b02d43",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebondurian",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

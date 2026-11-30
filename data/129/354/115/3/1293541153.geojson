@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699388525140: \"33ae1a33-e237-4d7c-9ce4-a119311d4087\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8600002
+        "gn:id":8600002,
+        "ovtr:id":"33ae1a33-e237-4d7c-9ce4-a119311d4087"
     },
     "wof:country":"ID",
     "wof:geomhash":"3f03ed04e5a47bfe27171eaf5faddb4b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiara",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

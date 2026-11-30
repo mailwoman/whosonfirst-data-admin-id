@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324435834182: \"b1233931-1178-4d7c-a4ed-3d0d4547a7e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410662
+        "gn:id":6410662,
+        "ovtr:id":"b1233931-1178-4d7c-a4ed-3d0d4547a7e1"
     },
     "wof:country":"ID",
     "wof:geomhash":"712b35914e789dd4a4988f5ecc33dde1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebonombo",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

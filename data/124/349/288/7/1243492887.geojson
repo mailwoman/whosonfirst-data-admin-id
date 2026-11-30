@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270635866436: \"79639ef5-5e78-434e-8447-5b3063c6c20d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736338
+        "gn:id":6736338,
+        "ovtr:id":"79639ef5-5e78-434e-8447-5b3063c6c20d"
     },
     "wof:country":"ID",
     "wof:geomhash":"1fc991a127bbf13729704ad8043709c9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parangkantisan",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

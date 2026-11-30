@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383516445898: \"4a3e91cd-84ef-49ff-9905-daf0e9647c4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8402890
+        "gn:id":8402890,
+        "ovtr:id":"4a3e91cd-84ef-49ff-9905-daf0e9647c4a"
     },
     "wof:country":"ID",
     "wof:geomhash":"d1af69448c440c465949d8a4b6babac2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungbaru",
     "wof:parent_id":102072751,
     "wof:placetype":"locality",

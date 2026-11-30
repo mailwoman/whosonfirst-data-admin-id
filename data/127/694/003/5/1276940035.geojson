@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057750330344: \"bc1c2170-ca28-4f12-b684-2f551a50764c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8424605
+        "gn:id":8424605,
+        "ovtr:id":"bc1c2170-ca28-4f12-b684-2f551a50764c"
     },
     "wof:country":"ID",
     "wof:geomhash":"ca9ecfee636d77ae2feca8fce6c078fd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lambayung",
     "wof:parent_id":102072817,
     "wof:placetype":"locality",

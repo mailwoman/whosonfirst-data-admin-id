@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815319555622: \"31be70b3-3fe2-47d1-ab8c-ac0b5691b747\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742634
+        "gn:id":6742634,
+        "ovtr:id":"31be70b3-3fe2-47d1-ab8c-ac0b5691b747"
     },
     "wof:country":"ID",
     "wof:geomhash":"55e124a033dadcf5ef829f27dd4c65f7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dulang Wetan",
     "wof:parent_id":102072913,
     "wof:placetype":"locality",

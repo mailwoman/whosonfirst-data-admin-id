@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778931301628: \"06b77f52-491c-44cd-9778-a02d5a776046\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758328
+        "gn:id":6758328,
+        "ovtr:id":"06b77f52-491c-44cd-9778-a02d5a776046"
     },
     "wof:country":"ID",
     "wof:geomhash":"6c200e704875663aebdf90b647cd3231",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majangan Girang",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

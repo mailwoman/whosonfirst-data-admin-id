@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859258020680: \"09118a12-7a28-4394-8604-a5b6026ebd09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8056394
+        "gn:id":8056394,
+        "ovtr:id":"09118a12-7a28-4394-8604-a5b6026ebd09"
     },
     "wof:country":"ID",
     "wof:geomhash":"2255241196e547d000b05cd4ea889afa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gawanan",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

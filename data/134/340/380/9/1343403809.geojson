@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923297109353: \"7ece8c5f-a10f-4d6b-b0d7-db67a4ef64fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588984
+        "gn:id":7588984,
+        "ovtr:id":"7ece8c5f-a10f-4d6b-b0d7-db67a4ef64fc"
     },
     "wof:country":"ID",
     "wof:geomhash":"919d9af45a85e529714474501e6e11fc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padakalawa",
     "wof:parent_id":102072633,
     "wof:placetype":"locality",

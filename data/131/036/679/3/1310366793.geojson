@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484621305687: \"86042470-975a-459c-8f01-21afe2ea5c0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1900198
+        "gn:id":1900198,
+        "ovtr:id":"86042470-975a-459c-8f01-21afe2ea5c0f"
     },
     "wof:country":"ID",
     "wof:geomhash":"a3a1b343391f272edb7c5c2987265f47",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilwaer",
     "wof:parent_id":1108796835,
     "wof:placetype":"locality",

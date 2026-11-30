@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621150592533: \"857dc7a4-938c-49d5-8aaa-51d016bd08eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967934
+        "gn:id":1967934,
+        "ovtr:id":"857dc7a4-938c-49d5-8aaa-51d016bd08eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"98cf7a623ddd5eef7e73743477f8682d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pomuman",
     "wof:parent_id":1108796943,
     "wof:placetype":"locality",

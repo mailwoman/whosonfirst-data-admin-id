@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203246160670: \"34fd6656-f89c-4d7a-9e3b-33d952700e94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6829906
+        "gn:id":6829906,
+        "ovtr:id":"34fd6656-f89c-4d7a-9e3b-33d952700e94"
     },
     "wof:country":"ID",
     "wof:geomhash":"894cc01a20075734492bd5f03ea273c9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keniten",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

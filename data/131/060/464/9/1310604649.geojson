@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526069173047: \"2ad6f333-4a89-41f0-85a2-afd0c5dad7ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702739
+        "gn:id":6702739,
+        "ovtr:id":"2ad6f333-4a89-41f0-85a2-afd0c5dad7ed"
     },
     "wof:country":"ID",
     "wof:geomhash":"5a1d2017f8adda0ae771d60d1159852a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uning Bersah",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

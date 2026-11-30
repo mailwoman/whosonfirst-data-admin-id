@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306425507165: \"4be787ed-f2b4-4d69-847d-54aa7908884b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758377
+        "gn:id":6758377,
+        "ovtr:id":"4be787ed-f2b4-4d69-847d-54aa7908884b"
     },
     "wof:country":"ID",
     "wof:geomhash":"9e7211e3eb88459fd1aa89a0fe98bf7e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keserangan",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

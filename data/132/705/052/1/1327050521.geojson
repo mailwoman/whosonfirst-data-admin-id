@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371919341845: \"507963c1-f1e6-48b4-8039-23ae089a3158\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252511
+        "gn:id":6252511,
+        "ovtr:id":"507963c1-f1e6-48b4-8039-23ae089a3158"
     },
     "wof:country":"ID",
     "wof:geomhash":"7989819a35e27d09728188178bdde6fe",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karanglo",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

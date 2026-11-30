@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235271744864: \"62dae763-a34a-43e5-80ab-49e5a60812ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737733
+        "gn:id":6737733,
+        "ovtr:id":"62dae763-a34a-43e5-80ab-49e5a60812ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"0eb54574dc5c8490dac79b3d7c758589",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klangsen",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

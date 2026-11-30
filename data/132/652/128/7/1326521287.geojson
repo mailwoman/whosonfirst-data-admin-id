@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098022288020: \"ab39bebc-e13c-4c8d-b024-fc0a55ae54b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563725
+        "gn:id":6563725,
+        "ovtr:id":"ab39bebc-e13c-4c8d-b024-fc0a55ae54b2"
     },
     "wof:country":"ID",
     "wof:geomhash":"b494cef5f4869a62eb4a02ecd707e9fc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kluwung",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

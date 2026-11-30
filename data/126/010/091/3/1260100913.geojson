@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757495278921: \"3fe7f858-ee77-4754-8ff2-4e67f3e4296d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257388
+        "gn:id":6257388,
+        "ovtr:id":"3fe7f858-ee77-4754-8ff2-4e67f3e4296d"
     },
     "wof:country":"ID",
     "wof:geomhash":"b194d012c638c38bda12f90dc16c51b5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngeglek",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

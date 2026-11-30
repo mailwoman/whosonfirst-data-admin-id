@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060221736535: \"2fc0daae-1b46-44ae-ae37-32781beedb29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626879
+        "gn:id":1626879,
+        "ovtr:id":"2fc0daae-1b46-44ae-ae37-32781beedb29"
     },
     "wof:country":"ID",
     "wof:geomhash":"25b5dc76a052a2a36062fdd4ab586779",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinyantung",
     "wof:parent_id":102073453,
     "wof:placetype":"locality",

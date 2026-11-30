@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795910071221: \"40a953cf-3ab8-4067-b2c1-c1e5dd024a57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215541
+        "gn:id":1215541,
+        "ovtr:id":"40a953cf-3ab8-4067-b2c1-c1e5dd024a57"
     },
     "wof:country":"ID",
     "wof:geomhash":"6d039c6d5c190b80cd9e9b97da25011a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babah Krueng",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

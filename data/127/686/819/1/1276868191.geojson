@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470771406723: \"1ac76fe4-9b17-43d1-bba7-d0f47963725e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562389
+        "gn:id":6562389,
+        "ovtr:id":"1ac76fe4-9b17-43d1-bba7-d0f47963725e"
     },
     "wof:country":"ID",
     "wof:geomhash":"ca139de84362ee0fa87296017c80943c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitatah Bawah",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

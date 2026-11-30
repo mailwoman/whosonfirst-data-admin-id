@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328510624590: \"7e0490dd-1216-4017-9608-2b5f04fdf0f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1329680
+        "gn:id":1329680,
+        "ovtr:id":"7e0490dd-1216-4017-9608-2b5f04fdf0f0"
     },
     "wof:country":"ID",
     "wof:geomhash":"7832f3a0bd76a44364b976ac2b91bff3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lampageue",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

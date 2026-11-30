@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483867858061: \"f0b1475b-8029-42eb-9899-cf88117c45f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792469
+        "gn:id":6792469,
+        "ovtr:id":"f0b1475b-8029-42eb-9899-cf88117c45f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"1711b336bb4d7e6e874568ce775a9181",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumijing",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

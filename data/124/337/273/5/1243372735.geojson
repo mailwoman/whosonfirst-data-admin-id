@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011589412000: \"4a058190-274b-4e82-a601-10d6d082fbb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707701
+        "gn:id":6707701,
+        "ovtr:id":"4a058190-274b-4e82-a601-10d6d082fbb5"
     },
     "wof:country":"ID",
     "wof:geomhash":"bde10641c4569f72af93f33bf5b79fe7",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhokigeuh",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

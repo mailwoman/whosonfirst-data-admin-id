@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268585317315: \"da4f29b6-42bb-45eb-a461-066abd489383\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8076223
+        "gn:id":8076223,
+        "ovtr:id":"da4f29b6-42bb-45eb-a461-066abd489383"
     },
     "wof:country":"ID",
     "wof:geomhash":"2c9ee339e5784ef2d2fe3cf29b7210ba",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gudang Nunggal",
     "wof:parent_id":102072819,
     "wof:placetype":"locality",

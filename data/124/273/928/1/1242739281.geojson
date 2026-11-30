@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966618062500: \"45209eda-68b1-4f22-8152-3fd531fa50e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625379
+        "gn:id":1625379,
+        "ovtr:id":"45209eda-68b1-4f22-8152-3fd531fa50e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"29f6f527396f4364d70d0ff75b56a10b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamedaan",
     "wof:parent_id":1108796845,
     "wof:placetype":"locality",

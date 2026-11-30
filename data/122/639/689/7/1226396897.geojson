@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306075276602: \"8c98b8d4-9959-415c-b854-4bda9990ca61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710380
+        "gn:id":6710380,
+        "ovtr:id":"8c98b8d4-9959-415c-b854-4bda9990ca61"
     },
     "wof:country":"ID",
     "wof:geomhash":"a9212d48c97eb7240df5f297eec6b430",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namoukur Selatan",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

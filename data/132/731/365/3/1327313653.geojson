@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399825207437: \"eb06c966-6c36-4a10-829b-7c2b75366e29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1643628
+        "gn:id":1643628,
+        "ovtr:id":"eb06c966-6c36-4a10-829b-7c2b75366e29"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e349a73dd353442a14e9cd87f6b426a",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungbatubesar",
     "wof:parent_id":102072791,
     "wof:placetype":"locality",

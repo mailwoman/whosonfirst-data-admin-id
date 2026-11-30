@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792096489907: \"c6a2069e-6f94-4677-a8d3-4eae6ee8f6f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6720968
+        "gn:id":6720968,
+        "ovtr:id":"c6a2069e-6f94-4677-a8d3-4eae6ee8f6f2"
     },
     "wof:country":"ID",
     "wof:geomhash":"25ab9af05832a0e1cf0dc70b22fc35ed",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dagang Klambir",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

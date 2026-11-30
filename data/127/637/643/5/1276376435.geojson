@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086176656657: \"bca536cf-6c8b-410b-954a-2dbc78b66a32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8573750
+        "gn:id":8573750,
+        "ovtr:id":"bca536cf-6c8b-410b-954a-2dbc78b66a32"
     },
     "wof:country":"ID",
     "wof:geomhash":"b02dba8ec0eb220ed88fac593d655b49",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirkelampaian",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

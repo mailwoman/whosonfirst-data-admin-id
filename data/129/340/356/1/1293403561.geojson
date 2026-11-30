@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960509619866: \"618fc9d2-b207-4532-ab82-ac299561bf5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707093
+        "gn:id":6707093,
+        "ovtr:id":"618fc9d2-b207-4532-ab82-ac299561bf5a"
     },
     "wof:country":"ID",
     "wof:geomhash":"11c9f0e5938ba6e7a91810c29b03aa22",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dayahmenara",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

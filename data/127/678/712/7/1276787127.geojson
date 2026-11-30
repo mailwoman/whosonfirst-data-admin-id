@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804740889304: \"a82d1f06-0893-4dbd-8429-48f383413030\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563830
+        "gn:id":6563830,
+        "ovtr:id":"a82d1f06-0893-4dbd-8429-48f383413030"
     },
     "wof:country":"ID",
     "wof:geomhash":"f24718601652359c28bdb26934a2d703",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangan",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

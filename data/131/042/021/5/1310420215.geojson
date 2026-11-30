@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845377504950: \"17aa1028-875d-48aa-b35b-657f566a6a90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630028
+        "gn:id":1630028,
+        "ovtr:id":"17aa1028-875d-48aa-b35b-657f566a6a90"
     },
     "wof:country":"ID",
     "wof:geomhash":"eba26e6bc2b3b9b2bf3c9ba206674534",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantauasem",
     "wof:parent_id":102072799,
     "wof:placetype":"locality",

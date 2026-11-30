@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119553044510: \"c8b1b6be-0023-4ce5-8a96-a960653e378f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649757
+        "gn:id":1649757,
+        "ovtr:id":"c8b1b6be-0023-4ce5-8a96-a960653e378f"
     },
     "wof:country":"ID",
     "wof:geomhash":"0aba962d76a40fa03f71c7ef3c5837c4",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batubetumpang",
     "wof:parent_id":1108796781,
     "wof:placetype":"locality",

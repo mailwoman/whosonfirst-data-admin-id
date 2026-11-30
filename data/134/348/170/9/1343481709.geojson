@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283231058594: \"e2b696bb-3a03-4739-878b-c58e968d03b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6405017
+        "gn:id":6405017,
+        "ovtr:id":"e2b696bb-3a03-4739-878b-c58e968d03b1"
     },
     "wof:country":"ID",
     "wof:geomhash":"f83d66802a36cbc857458629eed1e221",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pungganggunung",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

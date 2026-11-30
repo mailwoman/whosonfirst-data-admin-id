@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319939848542: \"3a4be4d6-ad9b-4f8d-823f-8b0e46f24213\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6699827
+        "gn:id":6699827,
+        "ovtr:id":"3a4be4d6-ad9b-4f8d-823f-8b0e46f24213"
     },
     "wof:country":"ID",
     "wof:geomhash":"d8f8e93705ba436fed6c613bf262a42b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Punti",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

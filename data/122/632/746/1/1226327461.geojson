@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102376728497: \"22c1ef5e-26fc-44e5-8e51-f5b1f931010b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8080157
+        "gn:id":8080157,
+        "ovtr:id":"22c1ef5e-26fc-44e5-8e51-f5b1f931010b"
     },
     "wof:country":"ID",
     "wof:geomhash":"851516939dd75f6f2f379bff060477e1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberasri",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

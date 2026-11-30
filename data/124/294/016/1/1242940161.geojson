@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644131370778: \"978d8d4f-ca25-4c05-88c7-b4797ff2c5bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8616385
+        "gn:id":8616385,
+        "ovtr:id":"978d8d4f-ca25-4c05-88c7-b4797ff2c5bf"
     },
     "wof:country":"ID",
     "wof:geomhash":"4b094976236c3632d2216c8665ba9269",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banuatongah",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

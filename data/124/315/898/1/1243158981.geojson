@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325469276763: \"130401b4-1066-4631-a2f5-7a5756e91226\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647238
+        "gn:id":8647238,
+        "ovtr:id":"130401b4-1066-4631-a2f5-7a5756e91226"
     },
     "wof:country":"ID",
     "wof:geomhash":"0b19d6386305f4b70b161cf9b94f6488",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angkimang",
     "wof:parent_id":102073565,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325597388802: \"a2aeb65e-c04b-416f-a73e-32b89f1605ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705999
+        "gn:id":6705999,
+        "ovtr:id":"a2aeb65e-c04b-416f-a73e-32b89f1605ec"
     },
     "wof:country":"ID",
     "wof:geomhash":"e1387d45b51cf2ad4986f9e28f343645",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungteran",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

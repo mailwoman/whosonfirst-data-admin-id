@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487108678252: \"84a8c5ac-a008-4064-a2ce-73fabd594fbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728099
+        "gn:id":6728099,
+        "ovtr:id":"84a8c5ac-a008-4064-a2ce-73fabd594fbe"
     },
     "wof:country":"ID",
     "wof:geomhash":"353d74dfbec6656bb425224e3a5cac11",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rheum Baroh",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

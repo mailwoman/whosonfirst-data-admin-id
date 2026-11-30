@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814038822601: \"8ac866a4-56f2-45af-95d9-4252d357ff7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758634
+        "gn:id":6758634,
+        "ovtr:id":"8ac866a4-56f2-45af-95d9-4252d357ff7a"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b54e3a244786a392157c5463b25eff0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bumipanggungindah",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116309551148: \"36bc78bc-a261-47c2-8771-d963d4089a6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8776456
+        "gn:id":8776456,
+        "ovtr:id":"36bc78bc-a261-47c2-8771-d963d4089a6b"
     },
     "wof:country":"ID",
     "wof:geomhash":"15e18bda807bef087590e8e0ed628ec4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiduren",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

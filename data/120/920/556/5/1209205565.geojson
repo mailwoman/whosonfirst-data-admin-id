@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137178060333: \"3a48d8a2-4d31-4bbf-8ddd-25a7e3ed11eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6256787
+        "gn:id":6256787,
+        "ovtr:id":"3a48d8a2-4d31-4bbf-8ddd-25a7e3ed11eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"99de60fbd5dc3a98be5917ea8306a9b5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mergoagung",
     "wof:parent_id":102072857,
     "wof:placetype":"locality",

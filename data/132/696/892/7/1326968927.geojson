@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480972620908: \"de32d902-12a7-4be0-8b2f-cb381a1c7ccb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626016
+        "gn:id":1626016,
+        "ovtr:id":"de32d902-12a7-4be0-8b2f-cb381a1c7ccb"
     },
     "wof:country":"ID",
     "wof:geomhash":"710015cee3bd49ac87a0228e6cabf0ab",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaibesar",
     "wof:parent_id":1108796919,
     "wof:placetype":"locality",

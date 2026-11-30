@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017713350218: \"4bf19bf0-3e07-457a-a12d-61dca0c970fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6261736
+        "gn:id":6261736,
+        "ovtr:id":"4bf19bf0-3e07-457a-a12d-61dca0c970fd"
     },
     "wof:country":"ID",
     "wof:geomhash":"e4e6161dc7f331d882dd6293a9136455",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngabean",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764567737514: \"59df2c1e-cdb3-4069-a8e7-b7c2f2c924b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8363229
+        "gn:id":8363229,
+        "ovtr:id":"59df2c1e-cdb3-4069-a8e7-b7c2f2c924b2"
     },
     "wof:country":"ID",
     "wof:geomhash":"d85398cf9ee02b41e7b4c33da7fd5ffe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaliawi",
     "wof:parent_id":102072943,
     "wof:placetype":"locality",

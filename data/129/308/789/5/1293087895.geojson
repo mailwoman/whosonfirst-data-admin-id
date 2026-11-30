@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011940320343: \"562cd131-a6d1-42ab-b0b8-3a9eb21b5a1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646908
+        "gn:id":8646908,
+        "ovtr:id":"562cd131-a6d1-42ab-b0b8-3a9eb21b5a1a"
     },
     "wof:country":"ID",
     "wof:geomhash":"11837cc793df4800e4d72432f84560de",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangkupam",
     "wof:parent_id":102073513,
     "wof:placetype":"locality",

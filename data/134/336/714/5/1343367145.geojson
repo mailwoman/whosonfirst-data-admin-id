@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846288321562: \"c455b5cb-4cec-4cd2-99ef-8187ddb96728\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7334774
+        "gn:id":7334774,
+        "ovtr:id":"c455b5cb-4cec-4cd2-99ef-8187ddb96728"
     },
     "wof:country":"ID",
     "wof:geomhash":"279d0d19abebcf3da13f4d1e1b996afc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baluk Dua",
     "wof:parent_id":102073261,
     "wof:placetype":"locality",

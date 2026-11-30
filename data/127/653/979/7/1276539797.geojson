@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467324752806: \"daf4a7fb-6169-4607-886f-9399aab4c8bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8074567
+        "gn:id":8074567,
+        "ovtr:id":"daf4a7fb-6169-4607-886f-9399aab4c8bc"
     },
     "wof:country":"ID",
     "wof:geomhash":"7401dcd3b8884fb607a43385f7b8babd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krajandadapmulyo",
     "wof:parent_id":102072887,
     "wof:placetype":"locality",

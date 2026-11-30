@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073931919037: \"45c09a6c-c9cd-42e7-98ef-98896b16f1eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563953
+        "gn:id":6563953,
+        "ovtr:id":"45c09a6c-c9cd-42e7-98ef-98896b16f1eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"ce7e36dff138ef4ae0b3b23d1c8bba34",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalitumpang",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

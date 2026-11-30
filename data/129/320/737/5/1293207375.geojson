@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873013217146: \"0fa4fac3-2cd7-476e-a54c-16630c3c19b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526960
+        "gn:id":8526960,
+        "ovtr:id":"0fa4fac3-2cd7-476e-a54c-16630c3c19b6"
     },
     "wof:country":"ID",
     "wof:geomhash":"d60093da7b5e8a8cb27763962cab362d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kembangseri",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

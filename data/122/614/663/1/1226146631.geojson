@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343052371480: \"e1dd45c8-66de-40a1-bb67-db1d459cadb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700863
+        "gn:id":6700863,
+        "ovtr:id":"e1dd45c8-66de-40a1-bb67-db1d459cadb1"
     },
     "wof:country":"ID",
     "wof:geomhash":"2111ddcae6acbf694853657fcd5ea96c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangoraya",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

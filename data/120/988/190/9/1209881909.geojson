@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250082931878: \"72d9ef99-016c-44ac-9141-504fbf341c64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7337076
+        "gn:id":7337076,
+        "ovtr:id":"72d9ef99-016c-44ac-9141-504fbf341c64"
     },
     "wof:country":"ID",
     "wof:geomhash":"de41eb87da8de0f7a4864cff91e68522",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangkang",
     "wof:parent_id":102073045,
     "wof:placetype":"locality",

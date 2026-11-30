@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831880794864: \"ae3d2116-bf6c-4d7c-aeb9-605e37d996f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718426
+        "gn:id":6718426,
+        "ovtr:id":"ae3d2116-bf6c-4d7c-aeb9-605e37d996f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"4a3023fc2d29e2bdbda939b2394e1f8b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Merbojurung",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

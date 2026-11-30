@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454118245061: \"2f8a8568-4b46-4f37-a50b-fa265d1c5e82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704592
+        "gn:id":6704592,
+        "ovtr:id":"2f8a8568-4b46-4f37-a50b-fa265d1c5e82"
     },
     "wof:country":"ID",
     "wof:geomhash":"d1e931f16ce33f558516c62fbbff65a3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canggei",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

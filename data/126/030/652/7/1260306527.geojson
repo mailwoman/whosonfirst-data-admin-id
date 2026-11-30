@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727451998703: \"21d278ad-c4d9-4b99-b31b-bc0820df5c6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410666
+        "gn:id":6410666,
+        "ovtr:id":"21d278ad-c4d9-4b99-b31b-bc0820df5c6c"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e1507a7e07650760de169c5380fb1ca",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gemloko",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

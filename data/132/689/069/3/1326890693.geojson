@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890811946996: \"dbcd081b-eca4-4e60-b9f4-4bf1b8f5141b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6604464
+        "gn:id":6604464,
+        "ovtr:id":"dbcd081b-eca4-4e60-b9f4-4bf1b8f5141b"
     },
     "wof:country":"ID",
     "wof:geomhash":"8608b8259845356fa817fdccbd0183f3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirgaok",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

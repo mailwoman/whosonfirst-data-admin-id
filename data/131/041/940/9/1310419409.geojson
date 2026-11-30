@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123485376492: \"8205dc10-c11f-4889-9482-e73653c62975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725902
+        "gn:id":6725902,
+        "ovtr:id":"8205dc10-c11f-4889-9482-e73653c62975"
     },
     "wof:country":"ID",
     "wof:geomhash":"85562d89f6d4aec935217a404e1d0adc",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rauning Satu",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

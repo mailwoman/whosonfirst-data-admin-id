@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308571499549: \"3b7fd88a-5328-4188-bcef-793d0dcb8a1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6836783
+        "gn:id":6836783,
+        "ovtr:id":"3b7fd88a-5328-4188-bcef-793d0dcb8a1c"
     },
     "wof:country":"ID",
     "wof:geomhash":"7165eb7a74304b803708a60ec5aa004f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukuhsari",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

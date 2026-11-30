@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249176009872: \"c48f59fe-e879-4676-b529-eb55c1a1c279\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634834
+        "gn:id":1634834,
+        "ovtr:id":"c48f59fe-e879-4676-b529-eb55c1a1c279"
     },
     "wof:country":"ID",
     "wof:geomhash":"7ab438320fa690a76c44a5ad71e1c326",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaranayan",
     "wof:parent_id":102072993,
     "wof:placetype":"locality",

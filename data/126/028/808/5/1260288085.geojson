@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735455097967: \"319202a6-a41c-484d-a816-022a5d98efc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703763
+        "gn:id":6703763,
+        "ovtr:id":"319202a6-a41c-484d-a816-022a5d98efc0"
     },
     "wof:country":"ID",
     "wof:geomhash":"fa4e84445d68cb2cdf469571d7ca3303",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunung Ketek",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

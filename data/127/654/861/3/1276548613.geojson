@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240563750846: \"2b1875a8-ea07-4ab9-88f5-e2b48e921e5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364928
+        "gn:id":8364928,
+        "ovtr:id":"2b1875a8-ea07-4ab9-88f5-e2b48e921e5e"
     },
     "wof:country":"ID",
     "wof:geomhash":"3feb1d3c1dd8c57feabaa9f93cd78c90",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batulungun",
     "wof:parent_id":102072719,
     "wof:placetype":"locality",

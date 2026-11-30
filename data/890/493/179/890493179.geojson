@@ -13,6 +13,12 @@
     "gn:fcode":"PPLA4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294682816061: \"7387f72e-dd6e-4e97-9ee5-c8a07e10e029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -34,6 +40,7 @@
     "wof:concordances":{
         "gn:id":8046218,
         "gp:id":56005386,
+        "ovtr:id":"7387f72e-dd6e-4e97-9ee5-c8a07e10e029",
         "qs:id":381226
     },
     "wof:country":"ID",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotabaru",
     "wof:parent_id":102073307,
     "wof:placetype":"locality",

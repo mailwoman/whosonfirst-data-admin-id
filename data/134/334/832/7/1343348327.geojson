@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029098765473: \"26b4bfcc-e13c-46d5-9543-c82db4e52279\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647689
+        "gn:id":8647689,
+        "ovtr:id":"26b4bfcc-e13c-46d5-9543-c82db4e52279"
     },
     "wof:country":"ID",
     "wof:geomhash":"31ad64bc6dfcfa4642689074bbbc091f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trimartani",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

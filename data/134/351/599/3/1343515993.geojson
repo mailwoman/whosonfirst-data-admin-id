@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955246865015: \"9a7205e3-9ade-4359-bb9f-f65c84b1af31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6726316
+        "gn:id":6726316,
+        "ovtr:id":"9a7205e3-9ade-4359-bb9f-f65c84b1af31"
     },
     "wof:country":"ID",
     "wof:geomhash":"0b890ec976e82993ad20cc7c892d96e9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Siandomang",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

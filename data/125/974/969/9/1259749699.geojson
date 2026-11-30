@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131700844535: \"30d16e48-8fb8-4c8a-ad91-47a84fef3aeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7410153
+        "gn:id":7410153,
+        "ovtr:id":"30d16e48-8fb8-4c8a-ad91-47a84fef3aeb"
     },
     "wof:country":"ID",
     "wof:geomhash":"6a2f05f45aef4114ff99d627c3b73317",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangmajelo",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

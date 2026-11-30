@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952085762351: \"8b00715c-774a-4383-a858-e48dc2f100df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647268
+        "gn:id":8647268,
+        "ovtr:id":"8b00715c-774a-4383-a858-e48dc2f100df"
     },
     "wof:country":"ID",
     "wof:geomhash":"0007c55aad02cf4611a207f0dc735306",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bungtai",
     "wof:parent_id":102072961,
     "wof:placetype":"locality",

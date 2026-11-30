@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533419349191: \"1d556fd9-146e-41e0-b5f3-cedbd68659c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6765711
+        "gn:id":6765711,
+        "ovtr:id":"1d556fd9-146e-41e0-b5f3-cedbd68659c2"
     },
     "wof:country":"ID",
     "wof:geomhash":"dea188b474a78097e81c8f2637642de4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nglambangan",
     "wof:parent_id":102073519,
     "wof:placetype":"locality",

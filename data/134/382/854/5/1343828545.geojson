@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759197504904: \"75c307d1-b469-437e-9b04-d7117ba252ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646802
+        "gn:id":8646802,
+        "ovtr:id":"75c307d1-b469-437e-9b04-d7117ba252ba"
     },
     "wof:country":"ID",
     "wof:geomhash":"b3408f16f0e8ecf0465fc44cea23a93d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukwaru",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

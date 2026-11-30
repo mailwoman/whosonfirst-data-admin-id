@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330170264022: \"ff5114d4-ed6c-4324-a5f7-5c88b27e992e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733293
+        "gn:id":6733293,
+        "ovtr:id":"ff5114d4-ed6c-4324-a5f7-5c88b27e992e"
     },
     "wof:country":"ID",
     "wof:geomhash":"f9a3bb305c2ef49238d381fdefc2412a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontorita",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

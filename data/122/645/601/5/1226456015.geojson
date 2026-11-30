@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142428492994: \"dc5d80ad-ea5f-43e7-9bcc-53cc8802b07c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706994
+        "gn:id":6706994,
+        "ovtr:id":"dc5d80ad-ea5f-43e7-9bcc-53cc8802b07c"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd487875d59c948bd6a136dae4b690d8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puloie",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

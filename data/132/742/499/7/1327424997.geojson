@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373872986763: \"6a0b22ca-0702-4044-bad5-c35b15439dc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972749
+        "gn:id":1972749,
+        "ovtr:id":"6a0b22ca-0702-4044-bad5-c35b15439dc6"
     },
     "wof:country":"ID",
     "wof:geomhash":"23041f2fd23b37aa04424c55de22be0f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuwang",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

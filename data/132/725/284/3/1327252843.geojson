@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498904644341: \"87161db3-98e4-412f-b74b-ea66851b3940\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6822635
+        "gn:id":6822635,
+        "ovtr:id":"87161db3-98e4-412f-b74b-ea66851b3940"
     },
     "wof:country":"ID",
     "wof:geomhash":"3d9dbcc72e22e108210e15f7dfae305c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pohejer",
     "wof:parent_id":102073375,
     "wof:placetype":"locality",

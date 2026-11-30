@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268875371154: \"57ab97b6-1e37-4e7a-bb0c-0fd4aa24773c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637813
+        "gn:id":1637813,
+        "ovtr:id":"57ab97b6-1e37-4e7a-bb0c-0fd4aa24773c"
     },
     "wof:country":"ID",
     "wof:geomhash":"f28804c59010dcc01c00bd884da8e769",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liyatogo",
     "wof:parent_id":102072689,
     "wof:placetype":"locality",

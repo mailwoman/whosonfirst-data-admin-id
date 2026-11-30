@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014465636241: \"4d82ee6e-c059-4010-a1f9-be2129986fa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6735919
+        "gn:id":6735919,
+        "ovtr:id":"4d82ee6e-c059-4010-a1f9-be2129986fa9"
     },
     "wof:country":"ID",
     "wof:geomhash":"07647620cb3bba465b74986514095de8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontosaile",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

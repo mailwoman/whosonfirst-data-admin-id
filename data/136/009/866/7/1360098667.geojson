@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702571548334: \"5a07dfe2-7786-4d58-9adc-8836386f766e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704187
+        "gn:id":6704187,
+        "ovtr:id":"5a07dfe2-7786-4d58-9adc-8836386f766e"
     },
     "wof:country":"ID",
     "wof:geomhash":"43dd82a320e9ba1f83c3577746091f70",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weueraya",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425488445807: \"8a36baeb-aced-4efa-a202-7c5f0bb2e960\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729977
+        "gn:id":6729977,
+        "ovtr:id":"8a36baeb-aced-4efa-a202-7c5f0bb2e960"
     },
     "wof:country":"ID",
     "wof:geomhash":"7d3cc4c1dea061188ff46795523ec5fe",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulo Rangkileh",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

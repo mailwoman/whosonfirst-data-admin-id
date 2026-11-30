@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269236624234: \"e5951547-8efa-4d23-bcbc-126e8bcbbaa6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651561
+        "gn:id":1651561,
+        "ovtr:id":"e5951547-8efa-4d23-bcbc-126e8bcbbaa6"
     },
     "wof:country":"ID",
     "wof:geomhash":"5c722c35ca44108e10ecc3fb9eabe8e5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambalu",
     "wof:parent_id":102073121,
     "wof:placetype":"locality",

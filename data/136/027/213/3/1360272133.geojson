@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937557885733: \"51e348e0-bfb2-4a3b-a2ca-0e79ec1117ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647358
+        "gn:id":8647358,
+        "ovtr:id":"51e348e0-bfb2-4a3b-a2ca-0e79ec1117ac"
     },
     "wof:country":"ID",
     "wof:geomhash":"793c8c3c6fc31006448b79c044e4e950",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manunggulama",
     "wof:parent_id":102072791,
     "wof:placetype":"locality",

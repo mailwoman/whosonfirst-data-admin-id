@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102095817804: \"a6a9fda6-b25d-4975-a64b-e763ab265954\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718398
+        "gn:id":6718398,
+        "ovtr:id":"a6a9fda6-b25d-4975-a64b-e763ab265954"
     },
     "wof:country":"ID",
     "wof:geomhash":"bad6b8d1a5051be02b0f0159a8d29b52",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambang Dalam",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

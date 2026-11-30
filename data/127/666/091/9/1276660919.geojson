@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023827825032: \"acd4cf0e-5957-43cc-a342-0e36c26b3c27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704066
+        "gn:id":6704066,
+        "ovtr:id":"acd4cf0e-5957-43cc-a342-0e36c26b3c27"
     },
     "wof:country":"ID",
     "wof:geomhash":"43d380f9cb32f9e7c32b6d54225c9c2f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paloh Me",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

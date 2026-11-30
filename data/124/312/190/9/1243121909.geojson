@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092656313890: \"1484c136-12e5-40ef-8509-f530fde31554\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1647911
+        "gn:id":1647911,
+        "ovtr:id":"1484c136-12e5-40ef-8509-f530fde31554"
     },
     "wof:country":"ID",
     "wof:geomhash":"6e35a36f771613350d1c220da2f89cfe",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bugistua",
     "wof:parent_id":102073193,
     "wof:placetype":"locality",

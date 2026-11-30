@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602120132440: \"ff9c0b90-304a-4628-b8cb-e8b9e8d35f71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6752281
+        "gn:id":6752281,
+        "ovtr:id":"ff9c0b90-304a-4628-b8cb-e8b9e8d35f71"
     },
     "wof:country":"ID",
     "wof:geomhash":"68d0a9ff700828902dc6cb49c52b2f6b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gambreng",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

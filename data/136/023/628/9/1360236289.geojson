@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395687668302: \"28b64b94-9250-42ff-9551-5de3bbbedd81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736397
+        "gn:id":6736397,
+        "ovtr:id":"28b64b94-9250-42ff-9551-5de3bbbedd81"
     },
     "wof:country":"ID",
     "wof:geomhash":"aaa43ba9266f41704252f57d60c2c810",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangempang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

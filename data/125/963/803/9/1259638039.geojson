@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132346273872: \"42563580-447a-40b4-aaa9-fc8881cb9c8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725832
+        "gn:id":6725832,
+        "ovtr:id":"42563580-447a-40b4-aaa9-fc8881cb9c8b"
     },
     "wof:country":"ID",
     "wof:geomhash":"fd864b705d19338cb8cd98fe0796b0da",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanggabatu",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194965108390: \"be637820-922d-46be-a2fd-ab504e091eae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703718
+        "gn:id":6703718,
+        "ovtr:id":"be637820-922d-46be-a2fd-ab504e091eae"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e5325e48d6bb7c2aeb1a61499dcfd51",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rot Teungoh",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

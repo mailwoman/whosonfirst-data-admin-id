@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550423442938: \"9228e190-e8a1-4aae-b8ca-f188c5ebc02f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467231
+        "gn:id":8467231,
+        "ovtr:id":"9228e190-e8a1-4aae-b8ca-f188c5ebc02f"
     },
     "wof:country":"ID",
     "wof:geomhash":"d24cf8fce43dfae3dd1d5b866ceb5291",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantautenang",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

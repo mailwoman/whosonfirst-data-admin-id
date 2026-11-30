@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400996238949: \"6c2a6b87-ce37-4774-bc84-8e1bbc63e666\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644369
+        "gn:id":1644369,
+        "ovtr:id":"6c2a6b87-ce37-4774-bc84-8e1bbc63e666"
     },
     "wof:country":"ID",
     "wof:geomhash":"799e62896bbb234f86a680e4812b3b68",
@@ -74,7 +81,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gebang",
     "wof:parent_id":102073297,
     "wof:placetype":"locality",

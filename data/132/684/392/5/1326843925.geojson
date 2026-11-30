@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578091412728: \"70c1aba7-047a-49eb-b85d-3f33f39dfeb8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719142
+        "gn:id":6719142,
+        "ovtr:id":"70c1aba7-047a-49eb-b85d-3f33f39dfeb8"
     },
     "wof:country":"ID",
     "wof:geomhash":"f3fa2aca43741889548b6b1b0aad1dbe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubo",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862546903571: \"8bd4060b-a461-475c-89cc-5c9ce102886e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8362916
+        "gn:id":8362916,
+        "ovtr:id":"8bd4060b-a461-475c-89cc-5c9ce102886e"
     },
     "wof:country":"ID",
     "wof:geomhash":"5b2d793c0f00ed3fa548e67f343d53bf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Indramaya",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

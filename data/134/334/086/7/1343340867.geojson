@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258443518907: \"acccd02d-8171-4e19-869a-270564b6cdfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8531529
+        "gn:id":8531529,
+        "ovtr:id":"acccd02d-8171-4e19-869a-270564b6cdfe"
     },
     "wof:country":"ID",
     "wof:geomhash":"190035e330a48f9b0488b83c3f48fbf3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandang",
     "wof:parent_id":102073251,
     "wof:placetype":"locality",

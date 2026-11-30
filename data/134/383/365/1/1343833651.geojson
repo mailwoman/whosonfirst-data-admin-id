@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498185221320: \"0efe7fd3-fb67-41ec-89ce-2ba0f79ede6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7591834
+        "gn:id":7591834,
+        "ovtr:id":"0efe7fd3-fb67-41ec-89ce-2ba0f79ede6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"e3cfc8e987b56d51b015a4c8bc20328c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walakeri",
     "wof:parent_id":102072803,
     "wof:placetype":"locality",

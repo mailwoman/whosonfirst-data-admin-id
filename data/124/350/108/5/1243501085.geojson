@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239443263803: \"1c3b813b-e909-49a7-ba12-0aeb947d6d3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624583
+        "gn:id":1624583,
+        "ovtr:id":"1c3b813b-e909-49a7-ba12-0aeb947d6d3d"
     },
     "wof:country":"ID",
     "wof:geomhash":"f355ee89ef826c27715a470464c59129",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tawakale",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

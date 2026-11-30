@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077326530150: \"daf86f5e-a66d-480b-957a-ac4c5bd8e794\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706120
+        "gn:id":6706120,
+        "ovtr:id":"daf86f5e-a66d-480b-957a-ac4c5bd8e794"
     },
     "wof:country":"ID",
     "wof:geomhash":"eab407dba7bccf248458095eeb592275",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Mbelin",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

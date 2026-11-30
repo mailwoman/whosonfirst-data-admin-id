@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648024046225: \"5ef8565c-748e-4c4e-b9ab-b9a6ecdd5e94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725979
+        "gn:id":6725979,
+        "ovtr:id":"5ef8565c-748e-4c4e-b9ab-b9a6ecdd5e94"
     },
     "wof:country":"ID",
     "wof:geomhash":"66548120de40b1fd9562ebb61bdbfa8c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Singon Sari",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

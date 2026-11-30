@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750068771982: \"1474db69-d985-408b-913c-b88d027ee9d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725502
+        "gn:id":6725502,
+        "ovtr:id":"1474db69-d985-408b-913c-b88d027ee9d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"d64fe37d564e41d8514d38b15fe3e39f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beurandoh",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

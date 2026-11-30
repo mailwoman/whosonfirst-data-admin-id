@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596616637967: \"d8fefd52-a3b7-451d-8c08-5218661d757a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1952027
+        "gn:id":1952027,
+        "ovtr:id":"d8fefd52-a3b7-451d-8c08-5218661d757a"
     },
     "wof:country":"ID",
     "wof:geomhash":"4777274cd46cdb50b8efecf4d6783db8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukanegara",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

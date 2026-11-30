@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400216568057: \"cf132164-3c34-4b3e-af28-cd683f4a7406\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8601015
+        "gn:id":8601015,
+        "ovtr:id":"cf132164-3c34-4b3e-af28-cd683f4a7406"
     },
     "wof:country":"ID",
     "wof:geomhash":"2d6bbc20d3199ddbb7332c085709fba7",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batulimau",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

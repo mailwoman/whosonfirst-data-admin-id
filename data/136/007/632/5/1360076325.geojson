@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986271206686: \"24f1626b-071a-4e45-87bb-2768d30e006a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742829
+        "gn:id":6742829,
+        "ovtr:id":"24f1626b-071a-4e45-87bb-2768d30e006a"
     },
     "wof:country":"ID",
     "wof:geomhash":"56184317da5f0bc4d30d81a7a3bc3f8f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srumbat",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275314842742: \"1265bd67-97c9-4cb9-8dad-9d69f47cf7ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731343
+        "gn:id":6731343,
+        "ovtr:id":"1265bd67-97c9-4cb9-8dad-9d69f47cf7ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"f932235a53b6b4dabf6081f3659db54f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leupungriwat",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

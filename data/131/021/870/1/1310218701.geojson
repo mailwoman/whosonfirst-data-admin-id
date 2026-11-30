@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036969827366: \"f13b3d64-60fe-426d-984b-91230c589b92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705622
+        "gn:id":6705622,
+        "ovtr:id":"f13b3d64-60fe-426d-984b-91230c589b92"
     },
     "wof:country":"ID",
     "wof:geomhash":"a8f855d1864fc973a97d37015857b127",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Ara Keude",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

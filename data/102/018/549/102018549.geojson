@@ -12,6 +12,12 @@
     "iso:country":"ID",
     "lbl:latitude":2.410787,
     "lbl:longitude":99.73938,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963191783287: \"10ab9dab-2efd-4630-9e7b-cf3297faec1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":2.410787,
     "mps:longitude":99.73938,
     "mz:hierarchy_label":1,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215627
+        "gn:id":1215627,
+        "ovtr:id":"10ab9dab-2efd-4630-9e7b-cf3297faec1c"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b3d0a4d78b588d8aae558867d376d32",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614712603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adiantorop",
     "wof:parent_id":1108796981,
     "wof:placetype":"locality",

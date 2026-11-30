@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520253262691: \"f472ea1e-2fa2-4699-b6b1-6a47d77da1d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827071
+        "gn:id":6827071,
+        "ovtr:id":"f472ea1e-2fa2-4699-b6b1-6a47d77da1d1"
     },
     "wof:country":"ID",
     "wof:geomhash":"4c734ba6823209b697a1be8222d7b83f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penoton",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

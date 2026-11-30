@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828845223592: \"fc5006b3-6f7d-4972-bc99-0d7ef02d921b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700431
+        "gn:id":6700431,
+        "ovtr:id":"fc5006b3-6f7d-4972-bc99-0d7ef02d921b"
     },
     "wof:country":"ID",
     "wof:geomhash":"94fda8b384fb5f0ee55c88069df2705e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lawe Lotingaman",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

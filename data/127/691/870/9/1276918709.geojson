@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583477979624: \"a8854bdd-c706-4d08-adc4-e9cba8a1d1ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649733
+        "gn:id":1649733,
+        "ovtr:id":"a8854bdd-c706-4d08-adc4-e9cba8a1d1ed"
     },
     "wof:country":"ID",
     "wof:geomhash":"20f4c5f48eeb0e30ea3d7843693c7d91",
@@ -66,7 +73,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batugajah",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

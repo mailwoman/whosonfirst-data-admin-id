@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981130536547: \"3eba110f-8f1e-474a-a990-ae5643b38725\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711755
+        "gn:id":6711755,
+        "ovtr:id":"3eba110f-8f1e-474a-a990-ae5643b38725"
     },
     "wof:country":"ID",
     "wof:geomhash":"f560d92b05e3c95b23658ededbb5d7c1",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Bilie Satu",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

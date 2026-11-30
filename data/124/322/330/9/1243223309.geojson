@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841662440019: \"b6084e23-dd7c-4ba2-a416-7bdca2423765\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508644
+        "gn:id":8508644,
+        "ovtr:id":"b6084e23-dd7c-4ba2-a416-7bdca2423765"
     },
     "wof:country":"ID",
     "wof:geomhash":"57d68bacfb02b57a702b47a2a0cd8d64",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarabaru",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

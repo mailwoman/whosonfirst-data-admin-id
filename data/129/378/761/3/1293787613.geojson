@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677868406723: \"2f5d4462-4eb3-4b38-8577-0723c10afc8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729863
+        "gn:id":6729863,
+        "ovtr:id":"2f5d4462-4eb3-4b38-8577-0723c10afc8a"
     },
     "wof:country":"ID",
     "wof:geomhash":"57685c12f1c912e7efc335bb2c7cf66d",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Tarum Tunong",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

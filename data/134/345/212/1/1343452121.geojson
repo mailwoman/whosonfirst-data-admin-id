@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661638009647: \"3f28bc1c-006f-4b9e-b4cf-0dea41c21d88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6768494
+        "gn:id":6768494,
+        "ovtr:id":"3f28bc1c-006f-4b9e-b4cf-0dea41c21d88"
     },
     "wof:country":"ID",
     "wof:geomhash":"1b64c3d22ddfc53efe10001a7248e7cb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungnegoro",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

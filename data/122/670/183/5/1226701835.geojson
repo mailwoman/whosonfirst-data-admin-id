@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677347005886: \"e76a8e0d-9b13-49de-9237-74f91fa12b78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637172
+        "gn:id":1637172,
+        "ovtr:id":"e76a8e0d-9b13-49de-9237-74f91fa12b78"
     },
     "wof:country":"ID",
     "wof:geomhash":"92e15c12f36288c17e8c89bc1246a447",
@@ -66,7 +73,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukjering",
     "wof:parent_id":1108796927,
     "wof:placetype":"locality",

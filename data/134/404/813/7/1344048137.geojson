@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595522022125: \"ba7dc9f7-7135-4a12-85dc-28c767f9e159\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563712
+        "gn:id":6563712,
+        "ovtr:id":"ba7dc9f7-7135-4a12-85dc-28c767f9e159"
     },
     "wof:country":"ID",
     "wof:geomhash":"efac611417cd5cf28952a0b1a45288a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaliereng",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

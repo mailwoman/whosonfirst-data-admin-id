@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467442195341: \"e696df4b-eb7f-4758-8364-a5ada378678c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568914
+        "gn:id":8568914,
+        "ovtr:id":"e696df4b-eb7f-4758-8364-a5ada378678c"
     },
     "wof:country":"ID",
     "wof:geomhash":"247a7606ca11f55c6ea89e8b0834d6a4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaugajah",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

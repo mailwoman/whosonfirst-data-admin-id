@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735395560538: \"5008676b-7ce9-4329-a277-c9413dcbaa7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732950
+        "gn:id":6732950,
+        "ovtr:id":"5008676b-7ce9-4329-a277-c9413dcbaa7d"
     },
     "wof:country":"ID",
     "wof:geomhash":"9ec11eaf2076defabd9ff3ad087b0594",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sugitanga",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

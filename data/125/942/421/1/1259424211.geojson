@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361243401320: \"9ad66ef0-56e6-455c-8a6f-acd59aac5a39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508618
+        "gn:id":8508618,
+        "ovtr:id":"9ad66ef0-56e6-455c-8a6f-acd59aac5a39"
     },
     "wof:country":"ID",
     "wof:geomhash":"314e99a5dec024a72b1ac071a5167686",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambacang",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166347422024: \"90aee47f-33c3-4ae2-9de1-a4a5541ae32d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214306
+        "gn:id":1214306,
+        "ovtr:id":"90aee47f-33c3-4ae2-9de1-a4a5541ae32d"
     },
     "wof:country":"ID",
     "wof:geomhash":"b8ddf6eea578d42e9118f5c8eca6bb94",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panggoj",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

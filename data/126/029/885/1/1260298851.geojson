@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486651587116: \"a97d09bb-f27e-4970-95a3-8cd7158be162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700757
+        "gn:id":6700757,
+        "ovtr:id":"a97d09bb-f27e-4970-95a3-8cd7158be162"
     },
     "wof:country":"ID",
     "wof:geomhash":"68c595769da589b09a6e2ba74c89e6f8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Tuha",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

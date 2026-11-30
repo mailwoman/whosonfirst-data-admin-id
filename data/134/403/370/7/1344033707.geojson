@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070565681431: \"1c8e58bc-ff82-45eb-93a0-092d798100ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7410881
+        "gn:id":7410881,
+        "ovtr:id":"1c8e58bc-ff82-45eb-93a0-092d798100ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"d6475cb0c6ae74e8d503ef958dde0a0b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangadang Baru",
     "wof:parent_id":1108796847,
     "wof:placetype":"locality",

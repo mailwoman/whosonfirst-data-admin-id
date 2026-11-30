@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563845572950: \"ca34be9f-60e3-45fa-ad31-67748afafe40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1978156
+        "gn:id":1978156,
+        "ovtr:id":"ca34be9f-60e3-45fa-ad31-67748afafe40"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a553270751baa3b564cf4b3e0c7129a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanakuraya",
     "wof:parent_id":102072695,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356927279039: \"bb13231d-bf87-46f1-9065-690f9abca49d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640718
+        "gn:id":8640718,
+        "ovtr:id":"bb13231d-bf87-46f1-9065-690f9abca49d"
     },
     "wof:country":"ID",
     "wof:geomhash":"bcf5477de11257f9eae3ca9c303c95f5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dusunbaru",
     "wof:parent_id":102073075,
     "wof:placetype":"locality",

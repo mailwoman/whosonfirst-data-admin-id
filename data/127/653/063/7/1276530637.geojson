@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480912498909: \"8a056544-272a-45b6-b921-b1ee5352031f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863000
+        "gn:id":7863000,
+        "ovtr:id":"8a056544-272a-45b6-b921-b1ee5352031f"
     },
     "wof:country":"ID",
     "wof:geomhash":"e54e5deb8afacb0c405103da547f71d0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukanegeri",
     "wof:parent_id":102073429,
     "wof:placetype":"locality",

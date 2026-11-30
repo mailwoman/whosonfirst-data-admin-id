@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691217474582: \"0c6bde20-8692-4bf9-b85d-ba9a434a48ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1980455
+        "gn:id":1980455,
+        "ovtr:id":"0c6bde20-8692-4bf9-b85d-ba9a434a48ae"
     },
     "wof:country":"ID",
     "wof:geomhash":"7279f4785a24f28db3931a75d692b873",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumoongatas",
     "wof:parent_id":1108796957,
     "wof:placetype":"locality",

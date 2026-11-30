@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310078599846: \"30d625ec-45df-46c9-9b72-9cfc4049e111\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6755476
+        "gn:id":6755476,
+        "ovtr:id":"30d625ec-45df-46c9-9b72-9cfc4049e111"
     },
     "wof:country":"ID",
     "wof:geomhash":"ca4b878388b9da4859c5c24923c76113",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614716086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wiyoro Wetan",
     "wof:parent_id":102072759,
     "wof:placetype":"locality",

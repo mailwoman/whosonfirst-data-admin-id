@@ -12,6 +12,12 @@
     "iso:country":"ID",
     "lbl:latitude":5.014339,
     "lbl:longitude":95.916138,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092145248100: \"946b464a-fedc-4f6d-bb15-805e44801583\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":5.014339,
     "mps:longitude":95.916138,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":1213559,
         "gp:id":1048538,
+        "ovtr:id":"946b464a-fedc-4f6d-bb15-805e44801583",
         "qs:id":192961,
         "qs_pg:id":192961
     },
@@ -75,7 +82,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614712498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tangse",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

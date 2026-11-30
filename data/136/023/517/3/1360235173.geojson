@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122106033362: \"fdec05e2-eeb9-4883-a34f-7b67bca9cfba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1622855
+        "gn:id":1622855,
+        "ovtr:id":"fdec05e2-eeb9-4883-a34f-7b67bca9cfba"
     },
     "wof:country":"ID",
     "wof:geomhash":"fa65594273470580e377ca48cd40fdb8",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uboubo",
     "wof:parent_id":1108796821,
     "wof:placetype":"locality",

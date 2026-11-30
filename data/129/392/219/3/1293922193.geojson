@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412344436158: \"806c9e7b-8087-444c-a6e4-96c78e9802bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736151
+        "gn:id":6736151,
+        "ovtr:id":"806c9e7b-8087-444c-a6e4-96c78e9802bd"
     },
     "wof:country":"ID",
     "wof:geomhash":"a5361933330b0e8a93d95931b0cb6852",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontobuki",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

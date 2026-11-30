@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8168541459108: \"e990937e-f51b-47bd-a27d-83c88c75ed15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706948
+        "gn:id":6706948,
+        "ovtr:id":"e990937e-f51b-47bd-a27d-83c88c75ed15"
     },
     "wof:country":"ID",
     "wof:geomhash":"5e051b1f9bc51ebada7eea86842703c5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639567,
+    "wof:lastmodified":1796066469,
     "wof:name":"Triengceudo Baroh",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

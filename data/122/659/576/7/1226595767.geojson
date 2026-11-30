@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884052247683: \"e2d7c3d9-94f5-4331-8124-41b35056d908\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8563034
+        "gn:id":8563034,
+        "ovtr:id":"e2d7c3d9-94f5-4331-8124-41b35056d908"
     },
     "wof:country":"ID",
     "wof:geomhash":"1505c59e96d69b502ecd627d8a8a9d7b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangkalanserai",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

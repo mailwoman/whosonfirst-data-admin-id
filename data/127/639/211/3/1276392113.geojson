@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827571284625: \"3921c914-0ed6-4446-92ab-b08962a29db1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624900
+        "gn:id":1624900,
+        "ovtr:id":"3921c914-0ed6-4446-92ab-b08962a29db1"
     },
     "wof:country":"ID",
     "wof:geomhash":"3580ce14800db383ef0cf6de39e1c545",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjunglabu",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

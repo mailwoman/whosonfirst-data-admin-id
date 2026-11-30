@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106952761104: \"fc06e13c-91ce-45de-b4ac-07d64223c4dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623028
+        "gn:id":1623028,
+        "ovtr:id":"fc06e13c-91ce-45de-b4ac-07d64223c4dd"
     },
     "wof:country":"ID",
     "wof:geomhash":"ccfbc3f67a5381e08ebf1b951036c023",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumbang Terusan",
     "wof:parent_id":102073097,
     "wof:placetype":"locality",

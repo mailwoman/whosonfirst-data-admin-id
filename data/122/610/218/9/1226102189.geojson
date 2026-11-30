@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942116476362: \"46bbc778-6c94-42aa-9c72-b91057aa25ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6786404
+        "gn:id":6786404,
+        "ovtr:id":"46bbc778-6c94-42aa-9c72-b91057aa25ef"
     },
     "wof:country":"ID",
     "wof:geomhash":"f6fe39454e1d4af7a8b8cdae7d7819ff",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangjati",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

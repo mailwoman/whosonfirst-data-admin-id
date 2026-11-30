@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595319021348: \"8b5a9045-7d33-4744-96f3-8bba642b478b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7056728
+        "gn:id":7056728,
+        "ovtr:id":"8b5a9045-7d33-4744-96f3-8bba642b478b"
     },
     "wof:country":"ID",
     "wof:geomhash":"085b2dec9414e5b8c847ffea7f62a58b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orokgendang",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

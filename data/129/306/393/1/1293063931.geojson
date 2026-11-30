@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492339670506: \"c9ee8a7f-2a0f-4cb4-8bd5-913aa2be1003\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8433723
+        "gn:id":8433723,
+        "ovtr:id":"c9ee8a7f-2a0f-4cb4-8bd5-913aa2be1003"
     },
     "wof:country":"ID",
     "wof:geomhash":"6d18c60f493afcb2b84034c54072c078",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koja Doi",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

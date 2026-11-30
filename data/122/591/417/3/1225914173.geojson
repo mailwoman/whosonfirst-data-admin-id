@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748332872673: \"acdc26e8-9102-4133-b9f6-a5ac05b76bda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863487
+        "gn:id":7863487,
+        "ovtr:id":"acdc26e8-9102-4133-b9f6-a5ac05b76bda"
     },
     "wof:country":"ID",
     "wof:geomhash":"3599096a702393c75359a79d00ed6ea5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungkemala",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

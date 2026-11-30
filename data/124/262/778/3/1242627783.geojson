@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149893789525: \"e418f0bd-1d34-4de7-8f73-0f66c284a0f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640857
+        "gn:id":1640857,
+        "ovtr:id":"e418f0bd-1d34-4de7-8f73-0f66c284a0f1"
     },
     "wof:country":"ID",
     "wof:geomhash":"371167b7006e98b50f0bebfb0f49c3ff",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayasa",
     "wof:parent_id":102072979,
     "wof:placetype":"locality",

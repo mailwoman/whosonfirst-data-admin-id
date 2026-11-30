@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451984431455: \"f373df81-22ca-43dc-98c7-b75b430d035d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2012043
+        "gn:id":2012043,
+        "ovtr:id":"f373df81-22ca-43dc-98c7-b75b430d035d"
     },
     "wof:country":"ID",
     "wof:geomhash":"94e28ae4ae4bbfe2055c892bb6cf99fc",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangbolong",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

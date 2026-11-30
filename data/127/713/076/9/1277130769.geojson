@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383616966580: \"755c5170-f760-4f92-8a6e-6be8858f3638\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6759050
+        "gn:id":6759050,
+        "ovtr:id":"755c5170-f760-4f92-8a6e-6be8858f3638"
     },
     "wof:country":"ID",
     "wof:geomhash":"cdc8e45a0e8b0b77258377ce81dc041e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cigabusdalam",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996119821637: \"5166f4da-5c9b-4fb8-8ec3-c345d2125cac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704774
+        "gn:id":6704774,
+        "ovtr:id":"5166f4da-5c9b-4fb8-8ec3-c345d2125cac"
     },
     "wof:country":"ID",
     "wof:geomhash":"3a24798a16c9246205fc058f02b58824",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614715177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Remabaru",
     "wof:parent_id":102072659,
     "wof:placetype":"locality",

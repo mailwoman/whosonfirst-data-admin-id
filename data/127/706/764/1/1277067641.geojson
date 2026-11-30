@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555622580848: \"a16cc270-aac0-4cf9-8b9a-a46381feb9d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6253595
+        "gn:id":6253595,
+        "ovtr:id":"a16cc270-aac0-4cf9-8b9a-a46381feb9d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"43b09f1e08d4f2a9b1d4149eb7eb85b1",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perengan",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979149540110: \"8d3f0335-81dd-4237-af77-52952370b947\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703713
+        "gn:id":6703713,
+        "ovtr:id":"8d3f0335-81dd-4237-af77-52952370b947"
     },
     "wof:country":"ID",
     "wof:geomhash":"b0e370eeda3201fe4d1a09a7c4f4619f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujung Kampung",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

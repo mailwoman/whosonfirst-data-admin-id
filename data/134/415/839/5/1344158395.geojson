@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411212631129: \"4d4d1fcc-40ec-4449-af58-77f8ae03ff57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526985
+        "gn:id":8526985,
+        "ovtr:id":"4d4d1fcc-40ec-4449-af58-77f8ae03ff57"
     },
     "wof:country":"ID",
     "wof:geomhash":"99c5655b7880a512a39f2752d3e0eb72",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padanglebar",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

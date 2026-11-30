@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573659260299: \"e2020358-a842-4c37-b11b-9bb49d54e7d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623988
+        "gn:id":1623988,
+        "ovtr:id":"e2020358-a842-4c37-b11b-9bb49d54e7d9"
     },
     "wof:country":"ID",
     "wof:geomhash":"95fe07900f8fd9b7378ae0c97c454182",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634293,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tewangpajangan",
     "wof:parent_id":102072779,
     "wof:placetype":"locality",

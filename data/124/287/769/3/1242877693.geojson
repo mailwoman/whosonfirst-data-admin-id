@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713539589104: \"4944dc3d-e422-4cb1-89b2-cbb504cbae01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728167
+        "gn:id":6728167,
+        "ovtr:id":"4944dc3d-e422-4cb1-89b2-cbb504cbae01"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b468a56a484a037ad2a6b174d8dd96d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glumpang Bungkok",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

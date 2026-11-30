@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456613045345: \"af5147d7-bca3-4aa3-a4d4-9ba1bbcb7418\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700226
+        "gn:id":6700226,
+        "ovtr:id":"af5147d7-bca3-4aa3-a4d4-9ba1bbcb7418"
     },
     "wof:country":"ID",
     "wof:geomhash":"b8c61aca60bb40b0cb57750a86a5fe37",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Batu Dua",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

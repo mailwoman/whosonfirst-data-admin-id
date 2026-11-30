@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605731574968: \"835cb1e3-811b-430b-b217-7bc960405ff5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6740121
+        "gn:id":6740121,
+        "ovtr:id":"835cb1e3-811b-430b-b217-7bc960405ff5"
     },
     "wof:country":"ID",
     "wof:geomhash":"f0daa08513d4d8ee1118c81a093b03eb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karanganyardempel",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

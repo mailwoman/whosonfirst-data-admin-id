@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687855199270: \"fa417b23-3a5d-423b-9dd5-4641a92f1c5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705304
+        "gn:id":6705304,
+        "ovtr:id":"fa417b23-3a5d-423b-9dd5-4641a92f1c5c"
     },
     "wof:country":"ID",
     "wof:geomhash":"d33d69b6389f9f559771f8f9348528c5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sagaeaju",
     "wof:parent_id":102073547,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022460923163: \"f5d03faa-78d5-43be-ad14-d246806fdb6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731326
+        "gn:id":6731326,
+        "ovtr:id":"f5d03faa-78d5-43be-ad14-d246806fdb6f"
     },
     "wof:country":"ID",
     "wof:geomhash":"7c749973a15433879098d368d7775d97",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keumire",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

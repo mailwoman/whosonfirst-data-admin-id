@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775786002445: \"694e90d5-2322-4185-b296-ed6309234abc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625961
+        "gn:id":1625961,
+        "ovtr:id":"694e90d5-2322-4185-b296-ed6309234abc"
     },
     "wof:country":"ID",
     "wof:geomhash":"b494f93931db7e380e535208b5281d3d",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungailaut",
     "wof:parent_id":1108796905,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209184540235: \"c2ac523a-e25b-4638-9074-819ee6f8da30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7102524
+        "gn:id":7102524,
+        "ovtr:id":"c2ac523a-e25b-4638-9074-819ee6f8da30"
     },
     "wof:country":"ID",
     "wof:geomhash":"f550e1f8559dd40240ada186f12a1bd4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anduring",
     "wof:parent_id":102073151,
     "wof:placetype":"locality",

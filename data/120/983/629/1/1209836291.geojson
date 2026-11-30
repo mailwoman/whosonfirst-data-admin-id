@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386205849393: \"73d9b5e8-7289-4d07-b2b1-f67d039eeedc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1627879
+        "gn:id":1627879,
+        "ovtr:id":"73d9b5e8-7289-4d07-b2b1-f67d039eeedc"
     },
     "wof:country":"ID",
     "wof:geomhash":"24f1b3ce32fa03e5717c3608e9ab8def",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semayujurang",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

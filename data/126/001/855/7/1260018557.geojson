@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123321614490: \"909e196e-0916-4e79-8720-bcc08e95896f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732169
+        "gn:id":6732169,
+        "ovtr:id":"909e196e-0916-4e79-8720-bcc08e95896f"
     },
     "wof:country":"ID",
     "wof:geomhash":"14702e5188184a5467b66fd0eb9c7c23",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuksiam",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

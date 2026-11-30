@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121779433633: \"9b8924a6-1dd1-435a-9b67-9b30774a4176\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6390729
+        "gn:id":6390729,
+        "ovtr:id":"9b8924a6-1dd1-435a-9b67-9b30774a4176"
     },
     "wof:country":"ID",
     "wof:geomhash":"a1460fcc5cdaf6704f9eb59c7613d1e5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lemahmeteng",
     "wof:parent_id":102072921,
     "wof:placetype":"locality",

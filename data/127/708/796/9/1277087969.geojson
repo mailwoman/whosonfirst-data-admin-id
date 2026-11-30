@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094257036033: \"f125ec87-ab92-4b06-94c5-abcc14fa6813\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705060
+        "gn:id":6705060,
+        "ovtr:id":"f125ec87-ab92-4b06-94c5-abcc14fa6813"
     },
     "wof:country":"ID",
     "wof:geomhash":"dd795b0cb69736ae163b7087d2dc8d93",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Dalam",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

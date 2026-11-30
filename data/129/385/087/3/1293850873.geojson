@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775278045242: \"ad4b6a76-4a1b-4378-a55a-825f6c6321ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615430
+        "gn:id":8615430,
+        "ovtr:id":"ad4b6a76-4a1b-4378-a55a-825f6c6321ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"ec89fc3613833690b9c0c211737e497a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Nauli",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177028882366: \"84ea47a3-330b-4e53-a2cb-91f15e0c5681\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8613490
+        "gn:id":8613490,
+        "ovtr:id":"84ea47a3-330b-4e53-a2cb-91f15e0c5681"
     },
     "wof:country":"ID",
     "wof:geomhash":"146e56dbe1830620a855ef268c78b0d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seputak",
     "wof:parent_id":1108796801,
     "wof:placetype":"locality",

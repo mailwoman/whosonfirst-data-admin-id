@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579683234323: \"9bd359ab-3061-4dfd-86aa-1884d5f9786b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718320
+        "gn:id":6718320,
+        "ovtr:id":"9bd359ab-3061-4dfd-86aa-1884d5f9786b"
     },
     "wof:country":"ID",
     "wof:geomhash":"7fcc06dea677cddf244317e4369dc73c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumbok Rayek",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

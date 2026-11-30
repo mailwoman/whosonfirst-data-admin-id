@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247928575317: \"3188b794-b1af-478a-9b81-1ec9fbb003bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702084
+        "gn:id":6702084,
+        "ovtr:id":"3188b794-b1af-478a-9b81-1ec9fbb003bf"
     },
     "wof:country":"ID",
     "wof:geomhash":"03bb675d8806cd2ff169e29869db49f4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alur Mas",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478420034794: \"a28b140c-69f3-432c-886b-1ac5ba89872b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708187
+        "gn:id":6708187,
+        "ovtr:id":"a28b140c-69f3-432c-886b-1ac5ba89872b"
     },
     "wof:country":"ID",
     "wof:geomhash":"a74ac279e884ae14223ae16664690c4c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peukansot",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

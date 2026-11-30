@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314124436970: \"71f97c0e-3afc-47b4-a0f9-49196ee0f272\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745714
+        "gn:id":6745714,
+        "ovtr:id":"71f97c0e-3afc-47b4-a0f9-49196ee0f272"
     },
     "wof:country":"ID",
     "wof:geomhash":"94a57a36d017ad2f43bd8de82fd8393d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangtalun",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

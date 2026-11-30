@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671081828271: \"7cd7bd83-6c5c-403a-9906-3ce838e70665\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706115
+        "gn:id":6706115,
+        "ovtr:id":"7cd7bd83-6c5c-403a-9906-3ce838e70665"
     },
     "wof:country":"ID",
     "wof:geomhash":"6fe3a530f3cf74c446563588775d8235",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotagerat",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

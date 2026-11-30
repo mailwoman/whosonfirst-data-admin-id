@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383234331484: \"c2983cc3-bccc-4eca-842a-81f452a16ccb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7381985
+        "gn:id":7381985,
+        "ovtr:id":"c2983cc3-bccc-4eca-842a-81f452a16ccb"
     },
     "wof:country":"ID",
     "wof:geomhash":"ade97ef1439b38dda4384bb29919ebc5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasabau",
     "wof:parent_id":102073031,
     "wof:placetype":"locality",

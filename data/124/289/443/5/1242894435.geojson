@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563188255413: \"86e82d65-5805-4c8e-9384-236d1d916c71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737976
+        "gn:id":6737976,
+        "ovtr:id":"86e82d65-5805-4c8e-9384-236d1d916c71"
     },
     "wof:country":"ID",
     "wof:geomhash":"943dc95c7b6372c9e334e0fd5d0e4858",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pindrikan Lor",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

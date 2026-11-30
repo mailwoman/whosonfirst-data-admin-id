@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637413541730: \"3bae280c-0906-4dc2-945c-ebea44077350\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7755836
+        "gn:id":7755836,
+        "ovtr:id":"3bae280c-0906-4dc2-945c-ebea44077350"
     },
     "wof:country":"ID",
     "wof:geomhash":"df09088941e90d5d183bc1e29a2c3a2e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pamatanglaja",
     "wof:parent_id":102073053,
     "wof:placetype":"locality",

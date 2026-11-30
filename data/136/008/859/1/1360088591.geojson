@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933006261820: \"7604dde8-62a6-420d-a8bb-b52cc90e3091\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707786
+        "gn:id":6707786,
+        "ovtr:id":"7604dde8-62a6-420d-a8bb-b52cc90e3091"
     },
     "wof:country":"ID",
     "wof:geomhash":"f17972d2e8db91503e9bf1386e3384df",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daya Kampungbaro",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

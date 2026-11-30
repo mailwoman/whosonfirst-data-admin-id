@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592474914902: \"35b4328d-c09b-4735-b703-cf10cfa04d49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733364
+        "gn:id":6733364,
+        "ovtr:id":"35b4328d-c09b-4735-b703-cf10cfa04d49"
     },
     "wof:country":"ID",
     "wof:geomhash":"a2e95ab5256a4b19a8c1090c86ae8c4c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taciri",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

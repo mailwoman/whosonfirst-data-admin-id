@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113957982117: \"0c2ef639-8aae-458c-b8dc-3ac21e63664d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625925
+        "gn:id":1625925,
+        "ovtr:id":"0c2ef639-8aae-458c-b8dc-3ac21e63664d"
     },
     "wof:country":"ID",
     "wof:geomhash":"433858d78e87b3e212d1ba1ed83dc944",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaipetai",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

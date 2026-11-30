@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301522570208: \"1c9e7404-da1c-4e27-8c99-f95b135306ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647679
+        "gn:id":8647679,
+        "ovtr:id":"1c9e7404-da1c-4e27-8c99-f95b135306ec"
     },
     "wof:country":"ID",
     "wof:geomhash":"94fb6889575dd2b0684d67ed7e426109",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumbermakmur",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

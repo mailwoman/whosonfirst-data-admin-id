@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220802354412: \"a87fa282-a703-48fc-ba0b-1b6a613c19e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6831891
+        "gn:id":6831891,
+        "ovtr:id":"a87fa282-a703-48fc-ba0b-1b6a613c19e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"b056c000b8799f6f7d1c2cd3d524ded2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652661,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulugledek",
     "wof:parent_id":102072973,
     "wof:placetype":"locality",

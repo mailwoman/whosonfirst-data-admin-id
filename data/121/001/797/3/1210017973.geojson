@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377452097461: \"e5b061be-10a0-477b-998d-31ec50111107\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471566
+        "gn:id":8471566,
+        "ovtr:id":"e5b061be-10a0-477b-998d-31ec50111107"
     },
     "wof:country":"ID",
     "wof:geomhash":"09b55e2389cd8c7e77af6159cd8467ef",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talanggiring",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

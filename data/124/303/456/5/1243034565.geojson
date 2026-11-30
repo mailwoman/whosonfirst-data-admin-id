@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289093432468: \"aa856b68-903a-44bf-bc05-1ea9fcc46f1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7377974
+        "gn:id":7377974,
+        "ovtr:id":"aa856b68-903a-44bf-bc05-1ea9fcc46f1f"
     },
     "wof:country":"ID",
     "wof:geomhash":"95c21592fce8f94a84d05e87ac84353e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanggabaru",
     "wof:parent_id":102073031,
     "wof:placetype":"locality",

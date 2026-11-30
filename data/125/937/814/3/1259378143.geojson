@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879214425239: \"835268b7-cf4f-4cb9-b3a6-eee0e8131042\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -92,7 +98,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6832230
+        "gn:id":6832230,
+        "ovtr:id":"835268b7-cf4f-4cb9-b3a6-eee0e8131042"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b48b0bf6a35f5efafcd009882ec766d",
@@ -113,7 +120,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangle",
     "wof:parent_id":102073487,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754835859905: \"8ca92cb5-5811-40a9-a529-a63e6a36659d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704142
+        "gn:id":6704142,
+        "ovtr:id":"8ca92cb5-5811-40a9-a529-a63e6a36659d"
     },
     "wof:country":"ID",
     "wof:geomhash":"994e740fd14417893176903d98e0453d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangkilan",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

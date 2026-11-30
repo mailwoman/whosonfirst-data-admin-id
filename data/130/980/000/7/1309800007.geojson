@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679269141460: \"9b4ed366-7ec5-456d-8d58-a8301a6cc250\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8058360
+        "gn:id":8058360,
+        "ovtr:id":"9b4ed366-7ec5-456d-8d58-a8301a6cc250"
     },
     "wof:country":"ID",
     "wof:geomhash":"1ae5c54277d66665c6849b0b1fa8f426",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalangan",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

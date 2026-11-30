@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511480773005: \"3093c92d-8495-45ed-a847-ed3ce9c263a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252870
+        "gn:id":6252870,
+        "ovtr:id":"3093c92d-8495-45ed-a847-ed3ce9c263a2"
     },
     "wof:country":"ID",
     "wof:geomhash":"50c7744c851007209ed9776f39a21dd6",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plaur Kidul",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

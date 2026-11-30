@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220632921158: \"16407eb3-cba6-4eab-b07b-5e80268c8427\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6996607
+        "gn:id":6996607,
+        "ovtr:id":"16407eb3-cba6-4eab-b07b-5e80268c8427"
     },
     "wof:country":"ID",
     "wof:geomhash":"76bf39cecf9b4e7eb2fc07f687cb0da3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nambojaya",
     "wof:parent_id":102073361,
     "wof:placetype":"locality",

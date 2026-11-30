@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624299390361: \"8e83fe2d-eb09-4025-a516-22850694f6a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8563099
+        "gn:id":8563099,
+        "ovtr:id":"8e83fe2d-eb09-4025-a516-22850694f6a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"8e40772581331958895c7a895d07b133",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parambuhan",
     "wof:parent_id":102072683,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369651046900: \"cf3d475a-9532-49c9-b1f3-de33c36ae11b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7862579
+        "gn:id":7862579,
+        "ovtr:id":"cf3d475a-9532-49c9-b1f3-de33c36ae11b"
     },
     "wof:country":"ID",
     "wof:geomhash":"52397d6c8e1bf1ba1042710ce5392402",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nusawungu",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

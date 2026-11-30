@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230598322901: \"99a51102-91a4-42d2-8d39-dd35f7c1fbe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640785
+        "gn:id":1640785,
+        "ovtr:id":"99a51102-91a4-42d2-8d39-dd35f7c1fbe5"
     },
     "wof:country":"ID",
     "wof:geomhash":"a5855fee4484d9f2c560ce04714b3511",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614723003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangtepung",
     "wof:parent_id":1108796969,
     "wof:placetype":"locality",

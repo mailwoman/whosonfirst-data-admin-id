@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597022559295: \"883a6e5f-e585-4010-ba25-81d57d2bc7ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963384
+        "gn:id":1963384,
+        "ovtr:id":"883a6e5f-e585-4010-ba25-81d57d2bc7ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"56a5d64fbe41de8e9b28a620506473d8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Legaranggunung",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

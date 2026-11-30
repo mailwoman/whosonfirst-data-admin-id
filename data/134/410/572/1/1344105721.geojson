@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233513719881: \"675909f4-676f-4ab2-93e9-c391a5ff678b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471303
+        "gn:id":8471303,
+        "ovtr:id":"675909f4-676f-4ab2-93e9-c391a5ff678b"
     },
     "wof:country":"ID",
     "wof:geomhash":"3112a5a4f489904594e062a4672d3314",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukngin",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

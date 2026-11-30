@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441333517088: \"48917f9c-17b7-457d-8cb7-faf625b38938\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8610370
+        "gn:id":8610370,
+        "ovtr:id":"48917f9c-17b7-457d-8cb7-faf625b38938"
     },
     "wof:country":"ID",
     "wof:geomhash":"028a2bfe1ef746483e1e300eda29f01f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukbano Dua",
     "wof:parent_id":1108796923,
     "wof:placetype":"locality",

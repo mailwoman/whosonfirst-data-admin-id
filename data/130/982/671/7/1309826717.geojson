@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793241918168: \"375d788d-0a73-4719-b4a7-49db1f2c63cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381096
+        "gn:id":6381096,
+        "ovtr:id":"375d788d-0a73-4719-b4a7-49db1f2c63cf"
     },
     "wof:country":"ID",
     "wof:geomhash":"55976f778bede7c013a1f3e5e17b3e42",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krandegan",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

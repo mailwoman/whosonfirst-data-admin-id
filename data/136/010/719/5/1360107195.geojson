@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745390904708: \"cee3a0b7-de7e-420e-9571-20f522dc41ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1645736
+        "gn:id":1645736,
+        "ovtr:id":"cee3a0b7-de7e-420e-9571-20f522dc41ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"f0647e06e16be93d75b28fb84726ae60",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danaulamo",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

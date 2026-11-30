@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400339869128: \"a3a0f988-3b4d-4d68-bbb7-5d05578985cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705941
+        "gn:id":6705941,
+        "ovtr:id":"a3a0f988-3b4d-4d68-bbb7-5d05578985cf"
     },
     "wof:country":"ID",
     "wof:geomhash":"6d5e82289347154d909bf1987f7d8874",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumoh Rayeuk",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

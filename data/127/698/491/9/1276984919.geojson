@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487163214039: \"2d376135-2ae6-4e4b-9502-fffafd0f48b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1642724
+        "gn:id":1642724,
+        "ovtr:id":"2d376135-2ae6-4e4b-9502-fffafd0f48b9"
     },
     "wof:country":"ID",
     "wof:geomhash":"831db93d7a95a34314ad6fa54f2de64b",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatibelarik",
     "wof:parent_id":102073075,
     "wof:placetype":"locality",

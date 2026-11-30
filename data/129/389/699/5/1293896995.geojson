@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579382745037: \"7f94ea1c-910f-4021-8977-32ed5fa9ab2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700957
+        "gn:id":6700957,
+        "ovtr:id":"7f94ea1c-910f-4021-8977-32ed5fa9ab2c"
     },
     "wof:country":"ID",
     "wof:geomhash":"9aa9625bbb405cd76597d9f933b0e2f9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Batrieng",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

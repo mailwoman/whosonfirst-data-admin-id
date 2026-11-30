@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746265280313: \"e0bfcd29-e23d-4f88-8e8a-79478aebc6c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7350812
+        "gn:id":7350812,
+        "ovtr:id":"e0bfcd29-e23d-4f88-8e8a-79478aebc6c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"b42ca12d3ffde78d4fe49323e9f305c8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pringgodani",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

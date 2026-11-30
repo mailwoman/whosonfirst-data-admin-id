@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281212782941: \"229e4c9c-3450-4169-9187-b462867cd4fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1988320
+        "gn:id":1988320,
+        "ovtr:id":"229e4c9c-3450-4169-9187-b462867cd4fc"
     },
     "wof:country":"ID",
     "wof:geomhash":"2292c5d40f7d3d977a89779ae9e7a9b6",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cilegong Kidul",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

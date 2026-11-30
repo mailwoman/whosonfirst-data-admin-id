@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671721359201: \"af41d06e-29a8-4c2c-b11a-0b80d601f093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6566490
+        "gn:id":6566490,
+        "ovtr:id":"af41d06e-29a8-4c2c-b11a-0b80d601f093"
     },
     "wof:country":"ID",
     "wof:geomhash":"50dda66659868aa3cc4cafda2674e047",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokowoten",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

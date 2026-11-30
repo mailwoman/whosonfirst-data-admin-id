@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345999527996: \"b92116ae-707b-40b9-8a23-6910929d71d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703765
+        "gn:id":6703765,
+        "ovtr:id":"b92116ae-707b-40b9-8a23-6910929d71d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"d1cf349d6e3d5121b7da0e7e5c0d585f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suag Hulu",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

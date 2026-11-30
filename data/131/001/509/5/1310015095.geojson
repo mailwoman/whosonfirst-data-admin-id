@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981482317535: \"132db7ad-28ef-401c-902f-1a647d5ff9a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214538
+        "gn:id":1214538,
+        "ovtr:id":"132db7ad-28ef-401c-902f-1a647d5ff9a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"8abb22bb138bb50f02edee735c987809",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Seping",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839793318185: \"319eab8d-819a-48b0-8c53-f28e81924f1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639290
+        "gn:id":1639290,
+        "ovtr:id":"319eab8d-819a-48b0-8c53-f28e81924f1c"
     },
     "wof:country":"ID",
     "wof:geomhash":"e9b5363607de12e5c1239fdc6e07e953",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kualatambangan",
     "wof:parent_id":102073025,
     "wof:placetype":"locality",

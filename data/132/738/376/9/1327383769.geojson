@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536138503055: \"e838ad9c-d6c8-4fb7-b302-694bf75d49a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6785663
+        "gn:id":6785663,
+        "ovtr:id":"e838ad9c-d6c8-4fb7-b302-694bf75d49a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"65e2e13e93ca261f8ec87e765483303e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Susukan Tonggoh",
     "wof:parent_id":102073505,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519713246697: \"a31809d6-69c0-4def-8c50-bf6d4ff5fe66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729821
+        "gn:id":6729821,
+        "ovtr:id":"a31809d6-69c0-4def-8c50-bf6d4ff5fe66"
     },
     "wof:country":"ID",
     "wof:geomhash":"5b893e05a95c7d1f7178a0615670f7e1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Usibak",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938041974735: \"9403c8b6-a9f1-4e99-8c7a-a53a9992061b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6259651
+        "gn:id":6259651,
+        "ovtr:id":"9403c8b6-a9f1-4e99-8c7a-a53a9992061b"
     },
     "wof:country":"ID",
     "wof:geomhash":"f268e24b3004657ac65c2010a4daaee1",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tawaang",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

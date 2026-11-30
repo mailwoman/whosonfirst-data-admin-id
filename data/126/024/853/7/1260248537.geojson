@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769505091646: \"deab25d3-7fb6-4c06-b297-225c58a4dc9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085704
+        "gn:id":7085704,
+        "ovtr:id":"deab25d3-7fb6-4c06-b297-225c58a4dc9b"
     },
     "wof:country":"ID",
     "wof:geomhash":"583c1380dc1b1a5d61b2d2458f66ac54",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurangjaler",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

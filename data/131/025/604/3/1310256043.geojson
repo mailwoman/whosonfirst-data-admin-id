@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399278710031: \"ce245e9d-35fe-4d24-9ce1-67507b1a3595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733124
+        "gn:id":6733124,
+        "ovtr:id":"ce245e9d-35fe-4d24-9ce1-67507b1a3595"
     },
     "wof:country":"ID",
     "wof:geomhash":"21fcf000720409c533169057d9381404",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salajangki",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

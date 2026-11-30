@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003178209861: \"550fb9f1-09fd-492b-9236-e6bcb3545ad4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701372
+        "gn:id":6701372,
+        "ovtr:id":"550fb9f1-09fd-492b-9236-e6bcb3545ad4"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8e408d88ca11da05f83d3a2e1be92af",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumahgerat",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

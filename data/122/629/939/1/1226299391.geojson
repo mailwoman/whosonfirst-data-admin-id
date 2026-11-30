@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019384886616: \"f36779ff-5039-4b29-bf08-1f3875916b53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215562
+        "gn:id":1215562,
+        "ovtr:id":"f36779ff-5039-4b29-bf08-1f3875916b53"
     },
     "wof:country":"ID",
     "wof:geomhash":"01a3b96bdfe7739c4668e9c163f20f6e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aracondong",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

@@ -25,6 +25,13 @@
     "iso:country":"ID",
     "lbl:latitude":-7.977138,
     "lbl:longitude":110.607916,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1621399: \"Wonosari\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1621399"
+        }
+    ],
     "mps:latitude":-7.977138,
     "mps:longitude":110.607916,
     "mz:hierarchy_label":1,
@@ -180,7 +187,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2002872,
+        "gn:id":1621399,
         "gp:id":1048770,
         "qs:id":137361,
         "qs_pg:id":137361,
@@ -215,7 +222,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1706239769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wonosari",
     "wof:parent_id":102073189,
     "wof:placetype":"locality",

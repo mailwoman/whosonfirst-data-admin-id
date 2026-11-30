@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982988361567: \"b0730474-8b12-48a0-8aa3-f9a3a0de9487\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8530363
+        "gn:id":8530363,
+        "ovtr:id":"b0730474-8b12-48a0-8aa3-f9a3a0de9487"
     },
     "wof:country":"ID",
     "wof:geomhash":"b55c8b01193bac60df694d0107c6826f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjarratu",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754349735463: \"49b78e62-b101-4a51-9ab5-35792e8fb4d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6740048
+        "gn:id":6740048,
+        "ovtr:id":"49b78e62-b101-4a51-9ab5-35792e8fb4d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"1cea3707df5c44def9e65971e5cc6468",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sampangbakalan",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

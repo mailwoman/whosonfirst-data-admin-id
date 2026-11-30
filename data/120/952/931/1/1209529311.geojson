@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972568425028: \"e885ed1f-c6b4-449b-ae1a-c791ded701c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712426
+        "gn:id":6712426,
+        "ovtr:id":"e885ed1f-c6b4-449b-ae1a-c791ded701c7"
     },
     "wof:country":"ID",
     "wof:geomhash":"357d0bf705346c266e45bae2731072ee",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhotimon",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

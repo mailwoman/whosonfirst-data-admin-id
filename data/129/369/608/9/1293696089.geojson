@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792841165403: \"3904940c-ad1b-4bd3-85c2-b268cec78500\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711944
+        "gn:id":6711944,
+        "ovtr:id":"3904940c-ad1b-4bd3-85c2-b268cec78500"
     },
     "wof:country":"ID",
     "wof:geomhash":"67c47ef0fe39917e73171a108cc086a1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubok Pidie",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340418559614: \"125363de-699a-42bc-819f-b8afa2424786\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1641638
+        "gn:id":1641638,
+        "ovtr:id":"125363de-699a-42bc-819f-b8afa2424786"
     },
     "wof:country":"ID",
     "wof:geomhash":"9b54d7d02ba4cd138a19f441d6441f4f",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungmesjid",
     "wof:parent_id":1108796981,
     "wof:placetype":"locality",

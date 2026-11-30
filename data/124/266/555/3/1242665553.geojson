@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416296592695: \"84e268bb-3db7-44af-bd03-aeec3c8d30bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9022020
+        "gn:id":9022020,
+        "ovtr:id":"84e268bb-3db7-44af-bd03-aeec3c8d30bb"
     },
     "wof:country":"ID",
     "wof:geomhash":"5cfad138a2cf4dbd1c3ef20212355721",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangkawe",
     "wof:parent_id":102073335,
     "wof:placetype":"locality",

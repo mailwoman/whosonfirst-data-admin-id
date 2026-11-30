@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109198223707: \"105e08b5-ff63-4358-9aaf-8d6904fdcfbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568823
+        "gn:id":8568823,
+        "ovtr:id":"105e08b5-ff63-4358-9aaf-8d6904fdcfbc"
     },
     "wof:country":"ID",
     "wof:geomhash":"02bb2b4986a65b024b1440abeeb3d05a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangkalmalang",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

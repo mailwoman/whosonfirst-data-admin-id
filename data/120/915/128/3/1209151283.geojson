@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640522536808: \"64ce8371-1033-4817-863e-8d34673f24c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8573727
+        "gn:id":8573727,
+        "ovtr:id":"64ce8371-1033-4817-863e-8d34673f24c0"
     },
     "wof:country":"ID",
     "wof:geomhash":"79b634a89bf394bcf91851f39d925458",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotalama",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

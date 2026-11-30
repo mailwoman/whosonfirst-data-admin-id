@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181090051775: \"cc18ea8e-c59e-421f-be49-8673218d97ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6743059
+        "gn:id":6743059,
+        "ovtr:id":"cc18ea8e-c59e-421f-be49-8673218d97ce"
     },
     "wof:country":"ID",
     "wof:geomhash":"8412c44a481a32c7a21487a2b18337d9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngempli",
     "wof:parent_id":102072913,
     "wof:placetype":"locality",

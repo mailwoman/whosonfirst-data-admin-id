@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748621346392: \"010aa3ed-1420-40db-9db9-833b6483063c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971438
+        "gn:id":1971438,
+        "ovtr:id":"010aa3ed-1420-40db-9db9-833b6483063c"
     },
     "wof:country":"ID",
     "wof:geomhash":"af9b20bb3df7465082954451743c98c3",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjarmlati",
     "wof:parent_id":102073553,
     "wof:placetype":"locality",

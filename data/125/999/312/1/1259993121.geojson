@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473423700107: \"86bd1ce3-7f93-4d1e-a247-b46e87141911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215249
+        "gn:id":1215249,
+        "ovtr:id":"86bd1ce3-7f93-4d1e-a247-b46e87141911"
     },
     "wof:country":"ID",
     "wof:geomhash":"ed5d2ab278e59fa87febb23936a11fad",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ceubriek",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

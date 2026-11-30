@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207036143068: \"8766e77e-42a8-4572-99a8-354090490921\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625975
+        "gn:id":1625975,
+        "ovtr:id":"8766e77e-42a8-4572-99a8-354090490921"
     },
     "wof:country":"ID",
     "wof:geomhash":"fa71acfd1c0b4bca116067dc255add3c",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiketupat",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

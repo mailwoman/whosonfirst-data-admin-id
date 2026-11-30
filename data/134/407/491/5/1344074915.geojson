@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598427841024: \"e989703f-a6fd-4756-9778-5a0c16bcfc13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1631606
+        "gn:id":1631606,
+        "ovtr:id":"e989703f-a6fd-4756-9778-5a0c16bcfc13"
     },
     "wof:country":"ID",
     "wof:geomhash":"6c5ad6d8c23908befa535a68fd4a75e1",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pemunyin",
     "wof:parent_id":102072821,
     "wof:placetype":"locality",

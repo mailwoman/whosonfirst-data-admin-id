@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093404949599: \"3d824b18-27f8-4a92-93ad-8679fd40f0b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1648407
+        "gn:id":1648407,
+        "ovtr:id":"3d824b18-27f8-4a92-93ad-8679fd40f0b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"248b3c87f44a181a5a92f3c55396283d",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bojongjengkol",
     "wof:parent_id":102072855,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061247410303: \"2152176e-f884-4feb-ae8c-da3e9730f038\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1621192
+        "gn:id":1621192,
+        "ovtr:id":"2152176e-f884-4feb-ae8c-da3e9730f038"
     },
     "wof:country":"ID",
     "wof:geomhash":"d4f1bfe1a1c6271abb5905da2a746fd8",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenboeroeo",
     "wof:parent_id":102072997,
     "wof:placetype":"locality",

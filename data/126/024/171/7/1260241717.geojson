@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249630501859: \"e8d33da3-a509-43e6-8487-deca284eabf9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1645609
+        "gn:id":1645609,
+        "ovtr:id":"e8d33da3-a509-43e6-8487-deca284eabf9"
     },
     "wof:country":"ID",
     "wof:geomhash":"d5b2ea6a7c9e6d7ed303c10d25b9d97b",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dayeuhluhur",
     "wof:parent_id":102072739,
     "wof:placetype":"locality",

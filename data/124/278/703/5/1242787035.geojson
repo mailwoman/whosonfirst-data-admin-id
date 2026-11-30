@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452767617162: \"5fdc2d28-87f5-403a-b934-773687c982f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6709314
+        "gn:id":6709314,
+        "ovtr:id":"5fdc2d28-87f5-403a-b934-773687c982f8"
     },
     "wof:country":"ID",
     "wof:geomhash":"82f414ffea805c444533966707656577",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Bujuk Tunong",
     "wof:parent_id":102073465,
     "wof:placetype":"locality",

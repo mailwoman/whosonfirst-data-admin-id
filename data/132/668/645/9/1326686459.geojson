@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290810159328: \"68008ea2-72b5-4297-9cdc-53f7f031ef5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6720886
+        "gn:id":6720886,
+        "ovtr:id":"68008ea2-72b5-4297-9cdc-53f7f031ef5f"
     },
     "wof:country":"ID",
     "wof:geomhash":"bb8ebdafba1de0fa88abb4833c0bc671",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidodadi Batu Delepan",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

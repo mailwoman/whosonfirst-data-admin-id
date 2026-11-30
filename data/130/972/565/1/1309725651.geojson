@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793073824684: \"fe28444c-a070-45e3-a449-40b7dd20e639\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704042
+        "gn:id":6704042,
+        "ovtr:id":"fe28444c-a070-45e3-a449-40b7dd20e639"
     },
     "wof:country":"ID",
     "wof:geomhash":"554c8e0cd46ceaa6ace069ad37690db0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Mesjid",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

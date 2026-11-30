@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834496397085: \"7660357c-9e26-4083-95c4-aed9071217fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8632764
+        "gn:id":8632764,
+        "ovtr:id":"7660357c-9e26-4083-95c4-aed9071217fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"cfca036285f68ad01db2b4444cfed0d8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutasiantar",
     "wof:parent_id":102073109,
     "wof:placetype":"locality",

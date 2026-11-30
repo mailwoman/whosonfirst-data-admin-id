@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744640350756: \"74f7d990-850c-41e3-a0db-bfb23111c620\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085846
+        "gn:id":7085846,
+        "ovtr:id":"74f7d990-850c-41e3-a0db-bfb23111c620"
     },
     "wof:country":"ID",
     "wof:geomhash":"bee1717675732f72cbacadf034b6ec7c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangbaru Barat",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

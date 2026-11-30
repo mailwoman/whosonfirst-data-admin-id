@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449578497342: \"d0a1198c-ead4-47a6-b40d-39f6b5734eeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8569036
+        "gn:id":8569036,
+        "ovtr:id":"d0a1198c-ead4-47a6-b40d-39f6b5734eeb"
     },
     "wof:country":"ID",
     "wof:geomhash":"209490ddf0b177a28dc9ac22c15f8e23",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kualaenok",
     "wof:parent_id":1108796905,
     "wof:placetype":"locality",

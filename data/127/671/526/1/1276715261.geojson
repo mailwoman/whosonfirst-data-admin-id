@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707890853562: \"7d194338-f40b-48c1-93c9-556dc59934fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758419
+        "gn:id":6758419,
+        "ovtr:id":"7d194338-f40b-48c1-93c9-556dc59934fc"
     },
     "wof:country":"ID",
     "wof:geomhash":"88cd3e32ea75a559b1b90cb4c0eba5f2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Licendo",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752316194567: \"f102769a-623d-4aec-aba4-f83ed53f606e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712423
+        "gn:id":6712423,
+        "ovtr:id":"f102769a-623d-4aec-aba4-f83ed53f606e"
     },
     "wof:country":"ID",
     "wof:geomhash":"72ca0021dedf0f760b251bfe55818f51",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lho Buya",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

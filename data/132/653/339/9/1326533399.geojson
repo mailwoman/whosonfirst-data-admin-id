@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860232231757: \"0300b2e9-4437-44be-aaf3-1c9be491d62f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215099
+        "gn:id":1215099,
+        "ovtr:id":"0300b2e9-4437-44be-aaf3-1c9be491d62f"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4d701dc35b8a33078aeb2a105b7cc13",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hagu Baratlaut",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884292239221: \"d34f2d29-ce0f-477d-b7b7-b99bf8d14aca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6256985
+        "gn:id":6256985,
+        "ovtr:id":"d34f2d29-ce0f-477d-b7b7-b99bf8d14aca"
     },
     "wof:country":"ID",
     "wof:geomhash":"1dc21fc67c49d95b34240bf0d63457f5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pagutan",
     "wof:parent_id":102072857,
     "wof:placetype":"locality",

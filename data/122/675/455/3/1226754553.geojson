@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208239278742: \"e32c7a62-e8f9-4be3-a883-82831f0211b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471230
+        "gn:id":8471230,
+        "ovtr:id":"e32c7a62-e8f9-4be3-a883-82831f0211b2"
     },
     "wof:country":"ID",
     "wof:geomhash":"5eb2d2ae48ac54347a43e5c49a2ed2ce",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dusunraja",
     "wof:parent_id":102073577,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814625224022: \"00ea2e7e-94c5-41a7-83f9-c6362d9e3709\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8613264
+        "gn:id":8613264,
+        "ovtr:id":"00ea2e7e-94c5-41a7-83f9-c6362d9e3709"
     },
     "wof:country":"ID",
     "wof:geomhash":"6086bfbf9dad917436694b2f51dc5e79",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangku Padi",
     "wof:parent_id":102072657,
     "wof:placetype":"locality",

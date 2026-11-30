@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941414365298: \"38ee7a2a-0851-40ce-98f9-67b4dca63991\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723444
+        "gn:id":6723444,
+        "ovtr:id":"38ee7a2a-0851-40ce-98f9-67b4dca63991"
     },
     "wof:country":"ID",
     "wof:geomhash":"3f7eb750dd40d015683b0a704049f086",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ingin Jaya",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

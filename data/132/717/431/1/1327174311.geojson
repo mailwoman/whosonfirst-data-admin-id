@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143888186735: \"7058624b-a439-431d-a474-52847ad95c7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8425498
+        "gn:id":8425498,
+        "ovtr:id":"7058624b-a439-431d-a474-52847ad95c7d"
     },
     "wof:country":"ID",
     "wof:geomhash":"267547fc42927859f1d48c730d7c9c7b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1795729658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaibuse",
     "wof:parent_id":102072939,
     "wof:placetype":"locality",

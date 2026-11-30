@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663675212436: \"2a62b9a5-3fad-4822-ab1f-51cc2dd41df3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732505
+        "gn:id":6732505,
+        "ovtr:id":"2a62b9a5-3fad-4822-ab1f-51cc2dd41df3"
     },
     "wof:country":"ID",
     "wof:geomhash":"93cef6b8e0ccfc529020bfaad04b831e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jetakan",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

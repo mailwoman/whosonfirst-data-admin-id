@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364708365802: \"20fb474b-1fee-47ce-a7be-4ccd05cdc7d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705598
+        "gn:id":6705598,
+        "ovtr:id":"20fb474b-1fee-47ce-a7be-4ccd05cdc7d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"9061672fbfcabf3697cceb835f19b24d",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungsapek",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188366875632: \"5bf65871-2203-4ec5-9a58-c6d7e47264b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707792
+        "gn:id":6707792,
+        "ovtr:id":"5bf65871-2203-4ec5-9a58-c6d7e47264b1"
     },
     "wof:country":"ID",
     "wof:geomhash":"3ce29822b8d57c86ea2ff9e52b3c5b6a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bengga",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

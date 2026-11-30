@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617759049267: \"3281afd5-7434-4047-a562-80a5019ba8e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7334753
+        "gn:id":7334753,
+        "ovtr:id":"3281afd5-7434-4047-a562-80a5019ba8e8"
     },
     "wof:country":"ID",
     "wof:geomhash":"8083827ce3f8f6a46bd29bd51309a2f4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mundukbayer",
     "wof:parent_id":102073261,
     "wof:placetype":"locality",

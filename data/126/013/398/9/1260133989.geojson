@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831147400950: \"00d041a2-f290-4283-9d4c-dbdaa4e8e429\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7755731
+        "gn:id":7755731,
+        "ovtr:id":"00d041a2-f290-4283-9d4c-dbdaa4e8e429"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f1270d051f031fa7e7b66faebe05a46",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pamatanghaur",
     "wof:parent_id":102073053,
     "wof:placetype":"locality",

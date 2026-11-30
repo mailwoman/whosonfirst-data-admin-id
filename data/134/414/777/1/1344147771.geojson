@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221424960165: \"a607d63b-43d3-4355-9005-7b94c1d9b5e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972456
+        "gn:id":1972456,
+        "ovtr:id":"a607d63b-43d3-4355-9005-7b94c1d9b5e5"
     },
     "wof:country":"ID",
     "wof:geomhash":"18431391e8c65410b2f22fc2c9c0eafb",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganggong",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565653456694: \"5316deac-3f97-4238-bd0f-6bcd431fb484\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718578
+        "gn:id":6718578,
+        "ovtr:id":"5316deac-3f97-4238-bd0f-6bcd431fb484"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e86c1dcb3dca7c47f6960f44b859293",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Serdang",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

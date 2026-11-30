@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224541155499: \"c6d1e048-38c6-4871-8acf-35d80fe050c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8075216
+        "gn:id":8075216,
+        "ovtr:id":"c6d1e048-38c6-4871-8acf-35d80fe050c3"
     },
     "wof:country":"ID",
     "wof:geomhash":"44bfb6795161e11a5985e4cc9dec5469",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambunglombok",
     "wof:parent_id":102073325,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923106671003: \"e6af75cd-4a6f-4ff9-a026-73320156269b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104052
+        "gn:id":7104052,
+        "ovtr:id":"e6af75cd-4a6f-4ff9-a026-73320156269b"
     },
     "wof:country":"ID",
     "wof:geomhash":"523340ba8c9989f8a33544e3c880fb00",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaijambu",
     "wof:parent_id":102073501,
     "wof:placetype":"locality",

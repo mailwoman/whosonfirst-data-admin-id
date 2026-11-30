@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609089721506: \"51750bb4-7b44-4254-8515-8776d7e118db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712378
+        "gn:id":6712378,
+        "ovtr:id":"51750bb4-7b44-4254-8515-8776d7e118db"
     },
     "wof:country":"ID",
     "wof:geomhash":"615728c515e7c92d384e21a768064ddc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Pande",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

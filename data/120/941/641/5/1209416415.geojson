@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873289659695: \"5a7bcf8c-1e86-4233-98b8-7f955f78588e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454146
+        "gn:id":8454146,
+        "ovtr:id":"5a7bcf8c-1e86-4233-98b8-7f955f78588e"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ed0aca296aadaa3e2bb697e937154cc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungailintang",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

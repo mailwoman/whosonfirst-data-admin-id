@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010682850424: \"b30bf5be-60d8-4c4a-b97d-04c8128d388a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6836208
+        "gn:id":6836208,
+        "ovtr:id":"b30bf5be-60d8-4c4a-b97d-04c8128d388a"
     },
     "wof:country":"ID",
     "wof:geomhash":"206bf825c1cb3a87e37422524f52e1da",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedawung",
     "wof:parent_id":102073297,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303376651199: \"b5bf4d3a-19fc-49f5-8fd4-d3a42bcaed6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722585
+        "gn:id":6722585,
+        "ovtr:id":"b5bf4d3a-19fc-49f5-8fd4-d3a42bcaed6f"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee6931edd4eeba26e618aee555d1f14a",
@@ -68,7 +75,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limapuluh",
     "wof:parent_id":1108796917,
     "wof:placetype":"locality",

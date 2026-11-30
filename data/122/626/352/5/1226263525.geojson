@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827548359813: \"dfcb0d11-8490-426f-9ec1-cd9170e1406d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2008133
+        "gn:id":2008133,
+        "ovtr:id":"dfcb0d11-8490-426f-9ec1-cd9170e1406d"
     },
     "wof:country":"ID",
     "wof:geomhash":"0888e4056cda9727b4c13e8b5c0d90df",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nambungan",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

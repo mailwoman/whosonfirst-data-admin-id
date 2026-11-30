@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803394957231: \"061c471c-fa2c-4405-9ff1-07b95ca18bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639064
+        "gn:id":1639064,
+        "ovtr:id":"061c471c-fa2c-4405-9ff1-07b95ca18bfe"
     },
     "wof:country":"ID",
     "wof:geomhash":"74ee188ed16f50678a6a8bb1c6815edc",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurago",
     "wof:parent_id":1108796825,
     "wof:placetype":"locality",

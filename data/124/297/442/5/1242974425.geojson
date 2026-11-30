@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880483328322: \"71da29d7-585e-45d6-b9c2-1b90e466967f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729942
+        "gn:id":6729942,
+        "ovtr:id":"71da29d7-585e-45d6-b9c2-1b90e466967f"
     },
     "wof:country":"ID",
     "wof:geomhash":"2dc2edc9b845680d0bfd906523e1e596",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Tambo",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

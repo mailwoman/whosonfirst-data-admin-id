@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232773926803: \"1562108c-192a-4879-9466-0ea3ab30f369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1965034
+        "gn:id":1965034,
+        "ovtr:id":"1562108c-192a-4879-9466-0ea3ab30f369"
     },
     "wof:country":"ID",
     "wof:geomhash":"637da32c50f1f406cfc39716d1fb9594",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candi Tengah",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

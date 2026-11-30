@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721302582509: \"c56a4e5d-2860-4925-8092-f5c4043c6ac9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10177548
+        "gn:id":10177548,
+        "ovtr:id":"c56a4e5d-2860-4925-8092-f5c4043c6ac9"
     },
     "wof:country":"ID",
     "wof:geomhash":"5d3ebec9d175c2e73f804336e1c0d4d9",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ateuk Deah Tanoh",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

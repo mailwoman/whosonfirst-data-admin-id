@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158717209921: \"9e6ca3eb-c4dd-46f3-899e-e41672fa9171\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8563168
+        "gn:id":8563168,
+        "ovtr:id":"9e6ca3eb-c4dd-46f3-899e-e41672fa9171"
     },
     "wof:country":"ID",
     "wof:geomhash":"720bd238a9da937033e11a7c4ed55d5c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaipanjang",
     "wof:parent_id":102073511,
     "wof:placetype":"locality",

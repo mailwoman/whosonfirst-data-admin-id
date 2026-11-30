@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488118255672: \"1497a7bb-cd4a-4c54-adf1-7f5a34f98711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732965
+        "gn:id":6732965,
+        "ovtr:id":"1497a7bb-cd4a-4c54-adf1-7f5a34f98711"
     },
     "wof:country":"ID",
     "wof:geomhash":"1b7a78dcb8e8680f54c165eb3a64bf2a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tangkeballa",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

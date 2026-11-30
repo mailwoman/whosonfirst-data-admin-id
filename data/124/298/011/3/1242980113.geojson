@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299892183360: \"567cbbaa-b8d5-4ced-b1fa-8edf82dbd21c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718293
+        "gn:id":6718293,
+        "ovtr:id":"567cbbaa-b8d5-4ced-b1fa-8edf82dbd21c"
     },
     "wof:country":"ID",
     "wof:geomhash":"dba69f2f022919ed9c666ad06342f689",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teupin Gajah",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

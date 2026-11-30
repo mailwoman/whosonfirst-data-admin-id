@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870732639592: \"a41dd63a-2dec-4007-aa25-ffbf122435cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7335936
+        "gn:id":7335936,
+        "ovtr:id":"a41dd63a-2dec-4007-aa25-ffbf122435cf"
     },
     "wof:country":"ID",
     "wof:geomhash":"84a0dcb00ddc3714f44a50f9babf94f3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batukuta",
     "wof:parent_id":102073147,
     "wof:placetype":"locality",

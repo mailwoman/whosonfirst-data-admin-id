@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768901020430: \"98d98765-d1b9-4fd2-882e-20c3935162b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713253
+        "gn:id":6713253,
+        "ovtr:id":"98d98765-d1b9-4fd2-882e-20c3935162b6"
     },
     "wof:country":"ID",
     "wof:geomhash":"f94c59bd4600b592f2fc598f875065a1",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polatebu",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

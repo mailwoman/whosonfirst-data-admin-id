@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007092757563: \"fae432ab-9cae-46f9-94e5-4bd4ffbc24bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508626
+        "gn:id":8508626,
+        "ovtr:id":"fae432ab-9cae-46f9-94e5-4bd4ffbc24bb"
     },
     "wof:country":"ID",
     "wof:geomhash":"b92b9fae7d0cdc0ce4ca573435604c21",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantaualai",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",

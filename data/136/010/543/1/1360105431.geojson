@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280419488839: \"c9888176-e732-475b-8e33-c5e598fbfd9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2011662
+        "gn:id":2011662,
+        "ovtr:id":"c9888176-e732-475b-8e33-c5e598fbfd9f"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4c5875424cc46598f55d145972c0aa6",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tonanggan",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

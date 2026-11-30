@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970605794726: \"9a90e563-4fbb-4e55-9a56-53e9f5a988ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716318
+        "gn:id":6716318,
+        "ovtr:id":"9a90e563-4fbb-4e55-9a56-53e9f5a988ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d45b25d5471cc76d75c441cce157255",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahungkahean",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

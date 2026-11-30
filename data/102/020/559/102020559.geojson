@@ -14,6 +14,12 @@
     "iso:country":"ID",
     "lbl:latitude":0.521843,
     "lbl:longitude":123.969727,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753835597786: \"849ad22e-b24a-4abf-a639-960ad2686f13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":0.521843,
     "mps:longitude":123.969727,
     "mz:hierarchy_label":1,
@@ -45,7 +51,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1645138,
-        "gp:id":90129057
+        "gp:id":90129057,
+        "ovtr:id":"849ad22e-b24a-4abf-a639-960ad2686f13"
     },
     "wof:country":"ID",
     "wof:geomhash":"59ea53058495ba44570cd1de7fbaafbd",
@@ -66,7 +73,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614713502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duloduo",
     "wof:parent_id":1108796943,
     "wof:placetype":"locality",

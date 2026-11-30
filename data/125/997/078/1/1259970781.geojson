@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712211499460: \"53098b79-01a5-47ec-8c10-f09109de71ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6389578
+        "gn:id":6389578,
+        "ovtr:id":"53098b79-01a5-47ec-8c10-f09109de71ac"
     },
     "wof:country":"ID",
     "wof:geomhash":"6ba1a9309aa501913c2dd59ae6832972",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangsalam",
     "wof:parent_id":102072715,
     "wof:placetype":"locality",

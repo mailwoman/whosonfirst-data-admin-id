@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251134866109: \"972ed43b-d6b8-47c2-bb4a-fb2ac44574ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724511
+        "gn:id":6724511,
+        "ovtr:id":"972ed43b-d6b8-47c2-bb4a-fb2ac44574ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"eda8067b75491e379dfbc6d1103e56fc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batubelah",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

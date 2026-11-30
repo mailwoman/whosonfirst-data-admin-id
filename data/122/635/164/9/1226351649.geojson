@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609821703412: \"7cf0d8a5-f14d-4087-a97c-3a5c052b1e35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703739
+        "gn:id":6703739,
+        "ovtr:id":"7cf0d8a5-f14d-4087-a97c-3a5c052b1e35"
     },
     "wof:country":"ID",
     "wof:geomhash":"f7f951e00bf4f6c7b244350528392d31",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ie Buboh",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308948161144: \"2cc4d77e-246d-4f6b-b06b-1e5b73334a55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704230
+        "gn:id":6704230,
+        "ovtr:id":"2cc4d77e-246d-4f6b-b06b-1e5b73334a55"
     },
     "wof:country":"ID",
     "wof:geomhash":"17f22296662419f4e6e9c1536a8e7d07",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652857,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungkelambu",
     "wof:parent_id":102073175,
     "wof:placetype":"locality",

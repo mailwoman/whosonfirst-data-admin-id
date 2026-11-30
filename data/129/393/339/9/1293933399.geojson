@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486790693429: \"1da98124-aa92-48ad-96f4-a602544dce53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629879
+        "gn:id":1629879,
+        "ovtr:id":"1da98124-aa92-48ad-96f4-a602544dce53"
     },
     "wof:country":"ID",
     "wof:geomhash":"f60efefe82d64eb30e4b571f92f1e24f",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rawaburung",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972853135082: \"e2fef0d6-a177-40e1-9668-d04e77b7fbaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707306
+        "gn:id":6707306,
+        "ovtr:id":"e2fef0d6-a177-40e1-9668-d04e77b7fbaf"
     },
     "wof:country":"ID",
     "wof:geomhash":"d176815eaee759a54e36ee975ed80662",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sipinggol pinggol",
     "wof:parent_id":102072643,
     "wof:placetype":"locality",

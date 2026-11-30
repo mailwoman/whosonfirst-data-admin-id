@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338501725029: \"95cbc144-00c1-4acd-8332-bbc233effb81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7609075
+        "gn:id":7609075,
+        "ovtr:id":"95cbc144-00c1-4acd-8332-bbc233effb81"
     },
     "wof:country":"ID",
     "wof:geomhash":"c93211b75b026044edb414d93663a0de",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantelimbong",
     "wof:parent_id":102073379,
     "wof:placetype":"locality",

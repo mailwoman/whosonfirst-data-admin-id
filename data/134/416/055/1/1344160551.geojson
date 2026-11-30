@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570196566428: \"0514b753-ddb1-45b7-904f-74869c45dd48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214655
+        "gn:id":1214655,
+        "ovtr:id":"0514b753-ddb1-45b7-904f-74869c45dd48"
     },
     "wof:country":"ID",
     "wof:geomhash":"222eaf6458838cbe1a8db9b81cfcaacc",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Sukon",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

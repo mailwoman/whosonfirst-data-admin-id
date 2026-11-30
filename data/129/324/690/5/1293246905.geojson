@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822431860567: \"3ed35e1b-787d-44cb-a296-e77f0a1f41cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725731
+        "gn:id":6725731,
+        "ovtr:id":"3ed35e1b-787d-44cb-a296-e77f0a1f41cf"
     },
     "wof:country":"ID",
     "wof:geomhash":"7014456baad2f263026c323f48223d4e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buluhnipis",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

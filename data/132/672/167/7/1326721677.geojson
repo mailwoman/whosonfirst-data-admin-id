@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051985757173: \"0034e730-29be-4d55-bb67-c1e7ed810ae5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8074388
+        "gn:id":8074388,
+        "ovtr:id":"0034e730-29be-4d55-bb67-c1e7ed810ae5"
     },
     "wof:country":"ID",
     "wof:geomhash":"f892d59b0e645ef74917c0a55947fcf2",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cikantok",
     "wof:parent_id":102072819,
     "wof:placetype":"locality",

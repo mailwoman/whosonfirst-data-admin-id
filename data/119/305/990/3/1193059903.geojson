@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862552297177: \"63f5b2e2-0082-4e88-a574-024040bfe8e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508559
+        "gn:id":8508559,
+        "ovtr:id":"63f5b2e2-0082-4e88-a574-024040bfe8e2"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a06aaf6c4f9656fd83f8a779c0fa9d1",
@@ -77,7 +84,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baturaja",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

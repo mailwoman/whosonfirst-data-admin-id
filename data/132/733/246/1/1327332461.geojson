@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716925276403: \"d8b501ed-2993-416b-b197-c078d343071c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8477000
+        "gn:id":8477000,
+        "ovtr:id":"d8b501ed-2993-416b-b197-c078d343071c"
     },
     "wof:country":"ID",
     "wof:geomhash":"113ff20c2abdfa5f141ef265af13eceb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tandjung",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

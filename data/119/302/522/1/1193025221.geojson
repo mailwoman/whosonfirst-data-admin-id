@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716338023842: \"2995679b-e65c-43fb-91f7-95c994090bd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215588
+        "gn:id":1215588,
+        "ovtr:id":"2995679b-e65c-43fb-91f7-95c994090bd4"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d07aba3d11c00c0493dd7bc55ab8a64",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alueit",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

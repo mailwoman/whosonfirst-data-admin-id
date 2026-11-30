@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516154486232: \"8b89de86-e109-47e6-bc24-ba3bae39c4da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1628764
+        "gn:id":1628764,
+        "ovtr:id":"8b89de86-e109-47e6-bc24-ba3bae39c4da"
     },
     "wof:country":"ID",
     "wof:geomhash":"33737d5f63bba876733d43061e3afdde",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangkimah",
     "wof:parent_id":102073227,
     "wof:placetype":"locality",

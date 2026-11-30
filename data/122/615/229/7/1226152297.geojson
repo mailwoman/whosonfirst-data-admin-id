@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557348930109: \"86a00576-d90c-413e-a56c-b994da4ad532\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718472
+        "gn:id":6718472,
+        "ovtr:id":"86a00576-d90c-413e-a56c-b994da4ad532"
     },
     "wof:country":"ID",
     "wof:geomhash":"e2a7d535225071bef42af41a1df9d57d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Maneh",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

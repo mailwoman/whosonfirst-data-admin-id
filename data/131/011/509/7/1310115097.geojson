@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408015946668: \"285fd391-6675-47dc-be58-0967ca578df2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718297
+        "gn:id":6718297,
+        "ovtr:id":"285fd391-6675-47dc-be58-0967ca578df2"
     },
     "wof:country":"ID",
     "wof:geomhash":"303703aa0d5e6dd0299f0a23f8d1c0bc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Pincung",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

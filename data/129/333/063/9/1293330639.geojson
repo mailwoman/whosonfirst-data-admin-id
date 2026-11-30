@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741972468397: \"33aa76d8-baad-4c0a-9178-d01cdbfa4643\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8520172
+        "gn:id":8520172,
+        "ovtr:id":"33aa76d8-baad-4c0a-9178-d01cdbfa4643"
     },
     "wof:country":"ID",
     "wof:geomhash":"acb251045926942b7c594b729d7f0667",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1795729658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaosakor",
     "wof:parent_id":102073423,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862436163888: \"369acd3f-4d59-4eb2-b3d7-76f0b28a665a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637160
+        "gn:id":1637160,
+        "ovtr:id":"369acd3f-4d59-4eb2-b3d7-76f0b28a665a"
     },
     "wof:country":"ID",
     "wof:geomhash":"acbd0ba9910e562c8632bbe89e0a1509",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuklawas",
     "wof:parent_id":102072953,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996717321400: \"ff999a2d-acc8-485d-94db-9e2d6c0d246c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1966885
+        "gn:id":1966885,
+        "ovtr:id":"ff999a2d-acc8-485d-94db-9e2d6c0d246c"
     },
     "wof:country":"ID",
     "wof:geomhash":"d55d7884bfeb989483c48ea732bac281",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balangbaru",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

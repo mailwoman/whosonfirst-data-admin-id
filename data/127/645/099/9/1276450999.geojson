@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249698558703: \"f150c811-1579-419c-b142-9ae2c65cf868\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7084606
+        "gn:id":7084606,
+        "ovtr:id":"f150c811-1579-419c-b142-9ae2c65cf868"
     },
     "wof:country":"ID",
     "wof:geomhash":"9820e5a91b1dbe74a15bd890670dea72",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pemaron",
     "wof:parent_id":102072781,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823670866139: \"edfc7640-946c-49b2-9450-bd963a2f5b95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827656
+        "gn:id":6827656,
+        "ovtr:id":"edfc7640-946c-49b2-9450-bd963a2f5b95"
     },
     "wof:country":"ID",
     "wof:geomhash":"7fc649fa6cb04ef4579c1c1b588fae82",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kekancanmukti",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911215843349: \"ba908585-2d39-4ecc-925b-b5ae401dd1f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649773
+        "gn:id":1649773,
+        "ovtr:id":"ba908585-2d39-4ecc-925b-b5ae401dd1f2"
     },
     "wof:country":"ID",
     "wof:geomhash":"b671245cc63a03103050eb278d40ae88",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batubatu",
     "wof:parent_id":102073269,
     "wof:placetype":"locality",

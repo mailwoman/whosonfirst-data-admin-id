@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258737968806: \"4e5fdcab-5179-491f-8698-8b3ff831e8fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629984
+        "gn:id":1629984,
+        "ovtr:id":"4e5fdcab-5179-491f-8698-8b3ff831e8fe"
     },
     "wof:country":"ID",
     "wof:geomhash":"813cdba0e84897a9f47bd4e6f8df7b09",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantausialang",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

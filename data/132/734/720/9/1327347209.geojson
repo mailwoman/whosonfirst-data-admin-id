@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869671501590: \"34aadaa4-27e5-45a9-8f66-489464d1edc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719107
+        "gn:id":6719107,
+        "ovtr:id":"34aadaa4-27e5-45a9-8f66-489464d1edc3"
     },
     "wof:country":"ID",
     "wof:geomhash":"4be2ef22e3de9585b7beddfc69c5d62f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Punteut",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

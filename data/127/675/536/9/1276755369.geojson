@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789408952318: \"0078781c-51b6-4aea-be80-b0015e328896\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6200426
+        "gn:id":6200426,
+        "ovtr:id":"0078781c-51b6-4aea-be80-b0015e328896"
     },
     "wof:country":"ID",
     "wof:geomhash":"7f477ef237f1c9a5ac53c8e5edb968ce",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gondangan Dua",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

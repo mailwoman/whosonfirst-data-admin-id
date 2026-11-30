@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475714701701: \"e5c820ca-af91-4393-8e67-048c310a80ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704094
+        "gn:id":6704094,
+        "ovtr:id":"e5c820ca-af91-4393-8e67-048c310a80ee"
     },
     "wof:country":"ID",
     "wof:geomhash":"a0461d07641d636f1a5a861f48690144",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Seupat",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

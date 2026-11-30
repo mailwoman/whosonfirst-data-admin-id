@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764777789920: \"df00d08e-028d-4abb-8e38-47c54e8672b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630405
+        "gn:id":1630405,
+        "ovtr:id":"df00d08e-028d-4abb-8e38-47c54e8672b8"
     },
     "wof:country":"ID",
     "wof:geomhash":"64c248d7c4dc2033da7f4f65419e92c3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pungutmudik",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

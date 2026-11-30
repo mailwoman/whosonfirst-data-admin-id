@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727734235980: \"6eeaf09c-0013-4d85-a0de-7f749657ab23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625732
+        "gn:id":1625732,
+        "ovtr:id":"6eeaf09c-0013-4d85-a0de-7f749657ab23"
     },
     "wof:country":"ID",
     "wof:geomhash":"c52466f5ac7a1623d8eeef7d54d78da6",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Syoribu",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006188250834: \"00417075-8e24-4627-9052-fc34657783fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700240
+        "gn:id":6700240,
+        "ovtr:id":"00417075-8e24-4627-9052-fc34657783fe"
     },
     "wof:country":"ID",
     "wof:geomhash":"3634eca36c5c2c6315756eb0fa8aeb2c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laweloning Satu",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

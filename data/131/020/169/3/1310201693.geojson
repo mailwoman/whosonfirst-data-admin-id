@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686485534996: \"c383cf3c-5576-4734-8ec9-8736bfc4a70a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6777007
+        "gn:id":6777007,
+        "ovtr:id":"c383cf3c-5576-4734-8ec9-8736bfc4a70a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3afcb162a810b1a398d15f5c229a3465",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gondangwetan",
     "wof:parent_id":102072747,
     "wof:placetype":"locality",

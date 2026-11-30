@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155636404472: \"0c542765-5c4f-48ff-b7e7-917bae100c8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734301
+        "gn:id":6734301,
+        "ovtr:id":"0c542765-5c4f-48ff-b7e7-917bae100c8d"
     },
     "wof:country":"ID",
     "wof:geomhash":"81cecc160c4c0c22e58aaa66db4d0508",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paccerakang",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

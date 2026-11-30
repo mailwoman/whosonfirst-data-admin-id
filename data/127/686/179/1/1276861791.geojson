@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655394244229: \"15bfe96b-afa7-4c25-896d-3d389e5c460a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1970849
+        "gn:id":1970849,
+        "ovtr:id":"15bfe96b-afa7-4c25-896d-3d389e5c460a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3553f0af4500162d653b5fe2311a493d",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alaskembang",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

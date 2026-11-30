@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465587444918: \"54b52a77-a43e-4dfb-ad91-034edfd35138\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1965128
+        "gn:id":1965128,
+        "ovtr:id":"54b52a77-a43e-4dfb-ad91-034edfd35138"
     },
     "wof:country":"ID",
     "wof:geomhash":"9e15319ca18358ad3f02eda1cad66dbc",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jlamprang Kulon",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

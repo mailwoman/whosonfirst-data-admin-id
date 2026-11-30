@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938492798028: \"cfe7d52d-85d7-43d9-9020-e4b3943c3056\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6752551
+        "gn:id":6752551,
+        "ovtr:id":"cfe7d52d-85d7-43d9-9020-e4b3943c3056"
     },
     "wof:country":"ID",
     "wof:geomhash":"8213bcb5a3c4d271659f5d739d8119f1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulerejo",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

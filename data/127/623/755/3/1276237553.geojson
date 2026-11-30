@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136344489128: \"c4ef284b-4d1c-471d-965d-6c664d5bd852\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1345902
+        "gn:id":1345902,
+        "ovtr:id":"c4ef284b-4d1c-471d-965d-6c664d5bd852"
     },
     "wof:country":"ID",
     "wof:geomhash":"61a72fea8b5104caac6b8dcef679c3f4",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasi Rasian",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866064349144: \"a08574ef-df5f-4281-886e-88666a05fd3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2004369
+        "gn:id":2004369,
+        "ovtr:id":"a08574ef-df5f-4281-886e-88666a05fd3f"
     },
     "wof:country":"ID",
     "wof:geomhash":"d7c50d9db539c501c5f07dabcd7f0940",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilangrejo",
     "wof:parent_id":102073189,
     "wof:placetype":"locality",

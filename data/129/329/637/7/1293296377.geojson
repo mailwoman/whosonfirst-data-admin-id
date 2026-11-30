@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580236382960: \"3c9a9b11-dbbb-4551-bb91-259fb2bf299d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712918
+        "gn:id":6712918,
+        "ovtr:id":"3c9a9b11-dbbb-4551-bb91-259fb2bf299d"
     },
     "wof:country":"ID",
     "wof:geomhash":"5f1bf8593b8ccbb49b61ccc4220a8f10",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibodadi",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

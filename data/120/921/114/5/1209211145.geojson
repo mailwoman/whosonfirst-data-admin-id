@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093980295339: \"b4be3b9d-bb98-40ff-a3bc-375169ccdf4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562917
+        "gn:id":6562917,
+        "ovtr:id":"b4be3b9d-bb98-40ff-a3bc-375169ccdf4e"
     },
     "wof:country":"ID",
     "wof:geomhash":"47bbd2e8f02a9bfd156b92953223f829",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pecawikan",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

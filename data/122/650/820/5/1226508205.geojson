@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450642258668: \"cb992913-a3ca-4826-89d1-6094ee069f99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7569791
+        "gn:id":7569791,
+        "ovtr:id":"cb992913-a3ca-4826-89d1-6094ee069f99"
     },
     "wof:country":"ID",
     "wof:geomhash":"c18f1cf06889eddc0d6886cf3a6e7c0b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waemasa",
     "wof:parent_id":102073045,
     "wof:placetype":"locality",

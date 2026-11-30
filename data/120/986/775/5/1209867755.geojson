@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803429630215: \"04d082ca-8213-429e-8a7f-068a7f44f341\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644950
+        "gn:id":1644950,
+        "ovtr:id":"04d082ca-8213-429e-8a7f-068a7f44f341"
     },
     "wof:country":"ID",
     "wof:geomhash":"c389612dbffdc2b0ccd43673c55b8ded",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Empangpandan",
     "wof:parent_id":1108796927,
     "wof:placetype":"locality",

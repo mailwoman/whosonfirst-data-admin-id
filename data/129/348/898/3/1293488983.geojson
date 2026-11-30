@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626436353100: \"dfef0ede-cf81-43d9-b66a-1033a84d00f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454257
+        "gn:id":8454257,
+        "ovtr:id":"dfef0ede-cf81-43d9-b66a-1033a84d00f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"11a182e2962b729cc2f8ea78665ef611",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahrekah",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

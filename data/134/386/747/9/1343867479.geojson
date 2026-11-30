@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809536876235: \"e04d2b7e-0e3e-44b8-a61f-5a2f5265bcbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707746
+        "gn:id":6707746,
+        "ovtr:id":"e04d2b7e-0e3e-44b8-a61f-5a2f5265bcbb"
     },
     "wof:country":"ID",
     "wof:geomhash":"d0641e390e26c6f182033abaa44146dc",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulomesjid Satu",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

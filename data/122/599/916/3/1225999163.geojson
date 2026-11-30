@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542279031102: \"9a691e9e-2728-4ab4-9222-a1f9f0f61ee7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713208
+        "gn:id":6713208,
+        "ovtr:id":"9a691e9e-2728-4ab4-9222-a1f9f0f61ee7"
     },
     "wof:country":"ID",
     "wof:geomhash":"9efb1f4f3c27b99fbe92e8700bc871f1",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laujuhar Satu",
     "wof:parent_id":102072883,
     "wof:placetype":"locality",

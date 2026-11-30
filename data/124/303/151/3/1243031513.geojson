@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854029478180: \"8ad9891e-982f-4420-88c0-9113354a1bd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7410899
+        "gn:id":7410899,
+        "ovtr:id":"8ad9891e-982f-4420-88c0-9113354a1bd7"
     },
     "wof:country":"ID",
     "wof:geomhash":"8f8d12da910ad8c558de9b4f189b4e68",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Airbari",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

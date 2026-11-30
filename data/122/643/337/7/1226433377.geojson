@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141429659958: \"e3223ed4-799b-4c9c-a5ef-a852f615db34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742892
+        "gn:id":6742892,
+        "ovtr:id":"e3223ed4-799b-4c9c-a5ef-a852f615db34"
     },
     "wof:country":"ID",
     "wof:geomhash":"7f9acf5dface87a100cb3af25cb57923",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukoh Satu",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

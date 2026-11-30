@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636577800013: \"c3d8d7ff-5b11-4afc-8050-a1d059df135f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626153
+        "gn:id":1626153,
+        "ovtr:id":"c3d8d7ff-5b11-4afc-8050-a1d059df135f"
     },
     "wof:country":"ID",
     "wof:geomhash":"2381f0643f0f234a61b0da87aeec5691",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberkalong",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

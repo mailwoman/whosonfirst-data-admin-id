@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625541807054: \"6833395a-a81d-4a61-b97f-2cb04357892c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6603860
+        "gn:id":6603860,
+        "ovtr:id":"6833395a-a81d-4a61-b97f-2cb04357892c"
     },
     "wof:country":"ID",
     "wof:geomhash":"b7e60e7c35bfd35cacaa0da700c80897",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondokaso Tengah",
     "wof:parent_id":102072855,
     "wof:placetype":"locality",

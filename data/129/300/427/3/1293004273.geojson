@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833421526859: \"c7b7807c-43a5-47ac-952d-e987a5b01cef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704122
+        "gn:id":6704122,
+        "ovtr:id":"c7b7807c-43a5-47ac-952d-e987a5b01cef"
     },
     "wof:country":"ID",
     "wof:geomhash":"9155d7f8cf26b7bef283b2f7e5f0ed20",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulon Aleung",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

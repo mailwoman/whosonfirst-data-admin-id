@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492689597482: \"07ae196b-d552-41db-8fd6-481975e4174b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214642
+        "gn:id":1214642,
+        "ovtr:id":"07ae196b-d552-41db-8fd6-481975e4174b"
     },
     "wof:country":"ID",
     "wof:geomhash":"74faa0317130f2bdb87c7af54b85bd0f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krueng Lingka Barat",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

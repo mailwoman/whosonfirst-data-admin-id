@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990392271063: \"9fce3474-3c75-4b22-b515-36b3b0836bbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702708
+        "gn:id":6702708,
+        "ovtr:id":"9fce3474-3c75-4b22-b515-36b3b0836bbc"
     },
     "wof:country":"ID",
     "wof:geomhash":"ef9bde0da8a6c9588590dccfe28b0c7d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukaramebawah",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

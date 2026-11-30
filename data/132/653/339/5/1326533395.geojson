@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552109988004: \"e9dfa3af-1c52-4250-999f-73639cd2c1ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719102
+        "gn:id":6719102,
+        "ovtr:id":"e9dfa3af-1c52-4250-999f-73639cd2c1ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e82f699929be1292829d1586a7aff6e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paloh Punti",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954516976237: \"60af8dc2-61ea-4855-bd6e-e4cc5487eadc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1903273
+        "gn:id":1903273,
+        "ovtr:id":"60af8dc2-61ea-4855-bd6e-e4cc5487eadc"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d62e3e8c0c6f8d5f20bb0f14090366f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngembo",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

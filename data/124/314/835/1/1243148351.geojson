@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375762354089: \"d2dfed4a-7ea2-48f5-81c0-652a13ce09b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7335962
+        "gn:id":7335962,
+        "ovtr:id":"d2dfed4a-7ea2-48f5-81c0-652a13ce09b9"
     },
     "wof:country":"ID",
     "wof:geomhash":"56a99ff06535a0e9586b5624b2eca8eb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batukantar",
     "wof:parent_id":102073147,
     "wof:placetype":"locality",

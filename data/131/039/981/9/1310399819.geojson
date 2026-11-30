@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178487320335: \"a2e4b07d-21ac-44f6-a7a0-d8938300e883\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6370642
+        "gn:id":6370642,
+        "ovtr:id":"a2e4b07d-21ac-44f6-a7a0-d8938300e883"
     },
     "wof:country":"ID",
     "wof:geomhash":"619e2c58133ea1b2c4102cab90791c7a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pengempon",
     "wof:parent_id":102072921,
     "wof:placetype":"locality",

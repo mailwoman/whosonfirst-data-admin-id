@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471355260209: \"d75807d9-ad2a-4eff-942e-9e143816e7ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508399
+        "gn:id":8508399,
+        "ovtr:id":"d75807d9-ad2a-4eff-942e-9e143816e7ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"6bd14320b4e93e883df3fd4e2f11638c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulaktembaga",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

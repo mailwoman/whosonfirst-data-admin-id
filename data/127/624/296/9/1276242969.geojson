@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041782244768: \"b34215e3-4913-4efd-87c5-6272cd575fb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1650204
+        "gn:id":1650204,
+        "ovtr:id":"b34215e3-4913-4efd-87c5-6272cd575fb7"
     },
     "wof:country":"ID",
     "wof:geomhash":"822958730ea41b05f3bf5329d589e820",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjarrejo",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061967684210: \"7a73667d-bb6a-41bc-8219-7f2f68840200\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8776451
+        "gn:id":8776451,
+        "ovtr:id":"7a73667d-bb6a-41bc-8219-7f2f68840200"
     },
     "wof:country":"ID",
     "wof:geomhash":"211edc52949d252118c891fdb869b9d9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kenalibesar",
     "wof:parent_id":102073101,
     "wof:placetype":"locality",

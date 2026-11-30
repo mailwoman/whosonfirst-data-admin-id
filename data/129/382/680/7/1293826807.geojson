@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350761610600: \"223e3f3a-95ef-43ed-bb4d-adae5bd8bcd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7061321
+        "gn:id":7061321,
+        "ovtr:id":"223e3f3a-95ef-43ed-bb4d-adae5bd8bcd2"
     },
     "wof:country":"ID",
     "wof:geomhash":"b2cb06e60292925ccab80c7d73830276",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungbaru",
     "wof:parent_id":102073531,
     "wof:placetype":"locality",

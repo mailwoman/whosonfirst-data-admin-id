@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834220815020: \"1ee9df55-390b-446c-88d9-2b796cb5c88a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6740080
+        "gn:id":6740080,
+        "ovtr:id":"1ee9df55-390b-446c-88d9-2b796cb5c88a"
     },
     "wof:country":"ID",
     "wof:geomhash":"db8cd122c0a4fdc7cdda9ba08635a6c4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakalam",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

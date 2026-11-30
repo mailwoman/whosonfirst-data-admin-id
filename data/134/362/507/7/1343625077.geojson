@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698776585536: \"0e5e8d2e-8544-40e1-8fc8-0e0cd9d1fc1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7056663
+        "gn:id":7056663,
+        "ovtr:id":"0e5e8d2e-8544-40e1-8fc8-0e0cd9d1fc1c"
     },
     "wof:country":"ID",
     "wof:geomhash":"04e427041e1f08f62d948f3cc25ac612",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tonjang",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113154736581: \"5f11f0dd-12c5-4c0c-ba7e-c3f89309786e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8423356
+        "gn:id":8423356,
+        "ovtr:id":"5f11f0dd-12c5-4c0c-ba7e-c3f89309786e"
     },
     "wof:country":"ID",
     "wof:geomhash":"a01aa1f38757866a2e1b09ba2fc3f174",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dundungan",
     "wof:parent_id":102072703,
     "wof:placetype":"locality",

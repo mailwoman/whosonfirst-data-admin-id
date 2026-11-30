@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356895810256: \"269aeb97-2993-4300-a25a-213a3ff6c174\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410173
+        "gn:id":6410173,
+        "ovtr:id":"269aeb97-2993-4300-a25a-213a3ff6c174"
     },
     "wof:country":"ID",
     "wof:geomhash":"3d38cbf648755c1bec6afee9ebc9402b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godang",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

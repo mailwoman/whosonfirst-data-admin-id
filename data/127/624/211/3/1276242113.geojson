@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439730482731: \"a91d3e4e-1b3c-4db3-8381-120631aa557d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728005
+        "gn:id":6728005,
+        "ovtr:id":"a91d3e4e-1b3c-4db3-8381-120631aa557d"
     },
     "wof:country":"ID",
     "wof:geomhash":"b122ad263ef5a4036f0072aa463b11ee",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lancok Ulim",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

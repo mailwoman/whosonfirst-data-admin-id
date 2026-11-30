@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696832141069: \"953b92e3-dc46-48c9-a497-2241de1329de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733131
+        "gn:id":6733131,
+        "ovtr:id":"953b92e3-dc46-48c9-a497-2241de1329de"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a501961b7eed31861a0bca8a2709928",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parasangangberu",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

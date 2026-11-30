@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281798398913: \"bf290c73-bd32-43da-8311-c8a7f3d42d68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706084
+        "gn:id":6706084,
+        "ovtr:id":"bf290c73-bd32-43da-8311-c8a7f3d42d68"
     },
     "wof:country":"ID",
     "wof:geomhash":"49bf0be292e5f9923480740c92e4a406",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pertumbukan",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

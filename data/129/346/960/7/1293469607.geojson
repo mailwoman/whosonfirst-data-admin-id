@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661204062346: \"0bac47ff-cadb-4533-b717-8e79fbf806c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8551188
+        "gn:id":8551188,
+        "ovtr:id":"0bac47ff-cadb-4533-b717-8e79fbf806c4"
     },
     "wof:country":"ID",
     "wof:geomhash":"45a48d017d7364377aa3ff4f9dd8a021",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamajung",
     "wof:parent_id":102073565,
     "wof:placetype":"locality",

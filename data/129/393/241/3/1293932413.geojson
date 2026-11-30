@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958865615906: \"555610d8-9c2e-419a-bc07-53acf2c0ac40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467307
+        "gn:id":8467307,
+        "ovtr:id":"555610d8-9c2e-419a-bc07-53acf2c0ac40"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd136ec11a78a43b3e2488c1e932e07a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukrumbai",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

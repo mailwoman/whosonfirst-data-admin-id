@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389838443808: \"fb46d12c-8470-4f50-a459-1331f77414d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1650604
+        "gn:id":1650604,
+        "ovtr:id":"fb46d12c-8470-4f50-a459-1331f77414d9"
     },
     "wof:country":"ID",
     "wof:geomhash":"59c1a4c82dec1fbec122255af0094d16",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaikarangan",
     "wof:parent_id":102073327,
     "wof:placetype":"locality",

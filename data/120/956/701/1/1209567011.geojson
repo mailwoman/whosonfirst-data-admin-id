@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179939412785: \"67c7349e-387b-47dc-8ea4-3c3103ea95d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639511
+        "gn:id":1639511,
+        "ovtr:id":"67c7349e-387b-47dc-8ea4-3c3103ea95d2"
     },
     "wof:country":"ID",
     "wof:geomhash":"849fa91e0287100ceaf17fdd1947a6c5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotaintan",
     "wof:parent_id":1108796925,
     "wof:placetype":"locality",

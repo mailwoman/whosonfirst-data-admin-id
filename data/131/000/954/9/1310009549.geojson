@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036076373698: \"040bad75-a8f7-4199-b497-932784fce09a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8571807
+        "gn:id":8571807,
+        "ovtr:id":"040bad75-a8f7-4199-b497-932784fce09a"
     },
     "wof:country":"ID",
     "wof:geomhash":"69f70a62a14df71e53146ab818884c3b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jagongjeget",
     "wof:parent_id":102072605,
     "wof:placetype":"locality",

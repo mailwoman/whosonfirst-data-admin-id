@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668074448490: \"abe4ca48-7890-40ab-b8c1-9d8aaa915603\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8529271
+        "gn:id":8529271,
+        "ovtr:id":"abe4ca48-7890-40ab-b8c1-9d8aaa915603"
     },
     "wof:country":"ID",
     "wof:geomhash":"bd8a6dabbdfa9a3bb68f19d9788cc565",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petardalam",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418349117629: \"16c20b2e-200b-4559-9716-ed878d9f0e86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6409222
+        "gn:id":6409222,
+        "ovtr:id":"16c20b2e-200b-4559-9716-ed878d9f0e86"
     },
     "wof:country":"ID",
     "wof:geomhash":"ea5b78d8e863c2ae90e33c4c66bd65fc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gontomanyu",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

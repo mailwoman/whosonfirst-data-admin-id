@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364115345203: \"b46303a3-41c1-4144-87bc-9d533a034e83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6584420
+        "gn:id":6584420,
+        "ovtr:id":"b46303a3-41c1-4144-87bc-9d533a034e83"
     },
     "wof:country":"ID",
     "wof:geomhash":"b09ad667960781e4d8d1259b7170598e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Margasih",
     "wof:parent_id":102072949,
     "wof:placetype":"locality",

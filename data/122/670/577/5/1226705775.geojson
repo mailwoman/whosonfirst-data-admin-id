@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149049828479: \"f0971338-3ed1-4fbb-84a0-3ba08995f3a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104217
+        "gn:id":7104217,
+        "ovtr:id":"f0971338-3ed1-4fbb-84a0-3ba08995f3a3"
     },
     "wof:country":"ID",
     "wof:geomhash":"85ee864d731ecaea1bc46220fa809882",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taratakbancah",
     "wof:parent_id":102072835,
     "wof:placetype":"locality",

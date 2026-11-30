@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382634924523: \"6aad93f2-d169-426c-b506-dd5a768c1b82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6581566
+        "gn:id":6581566,
+        "ovtr:id":"6aad93f2-d169-426c-b506-dd5a768c1b82"
     },
     "wof:country":"ID",
     "wof:geomhash":"d739cc7eb5122cc11045300e14634b21",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bunihayu",
     "wof:parent_id":102073295,
     "wof:placetype":"locality",

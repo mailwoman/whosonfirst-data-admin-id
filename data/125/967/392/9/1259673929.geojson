@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099759989671: \"3453d85d-228c-4f0d-9fc9-48b8f744ab90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410554
+        "gn:id":6410554,
+        "ovtr:id":"3453d85d-228c-4f0d-9fc9-48b8f744ab90"
     },
     "wof:country":"ID",
     "wof:geomhash":"0a2b7afb84cf79667041e2407af5e6df",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngledok",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

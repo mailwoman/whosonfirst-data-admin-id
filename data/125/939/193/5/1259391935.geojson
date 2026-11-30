@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472409697984: \"2612ac0b-c6ce-4a76-9cf9-dab61f0576e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701164
+        "gn:id":6701164,
+        "ovtr:id":"2612ac0b-c6ce-4a76-9cf9-dab61f0576e5"
     },
     "wof:country":"ID",
     "wof:geomhash":"62d1680b3115a8ab74f91f74f819a652",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gugajah",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625650229866: \"97d78451-9eb4-46f1-92e8-4478b05df0eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700900
+        "gn:id":6700900,
+        "ovtr:id":"97d78451-9eb4-46f1-92e8-4478b05df0eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"d0cccefe6d7e3ae7493970b24ee24f5b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klieng Cot Aron",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

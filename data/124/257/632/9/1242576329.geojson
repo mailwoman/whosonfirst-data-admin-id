@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275685717478: \"cccce4ff-18ab-45c2-8338-141fce760981\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467219
+        "gn:id":8467219,
+        "ovtr:id":"cccce4ff-18ab-45c2-8338-141fce760981"
     },
     "wof:country":"ID",
     "wof:geomhash":"57c29f162f456b9ca0acd31ccd68be28",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangsegagah",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

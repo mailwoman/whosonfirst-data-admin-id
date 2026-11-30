@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113071311487: \"8ff00bc6-bed0-4b9d-a7e9-787c97e03f2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705437
+        "gn:id":6705437,
+        "ovtr:id":"8ff00bc6-bed0-4b9d-a7e9-787c97e03f2a"
     },
     "wof:country":"ID",
     "wof:geomhash":"a8707e2789293552f5358bbdc39c5eec",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simpang Tiga Jongar",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

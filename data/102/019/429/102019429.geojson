@@ -13,6 +13,16 @@
     "iso:country":"ID",
     "lbl:latitude":-1.79048,
     "lbl:longitude":100.772095,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102019429 name=Nepenthes \u00d7 kuchingensis language=tha privateuse=preferred: \"These are the Latin and Chinese names of a pitcher-plant hybrid, not of a place.\"",
+            "property":"name:tha_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102019429 name=\u53e4\u664b\u732a\u7b3c\u8349 language=zho privateuse=preferred: \"These are the Latin and Chinese names of a pitcher-plant hybrid, not of a place.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mps:latitude":-1.79048,
     "mps:longitude":100.772095,
     "mz:hierarchy_label":1,
@@ -20,14 +30,8 @@
     "name:ind_x_preferred":[
         "Kabupaten Pesisir Selatan"
     ],
-    "name:tha_x_preferred":[
-        "Nepenthes \u00d7 kuchingensis"
-    ],
     "name:unk_x_variant":[
         "Pasisir"
-    ],
-    "name:zho_x_preferred":[
-        "\u53e4\u664b\u732a\u7b3c\u8349"
     ],
     "qs:a1":"*",
     "qs:a1r":"*",
@@ -78,7 +82,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614713007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabupaten Pesisir Selatan",
     "wof:parent_id":102072853,
     "wof:placetype":"locality",

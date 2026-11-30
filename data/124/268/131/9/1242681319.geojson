@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607120963420: \"6f8fa599-c943-4a13-9f90-c117114b4037\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711616
+        "gn:id":6711616,
+        "ovtr:id":"6f8fa599-c943-4a13-9f90-c117114b4037"
     },
     "wof:country":"ID",
     "wof:geomhash":"9b94f5a53c3cf35aa5492a847c3e05eb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pante Rakyat",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627324195457: \"901c4310-8e9b-4028-becb-a44785c1b308\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6923421
+        "gn:id":6923421,
+        "ovtr:id":"901c4310-8e9b-4028-becb-a44785c1b308"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ccdc1f1ee7ecefbc23061916c8d0aee",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makalekuhe",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

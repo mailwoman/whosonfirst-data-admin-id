@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255925445611: \"7b966fca-69b6-4a02-a424-1f1be1957c98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706339
+        "gn:id":6706339,
+        "ovtr:id":"7b966fca-69b6-4a02-a424-1f1be1957c98"
     },
     "wof:country":"ID",
     "wof:geomhash":"8c69c06f6f30049628a7a6fbef8c1b9e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lambaro Tunong",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

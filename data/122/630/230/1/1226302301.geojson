@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214932143035: \"da860201-0183-4130-a014-d06af04c5d4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8506451
+        "gn:id":8506451,
+        "ovtr:id":"da860201-0183-4130-a014-d06af04c5d4e"
     },
     "wof:country":"ID",
     "wof:geomhash":"2246b5cd429e40b5b6fa8f0dc4796f85",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangwaru",
     "wof:parent_id":102073247,
     "wof:placetype":"locality",

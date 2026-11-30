@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678289869913: \"d53af0de-2736-4d9d-a266-f3e8ef13c3f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6597005
+        "gn:id":6597005,
+        "ovtr:id":"d53af0de-2736-4d9d-a266-f3e8ef13c3f8"
     },
     "wof:country":"ID",
     "wof:geomhash":"419face8a719c09e921c227ae6c03d92",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjarwaru",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847428117120: \"e240c934-107c-411e-872b-236db918436b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562379
+        "gn:id":6562379,
+        "ovtr:id":"e240c934-107c-411e-872b-236db918436b"
     },
     "wof:country":"ID",
     "wof:geomhash":"ff1cfa38af872feaa4a296b75205bbf2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bojongireng Utara",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

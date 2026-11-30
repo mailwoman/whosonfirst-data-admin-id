@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720129997388: \"aeceaa97-9e8d-4b20-b6e5-761a16cd74a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6820521
+        "gn:id":6820521,
+        "ovtr:id":"aeceaa97-9e8d-4b20-b6e5-761a16cd74a1"
     },
     "wof:country":"ID",
     "wof:geomhash":"7207885d720b6606d38ece6f54b6f8b1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukuharum",
     "wof:parent_id":102073297,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852290155794: \"c98a1182-936f-42d2-b820-55a177389bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6765011
+        "gn:id":6765011,
+        "ovtr:id":"c98a1182-936f-42d2-b820-55a177389bfe"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd8571d8e1646696088b8637e7904484",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambur",
     "wof:parent_id":102073519,
     "wof:placetype":"locality",

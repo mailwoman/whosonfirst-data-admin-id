@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025659427020: \"08dc8efc-67ed-4fa3-bfc1-09540e0111fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721038
+        "gn:id":6721038,
+        "ovtr:id":"08dc8efc-67ed-4fa3-bfc1-09540e0111fa"
     },
     "wof:country":"ID",
     "wof:geomhash":"82b8278c6c5b669088a8b13b4a694ee7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batang Terap",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

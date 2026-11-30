@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106779296734: \"b1f9441b-016d-4f71-be52-3992c577adda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6750834
+        "gn:id":6750834,
+        "ovtr:id":"b1f9441b-016d-4f71-be52-3992c577adda"
     },
     "wof:country":"ID",
     "wof:geomhash":"faafdc3c8b627a8f08b3cb2402d37e9f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlogocino Timur",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

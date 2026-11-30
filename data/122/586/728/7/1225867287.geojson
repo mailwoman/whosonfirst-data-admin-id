@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906102997265: \"2b3848a0-360a-457f-bebf-5df3103bd6d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8776483
+        "gn:id":8776483,
+        "ovtr:id":"2b3848a0-360a-457f-bebf-5df3103bd6d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"a223d469a45f70a10ae86b587a3ecf22",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiaur",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

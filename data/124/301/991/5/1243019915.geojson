@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221170113261: \"a6a13a52-f58d-4448-94cb-676287492066\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624716
+        "gn:id":1624716,
+        "ovtr:id":"a6a13a52-f58d-4448-94cb-676287492066"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8c58724d99eab2762560143893ba5e9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarantang",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

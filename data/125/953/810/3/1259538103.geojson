@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223565679044: \"ca27887d-21ed-42bc-912f-7b31c2808b77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611833
+        "gn:id":8611833,
+        "ovtr:id":"ca27887d-21ed-42bc-912f-7b31c2808b77"
     },
     "wof:country":"ID",
     "wof:geomhash":"ab2d7fe8333934ebebef8a07a0c41670",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutarajalamo",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

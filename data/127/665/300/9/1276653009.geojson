@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679099201079: \"d70093c4-bd8c-4453-ae04-d296f6bc2eca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963579
+        "gn:id":1963579,
+        "ovtr:id":"d70093c4-bd8c-4453-ae04-d296f6bc2eca"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b6e1b910850fedab5dd9816ea49743b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polosiri",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

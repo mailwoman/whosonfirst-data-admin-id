@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207669329968: \"249e4447-6c03-4877-97fb-d3f80b695c9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7083567
+        "gn:id":7083567,
+        "ovtr:id":"249e4447-6c03-4877-97fb-d3f80b695c9f"
     },
     "wof:country":"ID",
     "wof:geomhash":"f2323c252d45a2b5fb3ba28799e6600d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberpinang",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

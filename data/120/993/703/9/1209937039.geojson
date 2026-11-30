@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861206273850: \"1f631911-8000-4f2a-8ff7-a738a262894e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252416
+        "gn:id":6252416,
+        "ovtr:id":"1f631911-8000-4f2a-8ff7-a738a262894e"
     },
     "wof:country":"ID",
     "wof:geomhash":"e5fa0005630bceceea1bbc5414333a8a",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanggrahan",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

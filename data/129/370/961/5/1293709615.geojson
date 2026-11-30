@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956712736690: \"42183b03-da52-47a7-84ec-2a7ce2d8f970\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6391099
+        "gn:id":6391099,
+        "ovtr:id":"42183b03-da52-47a7-84ec-2a7ce2d8f970"
     },
     "wof:country":"ID",
     "wof:geomhash":"87a700101a4a80f315bb330ac02b02be",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukuhbenda",
     "wof:parent_id":102073417,
     "wof:placetype":"locality",

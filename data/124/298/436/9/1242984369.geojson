@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772952246215: \"48b8f92e-fb4f-4f5e-8300-f94099ac921f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215571
+        "gn:id":1215571,
+        "ovtr:id":"48b8f92e-fb4f-4f5e-8300-f94099ac921f"
     },
     "wof:country":"ID",
     "wof:geomhash":"1a9d6d976c54b47da21527c7f06998af",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aneuk Laot",
     "wof:parent_id":102072873,
     "wof:placetype":"locality",

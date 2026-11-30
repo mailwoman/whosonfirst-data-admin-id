@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598215228338: \"b5cb193d-fd9f-42a3-95bb-1edf37387fe0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8608735
+        "gn:id":8608735,
+        "ovtr:id":"b5cb193d-fd9f-42a3-95bb-1edf37387fe0"
     },
     "wof:country":"ID",
     "wof:geomhash":"8eaff2b88e8bd38ce452408e81465e32",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaradilam",
     "wof:parent_id":1108796925,
     "wof:placetype":"locality",

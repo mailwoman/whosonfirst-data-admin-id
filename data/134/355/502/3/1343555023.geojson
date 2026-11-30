@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071089217340: \"a8cc55fc-3556-47b4-aaf0-a0cda779373d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6760745
+        "gn:id":6760745,
+        "ovtr:id":"a8cc55fc-3556-47b4-aaf0-a0cda779373d"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e0ff0ab02b58c3c0906243f0a37e0d2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Satrian",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

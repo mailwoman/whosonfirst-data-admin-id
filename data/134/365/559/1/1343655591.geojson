@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227395652369: \"d02da146-585b-4e74-8f5b-645846bf0d41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410924
+        "gn:id":6410924,
+        "ovtr:id":"d02da146-585b-4e74-8f5b-645846bf0d41"
     },
     "wof:country":"ID",
     "wof:geomhash":"e6beb8236c29fdf5d192a135304e4f97",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nimbosambiroto",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

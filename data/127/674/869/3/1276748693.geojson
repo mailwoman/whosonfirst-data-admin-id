@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196662929941: \"0c4b827f-d390-4346-b23f-39752165c64e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6831106
+        "gn:id":6831106,
+        "ovtr:id":"0c4b827f-d390-4346-b23f-39752165c64e"
     },
     "wof:country":"ID",
     "wof:geomhash":"254fcd01d27abf3b58de12c0046d3977",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberejo",
     "wof:parent_id":102073487,
     "wof:placetype":"locality",

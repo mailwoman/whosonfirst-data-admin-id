@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204416840884: \"633c19f3-f071-4699-8ae9-bc80b44e1146\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705591
+        "gn:id":6705591,
+        "ovtr:id":"633c19f3-f071-4699-8ae9-bc80b44e1146"
     },
     "wof:country":"ID",
     "wof:geomhash":"26b2288905801e6a2c2b46981a4f4455",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lawa Batu",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

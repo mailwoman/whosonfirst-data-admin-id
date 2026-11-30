@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817169536230: \"23092617-8196-4d01-a327-e955489745ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1899874
+        "gn:id":1899874,
+        "ovtr:id":"23092617-8196-4d01-a327-e955489745ec"
     },
     "wof:country":"ID",
     "wof:geomhash":"806b27d760a6e93ddd4e3d28fcbb727a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulalupak",
     "wof:parent_id":102072867,
     "wof:placetype":"locality",

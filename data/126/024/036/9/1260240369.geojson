@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898822152931: \"4bfbd998-257e-4ef7-ab21-941495bb3935\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6966842
+        "gn:id":6966842,
+        "ovtr:id":"4bfbd998-257e-4ef7-ab21-941495bb3935"
     },
     "wof:country":"ID",
     "wof:geomhash":"25b812b6df3ae22933808cb8beb269af",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondingponding",
     "wof:parent_id":102073435,
     "wof:placetype":"locality",

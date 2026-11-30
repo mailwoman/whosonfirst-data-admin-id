@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552974258055: \"f6394343-2dac-4f29-94ce-bcfa1255fb2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718553
+        "gn:id":6718553,
+        "ovtr:id":"f6394343-2dac-4f29-94ce-bcfa1255fb2e"
     },
     "wof:country":"ID",
     "wof:geomhash":"3b3d09df7df869eeb4ff0769c124e87f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640675,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Bidok",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

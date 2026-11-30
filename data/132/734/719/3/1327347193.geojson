@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311669111668: \"4ad6db3d-7829-4907-baca-6db8111ccd07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1471151
+        "gn:id":1471151,
+        "ovtr:id":"4ad6db3d-7829-4907-baca-6db8111ccd07"
     },
     "wof:country":"ID",
     "wof:geomhash":"4bff78da6f2084a7b6017d64ebc8f749",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alu Abe",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

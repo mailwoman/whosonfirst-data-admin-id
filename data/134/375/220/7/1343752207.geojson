@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862605935487: \"6d9c7214-15a8-42a3-8ff6-8b32d5b8aa3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6829944
+        "gn:id":6829944,
+        "ovtr:id":"6d9c7214-15a8-42a3-8ff6-8b32d5b8aa3c"
     },
     "wof:country":"ID",
     "wof:geomhash":"71e750ca90f2e1d42314bb15539a9f50",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelurahan",
     "wof:parent_id":102072973,
     "wof:placetype":"locality",

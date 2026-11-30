@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929184569549: \"f79d41b7-e638-4320-abe5-506ce4f7bf2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972080
+        "gn:id":1972080,
+        "ovtr:id":"f79d41b7-e638-4320-abe5-506ce4f7bf2e"
     },
     "wof:country":"ID",
     "wof:geomhash":"98da8aa1818ea64b2ebca2993852c6e1",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manggirsari",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

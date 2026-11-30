@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636819039615: \"a5cd47b7-ca78-401a-a7f6-fd44ac240c0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7426704
+        "gn:id":7426704,
+        "ovtr:id":"a5cd47b7-ca78-401a-a7f6-fd44ac240c0c"
     },
     "wof:country":"ID",
     "wof:geomhash":"ca44aee2d9ac0272bb76a9040cbaee64",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walolangga",
     "wof:parent_id":102073235,
     "wof:placetype":"locality",

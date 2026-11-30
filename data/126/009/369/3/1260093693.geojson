@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909423558304: \"6f7c2a54-77bc-4b4c-b033-b670d3e4fa2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714746
+        "gn:id":6714746,
+        "ovtr:id":"6f7c2a54-77bc-4b4c-b033-b670d3e4fa2d"
     },
     "wof:country":"ID",
     "wof:geomhash":"7076d05a37ccadced0f73916e504713f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aluw Kumbang A",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

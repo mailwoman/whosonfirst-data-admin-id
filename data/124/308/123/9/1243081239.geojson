@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855943236779: \"84c11f00-92fb-44d3-869a-fc2776845e2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728199
+        "gn:id":6728199,
+        "ovtr:id":"84c11f00-92fb-44d3-869a-fc2776845e2f"
     },
     "wof:country":"ID",
     "wof:geomhash":"eb9591587db7c076be620eb8d18cd7d8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uteuenkruet",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

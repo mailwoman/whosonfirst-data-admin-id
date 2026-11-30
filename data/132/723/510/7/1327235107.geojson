@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751142703807: \"5e0512c6-85c4-44ae-879d-27b1d6cb26fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701717
+        "gn:id":6701717,
+        "ovtr:id":"5e0512c6-85c4-44ae-879d-27b1d6cb26fe"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ef8ed3c69675dad8a2f153ca2154b4b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Senaloh",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

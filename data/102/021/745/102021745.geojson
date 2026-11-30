@@ -14,6 +14,12 @@
     "iso:country":"ID",
     "lbl:latitude":2.591889,
     "lbl:longitude":95.971069,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000132037610: \"4949c426-8666-43d8-b4c6-2508666b08f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":2.591889,
     "mps:longitude":95.971069,
     "mz:hierarchy_label":1,
@@ -42,7 +48,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6720463,
-        "gp:id":1047681
+        "gp:id":1047681,
+        "ovtr:id":"4949c426-8666-43d8-b4c6-2508666b08f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"e2385611c092847e340062721eb3d4d4",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614714204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Air",
     "wof:parent_id":102072755,
     "wof:placetype":"locality",

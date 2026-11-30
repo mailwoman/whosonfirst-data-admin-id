@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916239745647: \"1c263326-2a24-4131-a848-7d406fcb0f33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721156
+        "gn:id":6721156,
+        "ovtr:id":"1c263326-2a24-4131-a848-7d406fcb0f33"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d86e9ec364f218136fe5a0585503d7a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Sundak",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

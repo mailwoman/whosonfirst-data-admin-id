@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154474717504: \"3bc7753a-9b8d-4201-8983-002f26da5520\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715513
+        "gn:id":6715513,
+        "ovtr:id":"3bc7753a-9b8d-4201-8983-002f26da5520"
     },
     "wof:country":"ID",
     "wof:geomhash":"060251d95d40fe593d90675ccfe29322",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brohol",
     "wof:parent_id":102072941,
     "wof:placetype":"locality",

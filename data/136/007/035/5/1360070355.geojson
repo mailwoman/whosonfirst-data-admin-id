@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338043919116: \"985f7a2e-1b0a-4a7b-b628-67c0fd084d0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7034592
+        "gn:id":7034592,
+        "ovtr:id":"985f7a2e-1b0a-4a7b-b628-67c0fd084d0c"
     },
     "wof:country":"ID",
     "wof:geomhash":"a93f92f31f26a3c03bd87180244f44fc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelampok",
     "wof:parent_id":102073533,
     "wof:placetype":"locality",

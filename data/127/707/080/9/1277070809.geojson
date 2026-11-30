@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279579073885: \"d69b5823-f1ba-4658-bb7c-4eaa32faf9d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7375515
+        "gn:id":7375515,
+        "ovtr:id":"d69b5823-f1ba-4658-bb7c-4eaa32faf9d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"b295f19cce198d1f0ddabefb98b05b98",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sono Kidul",
     "wof:parent_id":102073309,
     "wof:placetype":"locality",

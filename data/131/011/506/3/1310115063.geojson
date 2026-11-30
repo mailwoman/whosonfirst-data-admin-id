@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558407587672: \"07adf1fe-79ea-4018-81b7-d6fd06d22390\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703943
+        "gn:id":6703943,
+        "ovtr:id":"07adf1fe-79ea-4018-81b7-d6fd06d22390"
     },
     "wof:country":"ID",
     "wof:geomhash":"1afcee8e70f22e195a3d72e5b74bfe46",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Rambat",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

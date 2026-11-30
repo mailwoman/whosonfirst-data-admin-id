@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180770362471: \"6e306252-368c-4117-88a9-e139456aa42f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1621296
+        "gn:id":1621296,
+        "ovtr:id":"6e306252-368c-4117-88a9-e139456aa42f"
     },
     "wof:country":"ID",
     "wof:geomhash":"c14902f557e2bf61fb4121f68892fb46",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wurakendik",
     "wof:parent_id":102073049,
     "wof:placetype":"locality",

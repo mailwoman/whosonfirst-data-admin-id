@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684292500692: \"665b254d-daad-471c-b52f-6f5156be3d60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526807
+        "gn:id":8526807,
+        "ovtr:id":"665b254d-daad-471c-b52f-6f5156be3d60"
     },
     "wof:country":"ID",
     "wof:geomhash":"cda5d019578b80d0a7edb5baaf7e95b3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuklintang",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

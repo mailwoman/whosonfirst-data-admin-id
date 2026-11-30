@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846017095018: \"d3a8c552-2082-42c8-9529-b980d255ba6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1471717
+        "gn:id":1471717,
+        "ovtr:id":"d3a8c552-2082-42c8-9529-b980d255ba6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4f08451fe98a855fac500457ebaab82",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Uleiu",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

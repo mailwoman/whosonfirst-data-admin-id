@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663145527225: \"64641653-2eca-42c9-be1d-e72390d4595d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9021972
+        "gn:id":9021972,
+        "ovtr:id":"64641653-2eca-42c9-be1d-e72390d4595d"
     },
     "wof:country":"ID",
     "wof:geomhash":"2e6c2c13a8e43b5bb1cc2ac1b2fdef60",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kubupadi",
     "wof:parent_id":1108796797,
     "wof:placetype":"locality",

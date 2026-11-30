@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313150183022: \"f9a676e4-42d7-4161-b17c-cf0bf117040c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714725
+        "gn:id":6714725,
+        "ovtr:id":"f9a676e4-42d7-4161-b17c-cf0bf117040c"
     },
     "wof:country":"ID",
     "wof:geomhash":"b12f6fc7a606420d559f354eb236fe91",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubok Tuha",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

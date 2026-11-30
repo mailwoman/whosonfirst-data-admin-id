@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692227419159: \"0237c523-0b8e-4743-8e1a-caf376ee0013\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705134
+        "gn:id":6705134,
+        "ovtr:id":"0237c523-0b8e-4743-8e1a-caf376ee0013"
     },
     "wof:country":"ID",
     "wof:geomhash":"43979a288250280bca12dc7126e2cd60",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pingkeum Panyang",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

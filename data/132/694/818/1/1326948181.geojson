@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736609522645: \"16b704aa-3ea6-4f51-a319-ba12fc72b95c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640369
+        "gn:id":1640369,
+        "ovtr:id":"16b704aa-3ea6-4f51-a319-ba12fc72b95c"
     },
     "wof:country":"ID",
     "wof:geomhash":"98cfd744311f2ccd7404ac4187ff2adb",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kemuningmuda",
     "wof:parent_id":1108796905,
     "wof:placetype":"locality",

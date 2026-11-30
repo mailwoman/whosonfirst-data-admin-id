@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933467292696: \"4f1f827e-a4c2-4fb3-99da-39495e800163\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713524
+        "gn:id":6713524,
+        "ovtr:id":"4f1f827e-a4c2-4fb3-99da-39495e800163"
     },
     "wof:country":"ID",
     "wof:geomhash":"27512f944af30fb8ff46730cfe12ce80",
@@ -71,7 +78,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanah Merah",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

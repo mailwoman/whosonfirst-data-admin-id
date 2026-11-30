@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281770907154: \"b4e0445f-6486-4ce4-afad-a6f2680354f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651868
+        "gn:id":1651868,
+        "ovtr:id":"b4e0445f-6486-4ce4-afad-a6f2680354f8"
     },
     "wof:country":"ID",
     "wof:geomhash":"843d44c6e3ed5b7331d2bfb5df404183",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aer Besar",
     "wof:parent_id":102073049,
     "wof:placetype":"locality",

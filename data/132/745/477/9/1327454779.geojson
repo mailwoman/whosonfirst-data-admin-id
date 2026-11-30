@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634559814465: \"7ee4c08e-9a1f-4702-aac2-bd71608b9428\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1962721
+        "gn:id":1962721,
+        "ovtr:id":"7ee4c08e-9a1f-4702-aac2-bd71608b9428"
     },
     "wof:country":"ID",
     "wof:geomhash":"cb79d488251d400aa484925b376e28b8",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Termidi",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597768719180: \"b512ee4e-4f83-471c-a3e7-7848f4eac331\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454261
+        "gn:id":8454261,
+        "ovtr:id":"b512ee4e-4f83-471c-a3e7-7848f4eac331"
     },
     "wof:country":"ID",
     "wof:geomhash":"aca356a3eb0b06450e0afe68557a0c83",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanggalo",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

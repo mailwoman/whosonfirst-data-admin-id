@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686225692342: \"73a52bc7-77bc-4dce-91e2-7d7b92d93d1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716252
+        "gn:id":6716252,
+        "ovtr:id":"73a52bc7-77bc-4dce-91e2-7d7b92d93d1a"
     },
     "wof:country":"ID",
     "wof:geomhash":"95d73c7db9393d506e38e1d90045cb87",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642423,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahdamar",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

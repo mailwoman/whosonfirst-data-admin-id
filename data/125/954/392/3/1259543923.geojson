@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099609944051: \"2b6fbbea-92fa-4e9d-a8cf-c1019e167f3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6568995
+        "gn:id":6568995,
+        "ovtr:id":"2b6fbbea-92fa-4e9d-a8cf-c1019e167f3b"
     },
     "wof:country":"ID",
     "wof:geomhash":"be2d8b2ad165ef70d31ef4c82ed7c2c8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangcengkeh",
     "wof:parent_id":102073193,
     "wof:placetype":"locality",

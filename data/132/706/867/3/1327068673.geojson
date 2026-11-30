@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212246789150: \"7212be53-2357-48af-aeb8-d25e54983033\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734338
+        "gn:id":6734338,
+        "ovtr:id":"7212be53-2357-48af-aeb8-d25e54983033"
     },
     "wof:country":"ID",
     "wof:geomhash":"1201271ffdab9701d725d1ae58ed7df0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balluballu",
     "wof:parent_id":102073549,
     "wof:placetype":"locality",

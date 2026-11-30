@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005457182789: \"58acda88-425e-4786-a07b-98b9cb673726\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508836
+        "gn:id":8508836,
+        "ovtr:id":"58acda88-425e-4786-a07b-98b9cb673726"
     },
     "wof:country":"ID",
     "wof:geomhash":"2bb8659aa5dbb463b0c86fa08584fff5",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beringindalam",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",

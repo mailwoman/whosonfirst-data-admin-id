@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951376717640: \"85b64b09-2076-4605-b517-f2fde2a94f9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526801
+        "gn:id":8526801,
+        "ovtr:id":"85b64b09-2076-4605-b517-f2fde2a94f9e"
     },
     "wof:country":"ID",
     "wof:geomhash":"18400b2ccc1acf93ef8ab1b259dd5e8c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangperapat",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

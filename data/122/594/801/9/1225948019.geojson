@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584101350336: \"409e6f1b-b2e9-4446-8e6e-37bf89e34bc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714604
+        "gn:id":6714604,
+        "ovtr:id":"409e6f1b-b2e9-4446-8e6e-37bf89e34bc6"
     },
     "wof:country":"ID",
     "wof:geomhash":"52c573f02a5b59b1ef71208916a06ab1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulee Blang",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

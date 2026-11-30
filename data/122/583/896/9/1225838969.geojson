@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011695269809: \"da54a2b3-0769-430d-b358-00d23a32a75b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6748289
+        "gn:id":6748289,
+        "ovtr:id":"da54a2b3-0769-430d-b358-00d23a32a75b"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f8d2409fac238126a6027a643a647f9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ronggo Kidul",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

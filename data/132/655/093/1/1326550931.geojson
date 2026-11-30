@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218582583368: \"5373a953-eda8-410b-bdf5-f4f275b4ae1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640607
+        "gn:id":1640607,
+        "ovtr:id":"5373a953-eda8-410b-bdf5-f4f275b4ae1b"
     },
     "wof:country":"ID",
     "wof:geomhash":"96387d5f89a276d0d2076ad48f705b73",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kledungkarangdalem",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929805022996: \"4f6c13be-2445-471a-9849-b1d7c9b87686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455978
+        "gn:id":7455978,
+        "ovtr:id":"4f6c13be-2445-471a-9849-b1d7c9b87686"
     },
     "wof:country":"ID",
     "wof:geomhash":"5eb1436c214fe866cb42a4e1e3544f88",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samangawah",
     "wof:parent_id":102073395,
     "wof:placetype":"locality",

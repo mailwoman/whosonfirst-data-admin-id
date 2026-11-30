@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964153164341: \"37cae9f4-12f7-45a3-8d8b-8c496fe4e2c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8077985
+        "gn:id":8077985,
+        "ovtr:id":"37cae9f4-12f7-45a3-8d8b-8c496fe4e2c8"
     },
     "wof:country":"ID",
     "wof:geomhash":"471ab296e44c37ce42fd38f6d61fe688",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cipanjang",
     "wof:parent_id":102073119,
     "wof:placetype":"locality",

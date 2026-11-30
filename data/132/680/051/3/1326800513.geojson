@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395716849517: \"71858c29-403e-40ba-bd96-08053d1eb857\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863261
+        "gn:id":7863261,
+        "ovtr:id":"71858c29-403e-40ba-bd96-08053d1eb857"
     },
     "wof:country":"ID",
     "wof:geomhash":"9169392d3b40ff20fd29aab3f2cc2020",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuguratu",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

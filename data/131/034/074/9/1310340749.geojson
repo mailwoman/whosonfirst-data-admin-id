@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554837467270: \"292fb187-1809-4583-85a6-244dfeb9fa89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6923919
+        "gn:id":6923919,
+        "ovtr:id":"292fb187-1809-4583-85a6-244dfeb9fa89"
     },
     "wof:country":"ID",
     "wof:geomhash":"57299e84ff44296b5917e6632722896a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daripabawah",
     "wof:parent_id":102073137,
     "wof:placetype":"locality",

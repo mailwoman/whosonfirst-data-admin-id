@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736749504115: \"821c6e2d-2fc9-4d8b-8969-05ef5b2c93c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8432609
+        "gn:id":8432609,
+        "ovtr:id":"821c6e2d-2fc9-4d8b-8969-05ef5b2c93c1"
     },
     "wof:country":"ID",
     "wof:geomhash":"5f8f7254b0ffbbdccf80ac16cf45f6d4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sihapaskapas",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

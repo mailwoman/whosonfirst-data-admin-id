@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851039561311: \"42d1e7fa-9793-49ab-aa5c-5105e8e2dfde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640691
+        "gn:id":8640691,
+        "ovtr:id":"42d1e7fa-9793-49ab-aa5c-5105e8e2dfde"
     },
     "wof:country":"ID",
     "wof:geomhash":"516abec427aca6939c422c3f38614ccc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungairambai",
     "wof:parent_id":102073075,
     "wof:placetype":"locality",

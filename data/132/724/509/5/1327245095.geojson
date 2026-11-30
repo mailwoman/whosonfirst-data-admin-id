@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473574686379: \"22a6fa37-25db-42f6-8789-91e54501b054\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707102
+        "gn:id":6707102,
+        "ovtr:id":"22a6fa37-25db-42f6-8789-91e54501b054"
     },
     "wof:country":"ID",
     "wof:geomhash":"ffba2de35ca1f4e390a33bd9f51f3c17",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulamara",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

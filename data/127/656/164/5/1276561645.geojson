@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549875613296: \"aa2e9d0c-886e-4585-8467-2fea9de6966a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6699713
+        "gn:id":6699713,
+        "ovtr:id":"aa2e9d0c-886e-4585-8467-2fea9de6966a"
     },
     "wof:country":"ID",
     "wof:geomhash":"de0da7c96591e3f88ca88d84f68b67f4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelangganggajah",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

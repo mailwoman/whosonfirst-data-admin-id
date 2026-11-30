@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607670974811: \"2f35e8cf-e916-4425-8934-de8f4b050abb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2011800
+        "gn:id":2011800,
+        "ovtr:id":"2f35e8cf-e916-4425-8934-de8f4b050abb"
     },
     "wof:country":"ID",
     "wof:geomhash":"4346b2c9e86d68e996e0629a28df1a1c",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalitengah",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123794661366: \"616549d9-cd05-4852-8a7e-e017d77ce112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8080579
+        "gn:id":8080579,
+        "ovtr:id":"616549d9-cd05-4852-8a7e-e017d77ce112"
     },
     "wof:country":"ID",
     "wof:geomhash":"a4fe9b489df1af79a93d135c9a10515d",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandanrejokrajan",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393487210007: \"51d55bb0-9fee-419b-9d35-370671af51a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734291
+        "gn:id":6734291,
+        "ovtr:id":"51d55bb0-9fee-419b-9d35-370671af51a9"
     },
     "wof:country":"ID",
     "wof:geomhash":"d141f87ba82e8df6b1fb65bcb055a083",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batutambung",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

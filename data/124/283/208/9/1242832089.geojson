@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942719971080: \"936422d9-3873-4c10-89c9-9dfa3860c83d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8563152
+        "gn:id":8563152,
+        "ovtr:id":"936422d9-3873-4c10-89c9-9dfa3860c83d"
     },
     "wof:country":"ID",
     "wof:geomhash":"7a2694a1d718570bd5607234672ed807",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Situgar",
     "wof:parent_id":102073501,
     "wof:placetype":"locality",

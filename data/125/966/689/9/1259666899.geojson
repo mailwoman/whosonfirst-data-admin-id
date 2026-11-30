@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127681461730: \"7519c744-97b8-49c0-8a72-de0a1e608a17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646832
+        "gn:id":8646832,
+        "ovtr:id":"7519c744-97b8-49c0-8a72-de0a1e608a17"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d40f1da7158c53e338916b3fbcfdf0a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bentetualan",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

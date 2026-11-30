@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382270194309: \"c6761328-35dd-43c6-83fa-f6f2cd6a43c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568848
+        "gn:id":8568848,
+        "ovtr:id":"c6761328-35dd-43c6-83fa-f6f2cd6a43c9"
     },
     "wof:country":"ID",
     "wof:geomhash":"98b7db636abd1fc070e1ade9bc7fe2b5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danaubaru",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

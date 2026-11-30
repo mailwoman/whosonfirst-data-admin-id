@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874429663827: \"8d657b37-cdd8-44c0-a927-5cfbb1496e8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8616838
+        "gn:id":8616838,
+        "ovtr:id":"8d657b37-cdd8-44c0-a927-5cfbb1496e8c"
     },
     "wof:country":"ID",
     "wof:geomhash":"05e0bf86e85e1791e58253e9061ec5d3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Bonban",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

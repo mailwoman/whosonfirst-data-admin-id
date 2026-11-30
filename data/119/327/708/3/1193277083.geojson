@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292397835871: \"05eb3b8d-9bfb-45c7-9f3f-0a8e07b230a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1647424
+        "gn:id":1647424,
+        "ovtr:id":"05eb3b8d-9bfb-45c7-9f3f-0a8e07b230a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"fa7a2f9df50881b937d64535f042ed0d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cahayanegeri",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

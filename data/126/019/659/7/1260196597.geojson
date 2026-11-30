@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795462042411: \"0e1d2505-779e-43b2-8c9f-0b1d0169dac4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713009
+        "gn:id":6713009,
+        "ovtr:id":"0e1d2505-779e-43b2-8c9f-0b1d0169dac4"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f1e52468beec3f589b00d53f76664b0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matangsentang",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

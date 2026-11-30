@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895387257819: \"9889b155-58c0-44cd-9029-ea79ecdb7aac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8627349
+        "gn:id":8627349,
+        "ovtr:id":"9889b155-58c0-44cd-9029-ea79ecdb7aac"
     },
     "wof:country":"ID",
     "wof:geomhash":"de15467f936ba3a33bbaebf2ea54cabc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batang Baruhar Julu",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

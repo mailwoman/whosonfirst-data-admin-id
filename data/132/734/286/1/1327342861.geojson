@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459763786881: \"bdce00ee-7c52-480a-af9f-43dd1f1b757b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700831
+        "gn:id":6700831,
+        "ovtr:id":"bdce00ee-7c52-480a-af9f-43dd1f1b757b"
     },
     "wof:country":"ID",
     "wof:geomhash":"94c17d4c2f109b4eb3e1b91fc031c23e",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ateuk Jowo",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

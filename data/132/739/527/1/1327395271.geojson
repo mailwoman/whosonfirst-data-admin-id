@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267032770745: \"bed40547-0fd9-41d7-86cf-3342a93d5231\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649650
+        "gn:id":1649650,
+        "ovtr:id":"bed40547-0fd9-41d7-86cf-3342a93d5231"
     },
     "wof:country":"ID",
     "wof:geomhash":"9788ce8e8f42978055ff0040f0756925",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batu Merah",
     "wof:parent_id":1108796829,
     "wof:placetype":"locality",

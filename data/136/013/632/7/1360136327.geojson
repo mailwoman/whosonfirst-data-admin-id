@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365887897436: \"afd2919c-c548-4e28-a07f-39f2f4fe987e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637135
+        "gn:id":1637135,
+        "ovtr:id":"afd2919c-c548-4e28-a07f-39f2f4fe987e"
     },
     "wof:country":"ID",
     "wof:geomhash":"d47618bd5985643d30979561b991a84c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuksakat",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

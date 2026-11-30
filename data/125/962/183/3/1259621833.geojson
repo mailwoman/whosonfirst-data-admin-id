@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403521116114: \"1d9a9c3d-65c4-41b5-801e-5c0622ed82d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8601340
+        "gn:id":8601340,
+        "ovtr:id":"1d9a9c3d-65c4-41b5-801e-5c0622ed82d4"
     },
     "wof:country":"ID",
     "wof:geomhash":"e284d27de028288d45daedb6e9d98db7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungailakam",
     "wof:parent_id":102073089,
     "wof:placetype":"locality",

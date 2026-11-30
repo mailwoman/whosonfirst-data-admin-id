@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025701836804: \"da69e782-a938-4d67-85de-f40776acf975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624080
+        "gn:id":1624080,
+        "ovtr:id":"da69e782-a938-4d67-85de-f40776acf975"
     },
     "wof:country":"ID",
     "wof:geomhash":"f572c45e81ed48b3a06f1432df05827c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepianlangsat",
     "wof:parent_id":102073369,
     "wof:placetype":"locality",

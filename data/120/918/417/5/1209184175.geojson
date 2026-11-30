@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119487336380: \"ce74a381-3999-4172-848c-85b012b77029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863318
+        "gn:id":7863318,
+        "ovtr:id":"ce74a381-3999-4172-848c-85b012b77029"
     },
     "wof:country":"ID",
     "wof:geomhash":"67e1cb231eae77f3f1ddb8379b64e716",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614721404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberalam",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

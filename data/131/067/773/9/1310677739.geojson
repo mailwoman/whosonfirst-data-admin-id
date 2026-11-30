@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881343068616: \"5d90d9c2-b067-4d06-a555-07bb364006d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647684
+        "gn:id":8647684,
+        "ovtr:id":"5d90d9c2-b067-4d06-a555-07bb364006d3"
     },
     "wof:country":"ID",
     "wof:geomhash":"c2482ae7433690baa7e2ffec75120fd9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberbaru",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

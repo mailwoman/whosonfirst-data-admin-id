@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225824553414: \"cb8999bb-7f99-4f6a-95a2-71efff504579\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8562760
+        "gn:id":8562760,
+        "ovtr:id":"cb8999bb-7f99-4f6a-95a2-71efff504579"
     },
     "wof:country":"ID",
     "wof:geomhash":"8b75b86d31e72ee231c6200d67cf99c6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulauaro",
     "wof:parent_id":1108796919,
     "wof:placetype":"locality",

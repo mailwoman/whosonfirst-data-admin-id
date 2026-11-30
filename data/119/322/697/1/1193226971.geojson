@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275777809741: \"c9a49572-bcf8-4fb0-8105-92f7dc2e75cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632697
+        "gn:id":1632697,
+        "ovtr:id":"c9a49572-bcf8-4fb0-8105-92f7dc2e75cd"
     },
     "wof:country":"ID",
     "wof:geomhash":"d8edd0667e722f15999af2a2ff02e412",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangkalanbulian",
     "wof:parent_id":102073247,
     "wof:placetype":"locality",

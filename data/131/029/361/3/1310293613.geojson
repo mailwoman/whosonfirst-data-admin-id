@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920788199336: \"cabac2ee-6ec3-4f36-bd47-63806377007d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2010954
+        "gn:id":2010954,
+        "ovtr:id":"cabac2ee-6ec3-4f36-bd47-63806377007d"
     },
     "wof:country":"ID",
     "wof:geomhash":"a65210f8fda11a1a3943335cb50b1855",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gununggawang",
     "wof:parent_id":102073469,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394625670343: \"d2e3337b-3881-4fc8-8cf1-a4bc0ece787c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8527171
+        "gn:id":8527171,
+        "ovtr:id":"d2e3337b-3881-4fc8-8cf1-a4bc0ece787c"
     },
     "wof:country":"ID",
     "wof:geomhash":"c8f5b09fc8de8813d3faf9df78d133b0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakaldalam",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

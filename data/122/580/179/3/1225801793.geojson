@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147969561048: \"89b038fd-baa0-4c9d-bcc7-0100e5c8050a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615324
+        "gn:id":8615324,
+        "ovtr:id":"89b038fd-baa0-4c9d-bcc7-0100e5c8050a"
     },
     "wof:country":"ID",
     "wof:geomhash":"401e59b135d53067bf4262aaf12914b3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huta Koje",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

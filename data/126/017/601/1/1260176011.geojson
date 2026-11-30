@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554876979934: \"9cf24c44-a2cf-444d-bc25-98e8d2943087\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737377
+        "gn:id":6737377,
+        "ovtr:id":"9cf24c44-a2cf-444d-bc25-98e8d2943087"
     },
     "wof:country":"ID",
     "wof:geomhash":"7dd8937a7b87476c4df06922b836c51d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumpulsari",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

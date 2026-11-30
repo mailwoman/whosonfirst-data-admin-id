@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972765276354: \"a10f60e7-3b36-4b9c-8f28-6d6c5230f615\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471292
+        "gn:id":8471292,
+        "ovtr:id":"a10f60e7-3b36-4b9c-8f28-6d6c5230f615"
     },
     "wof:country":"ID",
     "wof:geomhash":"d9c4592de09de54809a93013df82caff",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lawangagung",
     "wof:parent_id":102073363,
     "wof:placetype":"locality",

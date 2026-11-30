@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713438881760: \"21a7b613-d06a-4ab5-858c-b2c7613f44f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2011839
+        "gn:id":2011839,
+        "ovtr:id":"21a7b613-d06a-4ab5-858c-b2c7613f44f2"
     },
     "wof:country":"ID",
     "wof:geomhash":"64d6f34d8d48f26daa426973d28f86d4",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614721353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tegalwarak",
     "wof:parent_id":102073469,
     "wof:placetype":"locality",

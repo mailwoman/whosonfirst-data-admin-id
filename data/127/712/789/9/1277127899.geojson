@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940641554810: \"a5698c66-4342-4338-b46e-5440c8f3f786\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733385
+        "gn:id":6733385,
+        "ovtr:id":"a5698c66-4342-4338-b46e-5440c8f3f786"
     },
     "wof:country":"ID",
     "wof:geomhash":"b7fe3730b2eebcf6db1b379a6d9c0e17",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatakang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581299796903: \"7b2c39a5-9c29-41a3-a7b9-88b2383128b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8726195
+        "gn:id":8726195,
+        "ovtr:id":"7b2c39a5-9c29-41a3-a7b9-88b2383128b8"
     },
     "wof:country":"ID",
     "wof:geomhash":"ffb2fc6f369454d1ffac872725569b13",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basiong",
     "wof:parent_id":1108796821,
     "wof:placetype":"locality",

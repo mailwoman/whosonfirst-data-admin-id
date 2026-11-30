@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677192615143: \"7d9dc30c-e9f4-4e94-9a40-6c43e644c792\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630519
+        "gn:id":1630519,
+        "ovtr:id":"7d9dc30c-e9f4-4e94-9a40-6c43e644c792"
     },
     "wof:country":"ID",
     "wof:geomhash":"d059e4d35fc4e3e6b6898b584616d8b6",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaumajang",
     "wof:parent_id":102073003,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006803179977: \"f3d2b6fb-3830-47ec-a016-7dbd19420d65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611234
+        "gn:id":8611234,
+        "ovtr:id":"f3d2b6fb-3830-47ec-a016-7dbd19420d65"
     },
     "wof:country":"ID",
     "wof:geomhash":"28dbab0112a44a80e4ed099c3877f63e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aekjabut",
     "wof:parent_id":1108796979,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624507832772: \"88507e40-9081-4916-a908-756dbc08efc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646936
+        "gn:id":8646936,
+        "ovtr:id":"88507e40-9081-4916-a908-756dbc08efc5"
     },
     "wof:country":"ID",
     "wof:geomhash":"e52408211058640db33485934660ecc6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Longsayo",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

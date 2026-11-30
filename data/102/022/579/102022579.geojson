@@ -14,6 +14,12 @@
     "iso:country":"ID",
     "lbl:latitude":-4.401183,
     "lbl:longitude":104.4083,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484442628302: \"458cb8af-0bfe-4071-b250-8008fbe50231\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-4.401183,
     "mps:longitude":104.4083,
     "mz:hierarchy_label":1,
@@ -42,7 +48,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8362512,
-        "gp:id":56005316
+        "gp:id":56005316,
+        "ovtr:id":"458cb8af-0bfe-4071-b250-8008fbe50231"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a1ff5f783a9d8190a7076c28f8b3e80",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614714549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waytuba",
     "wof:parent_id":102072943,
     "wof:placetype":"locality",

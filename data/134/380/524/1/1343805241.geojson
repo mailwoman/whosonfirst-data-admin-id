@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860355995528: \"d4f76d56-0902-4c44-a856-e538fe16ccbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629450
+        "gn:id":1629450,
+        "ovtr:id":"d4f76d56-0902-4c44-a856-e538fe16ccbc"
     },
     "wof:country":"ID",
     "wof:geomhash":"946f40327eebed339b1c830f995790db",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumahlusi",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904174998489: \"e858a6ad-3a34-48d7-99f3-0322b7b0d22e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637174
+        "gn:id":1637174,
+        "ovtr:id":"e858a6ad-3a34-48d7-99f3-0322b7b0d22e"
     },
     "wof:country":"ID",
     "wof:geomhash":"61bb339187a19d1d68f84f96a1a9cb1b",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukgaung",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704305119605: \"193fb128-b7a4-4df7-8f0e-6229276b1f33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706056
+        "gn:id":6706056,
+        "ovtr:id":"193fb128-b7a4-4df7-8f0e-6229276b1f33"
     },
     "wof:country":"ID",
     "wof:geomhash":"c22d1f5cfe332cb563c2e49a4607b019",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutagaluh",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606269495879: \"23ad9666-a17b-4d86-8540-8d1e91cae6b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8621726
+        "gn:id":8621726,
+        "ovtr:id":"23ad9666-a17b-4d86-8540-8d1e91cae6b2"
     },
     "wof:country":"ID",
     "wof:geomhash":"19044bc2fc146a0de90d84d768e0c4b5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Airjamban",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

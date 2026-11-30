@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242996031042: \"9c2f44d5-0e9e-4038-84ab-6134a8e799e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6740879
+        "gn:id":6740879,
+        "ovtr:id":"9c2f44d5-0e9e-4038-84ab-6134a8e799e6"
     },
     "wof:country":"ID",
     "wof:geomhash":"4ae4174091c251cd9ff8e08e2daab9be",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantekalinaun",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470179089888: \"8318bc78-c2b3-498a-b333-d6ea6b717ba5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707350
+        "gn:id":6707350,
+        "ovtr:id":"8318bc78-c2b3-498a-b333-d6ea6b717ba5"
     },
     "wof:country":"ID",
     "wof:geomhash":"3308689581bc3332b33e17d7f29f3bae",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolok Merlawan",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

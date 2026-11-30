@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967282390164: \"645e8f53-a6b6-46d8-8b74-fd4aaf70ba5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637796
+        "gn:id":1637796,
+        "ovtr:id":"645e8f53-a6b6-46d8-8b74-fd4aaf70ba5f"
     },
     "wof:country":"ID",
     "wof:geomhash":"5fe8ed63d3d3efe71742fcc19ede09f9",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liangbuaya",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

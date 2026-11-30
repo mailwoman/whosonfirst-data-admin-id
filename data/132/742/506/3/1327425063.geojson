@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941795503814: \"21d22fef-b538-44d4-a9d1-40b7af2acb54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6259017
+        "gn:id":6259017,
+        "ovtr:id":"21d22fef-b538-44d4-a9d1-40b7af2acb54"
     },
     "wof:country":"ID",
     "wof:geomhash":"dd493e6539ab478ce43b0dd1ed495fd3",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baturduwur",
     "wof:parent_id":102072857,
     "wof:placetype":"locality",

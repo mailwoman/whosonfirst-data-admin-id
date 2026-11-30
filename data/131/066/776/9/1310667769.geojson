@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773844289623: \"585ea982-6937-4e4c-acfe-8d6965d27147\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6726398
+        "gn:id":6726398,
+        "ovtr:id":"585ea982-6937-4e4c-acfe-8d6965d27147"
     },
     "wof:country":"ID",
     "wof:geomhash":"f3c7914d5a5c1835a9603b5824a55beb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hinalang Bagasan",
     "wof:parent_id":102073249,
     "wof:placetype":"locality",

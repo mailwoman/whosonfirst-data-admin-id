@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905304228927: \"001d23bc-c36e-466d-acfb-c479025c978d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728261
+        "gn:id":6728261,
+        "ovtr:id":"001d23bc-c36e-466d-acfb-c479025c978d"
     },
     "wof:country":"ID",
     "wof:geomhash":"11f49b1bf09e7c0646f5bea548435cfd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krueng Kiran",
     "wof:parent_id":1108796777,
     "wof:placetype":"locality",

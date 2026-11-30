@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826779925073: \"06b55110-39cc-4301-8dec-739dabf8131e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9014033
+        "gn:id":9014033,
+        "ovtr:id":"06b55110-39cc-4301-8dec-739dabf8131e"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4c26a72c71eee5c4817e788927b8ffe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiasam",
     "wof:parent_id":1108796797,
     "wof:placetype":"locality",

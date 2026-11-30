@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936288054179: \"dca06004-98c4-4371-9616-2d1184fcd60c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711596
+        "gn:id":6711596,
+        "ovtr:id":"dca06004-98c4-4371-9616-2d1184fcd60c"
     },
     "wof:country":"ID",
     "wof:geomhash":"bfb3775af6d974a09a726890450097b7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panton Bayu",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

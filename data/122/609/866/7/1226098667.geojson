@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969593895212: \"10d71adb-9a25-4cb3-a669-80986cd1712e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702419
+        "gn:id":6702419,
+        "ovtr:id":"10d71adb-9a25-4cb3-a669-80986cd1712e"
     },
     "wof:country":"ID",
     "wof:geomhash":"980bc990d9783b8be758ee9b2fa47b0f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simodung",
     "wof:parent_id":1108796975,
     "wof:placetype":"locality",

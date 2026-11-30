@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896693278917: \"129a2ba5-4e39-4ac2-99e3-cee0107eec8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8432634
+        "gn:id":8432634,
+        "ovtr:id":"129a2ba5-4e39-4ac2-99e3-cee0107eec8d"
     },
     "wof:country":"ID",
     "wof:geomhash":"762ba1bbb06b8870ee77574026963488",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumbaninaina",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

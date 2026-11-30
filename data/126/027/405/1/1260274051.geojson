@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018255301319: \"19bed109-56f8-4d60-b526-7cde184f112d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737430
+        "gn:id":6737430,
+        "ovtr:id":"19bed109-56f8-4d60-b526-7cde184f112d"
     },
     "wof:country":"ID",
     "wof:geomhash":"6817ef93e3a97445f154beff3952e5f7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gajahoyo",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

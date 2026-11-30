@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533713791405: \"e15a4957-dda0-42c1-9f26-290af0f20ce4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7850421
+        "gn:id":7850421,
+        "ovtr:id":"e15a4957-dda0-42c1-9f26-290af0f20ce4"
     },
     "wof:country":"ID",
     "wof:geomhash":"33acc5405a938a239ae956a6d0956fdc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puncakbaru",
     "wof:parent_id":102073529,
     "wof:placetype":"locality",

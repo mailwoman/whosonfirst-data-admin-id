@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806153292402: \"cf67b6fe-b68a-421e-b6d7-f41c7ce68e03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639466
+        "gn:id":1639466,
+        "ovtr:id":"cf67b6fe-b68a-421e-b6d7-f41c7ce68e03"
     },
     "wof:country":"ID",
     "wof:geomhash":"4fe1203bc1bc2c458014806acdc62f39",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katorayo",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

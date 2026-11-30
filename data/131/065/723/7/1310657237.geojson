@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211170581163: \"5fb38d29-b812-4df2-a782-4e74c061294d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706101
+        "gn:id":6706101,
+        "ovtr:id":"5fb38d29-b812-4df2-a782-4e74c061294d"
     },
     "wof:country":"ID",
     "wof:geomhash":"f3a58c92d723f5a8b94a2dabdc1f0328",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kajaribu",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

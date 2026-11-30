@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402606651614: \"5d021a68-cb09-4fd0-98ef-bcc557b9658f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721295
+        "gn:id":6721295,
+        "ovtr:id":"5d021a68-cb09-4fd0-98ef-bcc557b9658f"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8f3a2f078a25aefd8652ea817e98b79",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujangsimpang",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

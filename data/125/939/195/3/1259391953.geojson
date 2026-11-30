@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716338247161: \"19204f93-d866-44e5-b0f7-091adabfffe7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700491
+        "gn:id":6700491,
+        "ovtr:id":"19204f93-d866-44e5-b0f7-091adabfffe7"
     },
     "wof:country":"ID",
     "wof:geomhash":"064efe43d4541d8149cfb156c4bff1ad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Padang",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

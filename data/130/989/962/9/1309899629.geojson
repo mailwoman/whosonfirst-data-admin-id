@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769552406420: \"54737df5-7a11-490a-8c33-a410944ea62d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6261625
+        "gn:id":6261625,
+        "ovtr:id":"54737df5-7a11-490a-8c33-a410944ea62d"
     },
     "wof:country":"ID",
     "wof:geomhash":"04a052879bfda77355c0f5314d8b68f2",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukuhtanggung",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

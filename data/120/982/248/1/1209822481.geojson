@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557006913088: \"e47d590d-91fe-4778-8a09-7755873d667d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625467
+        "gn:id":1625467,
+        "ovtr:id":"e47d590d-91fe-4778-8a09-7755873d667d"
     },
     "wof:country":"ID",
     "wof:geomhash":"4ba8cfd6250c64ce24af43f6dda7c1b3",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangpetai",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

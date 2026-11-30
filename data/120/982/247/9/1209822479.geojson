@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159628440325: \"e3af5de9-94b0-49b5-a07b-602b5f53214f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8477311
+        "gn:id":8477311,
+        "ovtr:id":"e3af5de9-94b0-49b5-a07b-602b5f53214f"
     },
     "wof:country":"ID",
     "wof:geomhash":"5323701a61800714c1b8d383fcd1ad5e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubuksini",
     "wof:parent_id":1108796789,
     "wof:placetype":"locality",

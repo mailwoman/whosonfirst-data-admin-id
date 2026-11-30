@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746588931430: \"09068220-c0c5-4bc5-80f8-6764f26dec53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6390138
+        "gn:id":6390138,
+        "ovtr:id":"09068220-c0c5-4bc5-80f8-6764f26dec53"
     },
     "wof:country":"ID",
     "wof:geomhash":"179201a6ba804a9275ce2d2076b52fce",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandanggampang",
     "wof:parent_id":102072921,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452948665252: \"aeab2672-bce6-4c4d-a8cd-000ed4ec25f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718598
+        "gn:id":6718598,
+        "ovtr:id":"aeab2672-bce6-4c4d-a8cd-000ed4ec25f4"
     },
     "wof:country":"ID",
     "wof:geomhash":"3d0780fe3054b39ff5b7edc5b66edfd6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Keh",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506373095477: \"c18de466-cfc4-4aec-935e-42bb689c4f4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718711
+        "gn:id":6718711,
+        "ovtr:id":"c18de466-cfc4-4aec-935e-42bb689c4f4c"
     },
     "wof:country":"ID",
     "wof:geomhash":"2cad5c19721e74b71bd6a4ee30fb85d4",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panton Rayeuk Dua",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

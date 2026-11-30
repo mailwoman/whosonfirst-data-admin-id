@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155369262212: \"5c68a0e7-e51c-483b-977d-368f932e3b0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2008102
+        "gn:id":2008102,
+        "ovtr:id":"5c68a0e7-e51c-483b-977d-368f932e3b0d"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e2c4afff3718d05d65b8673caa06ab5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulurejo",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

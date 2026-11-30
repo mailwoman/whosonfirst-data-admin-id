@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379376166508: \"03bed6af-ae31-4507-8f86-918a1ca0df35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1622315
+        "gn:id":1622315,
+        "ovtr:id":"03bed6af-ae31-4507-8f86-918a1ca0df35"
     },
     "wof:country":"ID",
     "wof:geomhash":"d7d2a35b81a7a7461049a8c3b97bfc2b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wainipah",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

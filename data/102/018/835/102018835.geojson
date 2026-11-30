@@ -12,6 +12,12 @@
     "iso:country":"ID",
     "lbl:latitude":-6.888257,
     "lbl:longitude":113.077017,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356982816551: \"224b72e5-287e-4b06-9a84-248eddd760ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.888257,
     "mps:longitude":113.077017,
     "mz:hierarchy_label":1,
@@ -43,6 +49,7 @@
     "wof:concordances":{
         "gn:id":1624942,
         "gp:id":56012095,
+        "ovtr:id":"224b72e5-287e-4b06-9a84-248eddd760ec",
         "qs:id":370970,
         "qs_pg:id":370970
     },
@@ -68,7 +75,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614712724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungbumi",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

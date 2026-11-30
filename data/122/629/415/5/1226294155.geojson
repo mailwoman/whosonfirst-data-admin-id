@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633582472889: \"c9b1075a-6999-4d05-9442-1a5372b5bffd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7063826
+        "gn:id":7063826,
+        "ovtr:id":"c9b1075a-6999-4d05-9442-1a5372b5bffd"
     },
     "wof:country":"ID",
     "wof:geomhash":"de7b03e371341b266b0d84bf238c2958",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gatareng",
     "wof:parent_id":102073269,
     "wof:placetype":"locality",

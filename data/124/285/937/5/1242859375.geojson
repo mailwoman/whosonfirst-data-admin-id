@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501685556092: \"cec70cd6-35dc-4d98-961c-51cb94270404\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8185057
+        "gn:id":8185057,
+        "ovtr:id":"cec70cd6-35dc-4d98-961c-51cb94270404"
     },
     "wof:country":"ID",
     "wof:geomhash":"93ef42b569ba7a4396984730fe7ad610",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wringintelu",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

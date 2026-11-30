@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194908443684: \"e8289f9f-28bd-44ad-997f-a192f427f1d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971590
+        "gn:id":1971590,
+        "ovtr:id":"e8289f9f-28bd-44ad-997f-a192f427f1d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"02a88ce458bda5c68aa0521523f46cb8",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waras",
     "wof:parent_id":102073553,
     "wof:placetype":"locality",

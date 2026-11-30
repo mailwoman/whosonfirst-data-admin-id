@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679969451598: \"19aeba94-cf05-4661-81e9-a9cb3fa72a73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637320
+        "gn:id":1637320,
+        "ovtr:id":"19aeba94-cf05-4661-81e9-a9cb3fa72a73"
     },
     "wof:country":"ID",
     "wof:geomhash":"299e7c0e0bc2d1b981a0ba36f7b1c6dc",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Long Hurei",
     "wof:parent_id":102072993,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612646753366: \"2ecd1c96-c6e1-40d8-a93f-e723bed4d49b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737371
+        "gn:id":6737371,
+        "ovtr:id":"2ecd1c96-c6e1-40d8-a93f-e723bed4d49b"
     },
     "wof:country":"ID",
     "wof:geomhash":"c4557f6b78a2ded13c9a8fade6ae88bb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lutungmati",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

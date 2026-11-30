@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543282001391: \"ca5fd497-4f0f-4fa6-b68f-eb04221788b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1903254
+        "gn:id":1903254,
+        "ovtr:id":"ca5fd497-4f0f-4fa6-b68f-eb04221788b7"
     },
     "wof:country":"ID",
     "wof:geomhash":"9a60ff9de89ae4aad8b1d921079200df",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tajesah",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

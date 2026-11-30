@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876274956134: \"bb1bcc52-4df3-465b-a44f-d51de369ce88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963569
+        "gn:id":1963569,
+        "ovtr:id":"bb1bcc52-4df3-465b-a44f-d51de369ce88"
     },
     "wof:country":"ID",
     "wof:geomhash":"c2944b347968d2015fedd86ff6d1fd76",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Milir",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

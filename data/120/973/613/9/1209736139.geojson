@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291465212014: \"0da275f5-5c32-481a-88aa-d7d4ef97d38b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1962302
+        "gn:id":1962302,
+        "ovtr:id":"0da275f5-5c32-481a-88aa-d7d4ef97d38b"
     },
     "wof:country":"ID",
     "wof:geomhash":"d93be66cc3c00c520bf6a2c2405a267e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Genurik",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

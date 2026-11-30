@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680220177811: \"967301f4-0691-41a5-8e99-4cedb2578434\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731184
+        "gn:id":6731184,
+        "ovtr:id":"967301f4-0691-41a5-8e99-4cedb2578434"
     },
     "wof:country":"ID",
     "wof:geomhash":"4c2c0b44b304945315b368fed36bd926",
@@ -77,7 +84,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjung",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972942208494: \"ea025fee-5312-48f2-8fbd-4de488b453a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624835
+        "gn:id":1624835,
+        "ovtr:id":"ea025fee-5312-48f2-8fbd-4de488b453a1"
     },
     "wof:country":"ID",
     "wof:geomhash":"6167ab49ae8c53745ea9d65c1bf5baa9",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungsamak",
     "wof:parent_id":1108796911,
     "wof:placetype":"locality",

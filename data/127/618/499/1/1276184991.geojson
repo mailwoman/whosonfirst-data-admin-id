@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874791735125: \"32c1f072-c307-43d7-a071-370d25453c7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6761217
+        "gn:id":6761217,
+        "ovtr:id":"32c1f072-c307-43d7-a071-370d25453c7a"
     },
     "wof:country":"ID",
     "wof:geomhash":"4dea41a2e0506c847036579b5fd85f02",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babakanjati",
     "wof:parent_id":102072949,
     "wof:placetype":"locality",

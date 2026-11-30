@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477530480629: \"c6eca5c3-86fc-495c-9e92-aecd328faed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640712
+        "gn:id":8640712,
+        "ovtr:id":"c6eca5c3-86fc-495c-9e92-aecd328faed2"
     },
     "wof:country":"ID",
     "wof:geomhash":"b60d02f99219b4018d88b4d492f7026e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulautemiang",
     "wof:parent_id":102073075,
     "wof:placetype":"locality",

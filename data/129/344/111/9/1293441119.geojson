@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044713828360: \"1b2a9816-2c5c-4537-b79e-41256984b72a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732901
+        "gn:id":6732901,
+        "ovtr:id":"1b2a9816-2c5c-4537-b79e-41256984b72a"
     },
     "wof:country":"ID",
     "wof:geomhash":"8f92d4b19269e9cadee120ab6240182e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biringbalang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

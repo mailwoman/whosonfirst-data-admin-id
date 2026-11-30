@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673359785621: \"48a00863-f29b-4f6e-8ab0-49705f100cfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702128
+        "gn:id":6702128,
+        "ovtr:id":"48a00863-f29b-4f6e-8ab0-49705f100cfc"
     },
     "wof:country":"ID",
     "wof:geomhash":"c8460ce61106e43c7fa5c075c23bfe1a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujung Padang Asahan",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785706824945: \"8244c4d3-9348-40c9-b829-49b866548e39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640842
+        "gn:id":1640842,
+        "ovtr:id":"8244c4d3-9348-40c9-b829-49b866548e39"
     },
     "wof:country":"ID",
     "wof:geomhash":"3bf1d9c0b902aa68bf40254475a031ec",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuyuangin",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

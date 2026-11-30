@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531188903988: \"d77ba505-2d9e-42ca-b214-9556aaef0809\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712897
+        "gn:id":6712897,
+        "ovtr:id":"d77ba505-2d9e-42ca-b214-9556aaef0809"
     },
     "wof:country":"ID",
     "wof:geomhash":"6450c2c05ad038218c157b1e2a7504fb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alur Manis",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

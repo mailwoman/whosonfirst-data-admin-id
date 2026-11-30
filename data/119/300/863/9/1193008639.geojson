@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132015895304: \"c4f6e4dd-20ec-4212-a76f-94104d258833\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6821115
+        "gn:id":6821115,
+        "ovtr:id":"c4f6e4dd-20ec-4212-a76f-94104d258833"
     },
     "wof:country":"ID",
     "wof:geomhash":"7a537fd90fccc06fb40c3318146bcf88",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasanggrahan",
     "wof:parent_id":102073061,
     "wof:placetype":"locality",

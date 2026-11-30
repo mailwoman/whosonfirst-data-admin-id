@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506237770582: \"1f849f50-e9dc-4cd6-8d7a-8a4d939e704d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8626066
+        "gn:id":8626066,
+        "ovtr:id":"1f849f50-e9dc-4cd6-8d7a-8a4d939e704d"
     },
     "wof:country":"ID",
     "wof:geomhash":"f9be122f59a72f9e367ea9412294fa98",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614723056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paranjulu",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

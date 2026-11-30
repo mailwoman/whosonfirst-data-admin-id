@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933766912631: \"021985d5-099b-4af8-ab81-6105757ec4ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1631759
+        "gn:id":1631759,
+        "ovtr:id":"021985d5-099b-4af8-ab81-6105757ec4ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"4cf20e408d22a0c2938001dca63bd082",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pekandanganjaya",
     "wof:parent_id":102073193,
     "wof:placetype":"locality",

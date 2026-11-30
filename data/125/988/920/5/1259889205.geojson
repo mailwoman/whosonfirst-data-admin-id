@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893633470964: \"8b8a7528-e8e6-48eb-9c40-79ca079636cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714640
+        "gn:id":6714640,
+        "ovtr:id":"8b8a7528-e8e6-48eb-9c40-79ca079636cd"
     },
     "wof:country":"ID",
     "wof:geomhash":"4ef078fe646b30361774d838c65bc459",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teupin Pukat",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

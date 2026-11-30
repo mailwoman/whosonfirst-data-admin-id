@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596337953494: \"373e0877-9935-42b7-8701-b9cb80bfd300\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1641908
+        "gn:id":1641908,
+        "ovtr:id":"373e0877-9935-42b7-8701-b9cb80bfd300"
     },
     "wof:country":"ID",
     "wof:geomhash":"152e6f8e1cdd2b634ce640fdcdfc1ebf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalikutes",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

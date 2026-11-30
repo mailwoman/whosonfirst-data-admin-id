@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774023766620: \"2479b2a7-8fe0-4ece-9314-3792115f9d2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629625
+        "gn:id":1629625,
+        "ovtr:id":"2479b2a7-8fe0-4ece-9314-3792115f9d2e"
     },
     "wof:country":"ID",
     "wof:geomhash":"cb90eef4b50c9a5e6aa1bed2b8623db5",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rimbopengadang",
     "wof:parent_id":102072865,
     "wof:placetype":"locality",

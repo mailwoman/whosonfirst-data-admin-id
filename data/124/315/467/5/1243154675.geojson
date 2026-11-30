@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090798454556: \"5393cefa-a033-49c3-90f8-2c74b8a2a23d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630208
+        "gn:id":1630208,
+        "ovtr:id":"5393cefa-a033-49c3-90f8-2c74b8a2a23d"
     },
     "wof:country":"ID",
     "wof:geomhash":"409444abc7cab2b462f32dea7bf8e628",
@@ -93,7 +100,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rajabasa",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

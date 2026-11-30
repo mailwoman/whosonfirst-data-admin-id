@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501857660319: \"e899d554-e46e-4d74-b7e4-93cfd7329a6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454099
+        "gn:id":8454099,
+        "ovtr:id":"e899d554-e46e-4d74-b7e4-93cfd7329a6d"
     },
     "wof:country":"ID",
     "wof:geomhash":"a18100ef5a4a816350ac034b9a538a9c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukpaku",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

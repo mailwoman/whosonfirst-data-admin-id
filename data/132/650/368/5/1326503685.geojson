@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118479059039: \"f30f51c1-6c6f-4be8-820d-40ae7ce8d84a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8642007
+        "gn:id":8642007,
+        "ovtr:id":"f30f51c1-6c6f-4be8-820d-40ae7ce8d84a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3c3c41f5043a91894c4b94d99f458ebb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarajawa Ilir",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

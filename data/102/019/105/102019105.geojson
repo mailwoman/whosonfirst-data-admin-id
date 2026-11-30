@@ -12,6 +12,12 @@
     "iso:country":"ID",
     "lbl:latitude":-0.972243,
     "lbl:longitude":117.152989,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925951982624: \"b2d5700c-d0f3-4c52-ae5d-597ebc916746\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-0.972243,
     "mps:longitude":117.152989,
     "mz:hierarchy_label":1,
@@ -37,7 +43,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1627680,
-        "gp:id":90038504
+        "gp:id":90038504,
+        "ovtr:id":"b2d5700c-d0f3-4c52-ae5d-597ebc916746"
     },
     "wof:country":"ID",
     "wof:geomhash":"b1377f7f1643558dff17b87360af67c5",
@@ -58,7 +65,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614712873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Senipah",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

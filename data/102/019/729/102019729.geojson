@@ -12,6 +12,12 @@
     "iso:country":"ID",
     "lbl:latitude":-1.481642,
     "lbl:longitude":101.051997,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620884664088: \"8937b642-bdda-4dfb-8a29-4e4b9479be4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-1.480651,
     "mps:longitude":101.051587,
     "mz:hierarchy_label":1,
@@ -48,6 +54,7 @@
     "wof:concordances":{
         "gn:id":1634857,
         "gp:id":1038777,
+        "ovtr:id":"8937b642-bdda-4dfb-8a29-4e4b9479be4d",
         "qs:id":1026984,
         "qs_pg:id":1026984
     },
@@ -74,7 +81,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614713132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaralabuh",
     "wof:parent_id":1108796965,
     "wof:placetype":"locality",

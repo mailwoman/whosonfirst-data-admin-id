@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864618742638: \"0a1d79df-952f-43b6-ae22-47a5b71b82b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707100
+        "gn:id":6707100,
+        "ovtr:id":"0a1d79df-952f-43b6-ae22-47a5b71b82b3"
     },
     "wof:country":"ID",
     "wof:geomhash":"8b7ac6b482a9793b99e709a23b6daece",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palohusi",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

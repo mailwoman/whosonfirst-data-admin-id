@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943917306955: \"7082ced8-3cc5-4124-a7a8-e307ad76357b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713961
+        "gn:id":6713961,
+        "ovtr:id":"7082ced8-3cc5-4124-a7a8-e307ad76357b"
     },
     "wof:country":"ID",
     "wof:geomhash":"06f8c09c47c0c485d2fc12ffea6d31b8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simarpinggang",
     "wof:parent_id":102073175,
     "wof:placetype":"locality",

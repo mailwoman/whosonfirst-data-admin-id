@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736954962954: \"93fd947a-7fda-4358-9b58-1228be67818b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863578
+        "gn:id":7863578,
+        "ovtr:id":"93fd947a-7fda-4358-9b58-1228be67818b"
     },
     "wof:country":"ID",
     "wof:geomhash":"ccfe321472e7eb41c185cb8ea9a63850",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payungrejo",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

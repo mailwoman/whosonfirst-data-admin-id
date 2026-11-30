@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429424352849: \"1a3959e6-ed71-4ec2-9127-f297398ca39d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6604434
+        "gn:id":6604434,
+        "ovtr:id":"1a3959e6-ed71-4ec2-9127-f297398ca39d"
     },
     "wof:country":"ID",
     "wof:geomhash":"fba39852ef947ebc11e7ec62322b0fea",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tegallangkap",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

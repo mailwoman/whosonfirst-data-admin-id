@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863003862663: \"6e389870-9846-4b24-a0b4-0b9fec700df4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792447
+        "gn:id":6792447,
+        "ovtr:id":"6e389870-9846-4b24-a0b4-0b9fec700df4"
     },
     "wof:country":"ID",
     "wof:geomhash":"5caba00f9c596bdb96347898f1547898",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Randubowo",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

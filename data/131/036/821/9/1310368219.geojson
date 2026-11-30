@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834728285392: \"cbc551e7-ef28-4cc5-9452-4cefb051295d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8409384
+        "gn:id":8409384,
+        "ovtr:id":"cbc551e7-ef28-4cc5-9452-4cefb051295d"
     },
     "wof:country":"ID",
     "wof:geomhash":"14d7638a19c685452afd927625cb7390",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fatukanutu",
     "wof:parent_id":102073331,
     "wof:placetype":"locality",

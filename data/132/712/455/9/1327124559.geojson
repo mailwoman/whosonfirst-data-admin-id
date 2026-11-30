@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938310348761: \"36b41eac-e23f-437f-8d49-6b0642a8df7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1621830
+        "gn:id":1621830,
+        "ovtr:id":"36b41eac-e23f-437f-8d49-6b0642a8df7d"
     },
     "wof:country":"ID",
     "wof:geomhash":"3529a76a989678a8b6db54f3aa0f7d9f",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Watudakon",
     "wof:parent_id":102073297,
     "wof:placetype":"locality",

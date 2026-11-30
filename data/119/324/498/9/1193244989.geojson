@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137037252590: \"42219bb2-2c8d-4414-b237-7ac6f62cbc78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7056883
+        "gn:id":7056883,
+        "ovtr:id":"42219bb2-2c8d-4414-b237-7ac6f62cbc78"
     },
     "wof:country":"ID",
     "wof:geomhash":"82c1ae278a3bdfaf39a60a1360a00149",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talungaluh",
     "wof:parent_id":102073213,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397028558082: \"211b6385-cffc-4d93-bd15-e8374353551f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702375
+        "gn:id":6702375,
+        "ovtr:id":"211b6385-cffc-4d93-bd15-e8374353551f"
     },
     "wof:country":"ID",
     "wof:geomhash":"91c6cea86d1e93954ff35cac4fb82898",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangcingkring",
     "wof:parent_id":1108796975,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403733644160: \"642cabdc-8082-4803-956e-44ffb6f3fcbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713218
+        "gn:id":6713218,
+        "ovtr:id":"642cabdc-8082-4803-956e-44ffb6f3fcbc"
     },
     "wof:country":"ID",
     "wof:geomhash":"37778d81cd176e56aef87f738be9ff18",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liangmerdeka",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

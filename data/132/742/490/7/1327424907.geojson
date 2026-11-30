@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493053339004: \"f681136e-b81a-4da5-9eec-5502bc952bf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410638
+        "gn:id":6410638,
+        "ovtr:id":"f681136e-b81a-4da5-9eec-5502bc952bf7"
     },
     "wof:country":"ID",
     "wof:geomhash":"cc7f23d3ce4925439e45967e53f99cb8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brangah",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

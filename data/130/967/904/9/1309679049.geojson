@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506433349785: \"efaadb1f-ad24-488d-987d-bff1db6df558\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723768
+        "gn:id":6723768,
+        "ovtr:id":"efaadb1f-ad24-488d-987d-bff1db6df558"
     },
     "wof:country":"ID",
     "wof:geomhash":"d393bfb51456190015a768f58fc6597b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hilibulawa",
     "wof:parent_id":102072653,
     "wof:placetype":"locality",

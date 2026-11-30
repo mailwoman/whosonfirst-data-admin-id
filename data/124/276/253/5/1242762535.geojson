@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473493547037: \"38c4a170-28f8-4353-9033-f4bd55541fa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1970763
+        "gn:id":1970763,
+        "ovtr:id":"38c4a170-28f8-4353-9033-f4bd55541fa1"
     },
     "wof:country":"ID",
     "wof:geomhash":"cd7f2f8044049b079352b22e80415c01",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangentang",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

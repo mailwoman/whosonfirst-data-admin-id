@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892654414228: \"9134f0b6-50a4-4898-89db-6771d2087dba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214449
+        "gn:id":1214449,
+        "ovtr:id":"9134f0b6-50a4-4898-89db-6771d2087dba"
     },
     "wof:country":"ID",
     "wof:geomhash":"a086b90d665b9aea14245e259caa0175",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sikabaluan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

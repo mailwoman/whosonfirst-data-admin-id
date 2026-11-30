@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901504366044: \"30f31af2-e7ff-4acd-b70b-3f99e2694ee2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7061565
+        "gn:id":7061565,
+        "ovtr:id":"30f31af2-e7ff-4acd-b70b-3f99e2694ee2"
     },
     "wof:country":"ID",
     "wof:geomhash":"d73cad7dbc76b9ed23bea3f28820a5ba",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ajalireng",
     "wof:parent_id":102073433,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808341019949: \"51f3fc51-e5e5-4f51-ac12-6b1d8a5835f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6863944
+        "gn:id":6863944,
+        "ovtr:id":"51f3fc51-e5e5-4f51-ac12-6b1d8a5835f9"
     },
     "wof:country":"ID",
     "wof:geomhash":"97905c784a7417ac6d99500c6fb6313f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jati Tengah",
     "wof:parent_id":102073377,
     "wof:placetype":"locality",

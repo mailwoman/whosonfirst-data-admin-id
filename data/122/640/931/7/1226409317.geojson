@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748722442504: \"c2c87f9b-17be-46a5-9cde-8ce05be70674\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707577
+        "gn:id":6707577,
+        "ovtr:id":"c2c87f9b-17be-46a5-9cde-8ce05be70674"
     },
     "wof:country":"ID",
     "wof:geomhash":"4b77c254190f598a6bc6ae4ea2c694ff",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654784,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bajadolok",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

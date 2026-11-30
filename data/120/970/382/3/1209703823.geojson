@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187515182415: \"59b9d2c0-2d2b-4e50-869b-3474d2c502a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9022040
+        "gn:id":9022040,
+        "ovtr:id":"59b9d2c0-2d2b-4e50-869b-3474d2c502a9"
     },
     "wof:country":"ID",
     "wof:geomhash":"b8bae43bc23e04983ee8b692c80fc8e5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kualasecapah",
     "wof:parent_id":102073323,
     "wof:placetype":"locality",

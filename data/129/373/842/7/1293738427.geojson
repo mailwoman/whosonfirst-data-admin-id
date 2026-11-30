@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952225009481: \"d31baac8-fc21-467c-81b5-25f9e7f0a62c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707978
+        "gn:id":6707978,
+        "ovtr:id":"d31baac8-fc21-467c-81b5-25f9e7f0a62c"
     },
     "wof:country":"ID",
     "wof:geomhash":"82b4accd18440bf1fc8d07bd4eb34a8f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutabagasan",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

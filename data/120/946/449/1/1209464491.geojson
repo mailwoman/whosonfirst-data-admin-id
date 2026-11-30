@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952368420350: \"78c2e927-9b53-420f-869a-1bffc4d68848\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1951851
+        "gn:id":1951851,
+        "ovtr:id":"78c2e927-9b53-420f-869a-1bffc4d68848"
     },
     "wof:country":"ID",
     "wof:geomhash":"d98710fce0705065ecc348dd1eba3562",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614715257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukuh Satu",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

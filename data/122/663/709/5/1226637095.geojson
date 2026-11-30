@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645688634709: \"7912efb2-695d-493f-9324-2f3224878f27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6773681
+        "gn:id":6773681,
+        "ovtr:id":"7912efb2-695d-493f-9324-2f3224878f27"
     },
     "wof:country":"ID",
     "wof:geomhash":"343a50ccdc074fbba56cc2b75c736aa5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokomangli",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396293143518: \"3f36f6a2-bcfa-43ce-bcfa-e1aff7dc5759\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718501
+        "gn:id":6718501,
+        "ovtr:id":"3f36f6a2-bcfa-43ce-bcfa-e1aff7dc5759"
     },
     "wof:country":"ID",
     "wof:geomhash":"61f3e3eb16fd3750e26b4aee6ee85dd8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Mancang",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

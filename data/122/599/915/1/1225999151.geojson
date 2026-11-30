@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386721520654: \"ac5da228-568e-48b1-bc43-cd504c91b565\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8636547
+        "gn:id":8636547,
+        "ovtr:id":"ac5da228-568e-48b1-bc43-cd504c91b565"
     },
     "wof:country":"ID",
     "wof:geomhash":"f1a4fcc8b02623062d5b01dec434953e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jambur Nauli",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

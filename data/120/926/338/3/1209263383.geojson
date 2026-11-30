@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328326282830: \"791795c4-fb95-4368-9407-67ca5a8bec73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508852
+        "gn:id":8508852,
+        "ovtr:id":"791795c4-fb95-4368-9407-67ca5a8bec73"
     },
     "wof:country":"ID",
     "wof:geomhash":"536382e462b312933467381751cd21be",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serimenanti",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",

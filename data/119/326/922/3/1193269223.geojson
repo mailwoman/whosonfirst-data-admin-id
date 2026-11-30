@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118439708244: \"2cf44062-27a4-483c-beba-fc313c44c447\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1973615
+        "gn:id":1973615,
+        "ovtr:id":"2cf44062-27a4-483c-beba-fc313c44c447"
     },
     "wof:country":"ID",
     "wof:geomhash":"61afdf974c46cf883da3dfbd96f2829b",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gegunung Kidul",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

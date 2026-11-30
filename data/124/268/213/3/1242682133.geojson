@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430294018746: \"cd287b4f-fd6c-4cf9-8e4c-a262dfbf8e8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634917
+        "gn:id":1634917,
+        "ovtr:id":"cd287b4f-fd6c-4cf9-8e4c-a262dfbf8e8c"
     },
     "wof:country":"ID",
     "wof:geomhash":"b1927978b732ce5cf18817866340753d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarabantan",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

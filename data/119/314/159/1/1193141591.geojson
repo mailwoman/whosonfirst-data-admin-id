@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581935433632: \"1f4c49d6-eddf-4968-99d3-a266d1437884\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640646
+        "gn:id":8640646,
+        "ovtr:id":"1f4c49d6-eddf-4968-99d3-a266d1437884"
     },
     "wof:country":"ID",
     "wof:geomhash":"17d644c1615b4ef227d6ae17b8afa30c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantaupuri",
     "wof:parent_id":102073285,
     "wof:placetype":"locality",

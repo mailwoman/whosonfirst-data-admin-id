@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378050417085: \"224ec079-0cf3-4be0-9cac-b4f8f1affdf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646803
+        "gn:id":8646803,
+        "ovtr:id":"224ec079-0cf3-4be0-9cac-b4f8f1affdf5"
     },
     "wof:country":"ID",
     "wof:geomhash":"55a297580a812ba57358d83bb7f1c3a8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaraadang",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

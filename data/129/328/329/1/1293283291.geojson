@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121338664297: \"74c8b4ba-d8ad-472c-9530-a961bd0aa052\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6561407
+        "gn:id":6561407,
+        "ovtr:id":"74c8b4ba-d8ad-472c-9530-a961bd0aa052"
     },
     "wof:country":"ID",
     "wof:geomhash":"8a4fde3e042c6bef39610afcce8dd084",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sengon Wetan",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

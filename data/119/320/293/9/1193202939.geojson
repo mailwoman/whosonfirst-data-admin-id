@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766051884003: \"fd1ee2aa-4b5a-4ff0-ab83-d2cadf332575\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8432923
+        "gn:id":8432923,
+        "ovtr:id":"fd1ee2aa-4b5a-4ff0-ab83-d2cadf332575"
     },
     "wof:country":"ID",
     "wof:geomhash":"bfb66dcce5d0d2ff7033fe65e79dbbea",
@@ -83,7 +90,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangsang",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

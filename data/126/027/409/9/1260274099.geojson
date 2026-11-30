@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310741526592: \"37764d01-f15d-4789-8970-fc769978f382\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1973425
+        "gn:id":1973425,
+        "ovtr:id":"37764d01-f15d-4789-8970-fc769978f382"
     },
     "wof:country":"ID",
     "wof:geomhash":"259711f2313eab9c0eb01c7e6f96cd62",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kronden",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

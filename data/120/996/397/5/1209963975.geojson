@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972914220090: \"b65d430a-a4c4-40e3-8d80-f05495e527b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1633644
+        "gn:id":1633644,
+        "ovtr:id":"b65d430a-a4c4-40e3-8d80-f05495e527b6"
     },
     "wof:country":"ID",
     "wof:geomhash":"d793c1377f31d6c7e39dc1acd1ac3ed3",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ohoirat",
     "wof:parent_id":1108796835,
     "wof:placetype":"locality",

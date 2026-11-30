@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123766833745: \"8d615381-d685-4706-83fb-f9f3636fc2d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6751548
+        "gn:id":6751548,
+        "ovtr:id":"8d615381-d685-4706-83fb-f9f3636fc2d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"c01de3a86307b5be049c721639baa469",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaherang",
     "wof:parent_id":102073253,
     "wof:placetype":"locality",

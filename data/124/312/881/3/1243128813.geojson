@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319980789678: \"090c1e31-b448-4b02-9d58-0116e25d23a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614797
+        "gn:id":8614797,
+        "ovtr:id":"090c1e31-b448-4b02-9d58-0116e25d23a2"
     },
     "wof:country":"ID",
     "wof:geomhash":"4ea40a1c33876ae45abc6cdbb450eb2c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumban Ratus",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

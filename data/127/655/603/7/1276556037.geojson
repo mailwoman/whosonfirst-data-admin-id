@@ -23,6 +23,13 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11919949: \"Amlapura city\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11919949"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -44,7 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8224234
+        "gn:id":11919949
     },
     "wof:country":"ID",
     "wof:geomhash":"ff316c421e137a0b965ffaa78a930b26",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amlapura",
     "wof:parent_id":102073027,
     "wof:placetype":"locality",

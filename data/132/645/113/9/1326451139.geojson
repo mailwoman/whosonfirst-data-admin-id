@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174361732801: \"98d98b26-b14f-4aea-8fe9-962ed9fd1fe6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6565306
+        "gn:id":6565306,
+        "ovtr:id":"98d98b26-b14f-4aea-8fe9-962ed9fd1fe6"
     },
     "wof:country":"ID",
     "wof:geomhash":"d5bb05a1f562c6ceafa739dc86d0a9db",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wingkosanggrahan",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

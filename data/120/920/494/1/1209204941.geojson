@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069699050489: \"35f372d0-8e97-414b-972b-22ffcca82ee4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1965687
+        "gn:id":1965687,
+        "ovtr:id":"35f372d0-8e97-414b-972b-22ffcca82ee4"
     },
     "wof:country":"ID",
     "wof:geomhash":"de39fc25d38b7ca18bf891b160915001",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talang Suko",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

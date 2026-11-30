@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532264313289: \"c3f18a3a-4d6b-42fd-a6cd-daa532cb7b76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614762
+        "gn:id":8614762,
+        "ovtr:id":"c3f18a3a-4d6b-42fd-a6cd-daa532cb7b76"
     },
     "wof:country":"ID",
     "wof:geomhash":"062f321eadb6bf00586358479022c791",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Garugur",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

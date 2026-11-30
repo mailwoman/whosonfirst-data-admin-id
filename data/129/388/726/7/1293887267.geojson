@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826059420743: \"ac3268d2-bbc5-4edc-9377-ea418c634622\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700906
+        "gn:id":6700906,
+        "ovtr:id":"ac3268d2-bbc5-4edc-9377-ea418c634622"
     },
     "wof:country":"ID",
     "wof:geomhash":"602b1045eed65b12b02874205bd94962",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636637,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lambada Peukan",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

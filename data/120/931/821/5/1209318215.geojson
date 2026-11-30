@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704418974454: \"2676fcb8-51d8-49a7-99b7-7039b3b9c83f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215537
+        "gn:id":1215537,
+        "ovtr:id":"2676fcb8-51d8-49a7-99b7-7039b3b9c83f"
     },
     "wof:country":"ID",
     "wof:geomhash":"67dbd6744abbda796f8618ce3fc1c427",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babah Nipah",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

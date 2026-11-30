@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729219716009: \"d56b8ebf-d7ae-4730-ade8-700d0dbdae8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611592
+        "gn:id":8611592,
+        "ovtr:id":"d56b8ebf-d7ae-4730-ade8-700d0dbdae8d"
     },
     "wof:country":"ID",
     "wof:geomhash":"d4c2855455281b63bd375becbdeceb5f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sunggamjae",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

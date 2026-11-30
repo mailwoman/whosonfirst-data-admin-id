@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349911076733: \"918a2f7b-bf82-4a7a-a0ea-e0c82c9364ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8527046
+        "gn:id":8527046,
+        "ovtr:id":"918a2f7b-bf82-4a7a-a0ea-e0c82c9364ff"
     },
     "wof:country":"ID",
     "wof:geomhash":"b0d9094df750a548367a173f18fc3077",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungbetung",
     "wof:parent_id":102072719,
     "wof:placetype":"locality",

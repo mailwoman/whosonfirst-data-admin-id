@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033115585527: \"6771b848-7ce9-4471-a798-0a9a9c41d402\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1627020
+        "gn:id":1627020,
+        "ovtr:id":"6771b848-7ce9-4471-a798-0a9a9c41d402"
     },
     "wof:country":"ID",
     "wof:geomhash":"4729fed8de14f2515b9f87b16623c7ff",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simpangayam",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

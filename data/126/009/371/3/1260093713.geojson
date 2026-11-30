@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376320453555: \"1bf8432d-d390-4c15-9b63-4410114d4040\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704144
+        "gn:id":6704144,
+        "ovtr:id":"1bf8432d-d390-4c15-9b63-4410114d4040"
     },
     "wof:country":"ID",
     "wof:geomhash":"152d562bbf95caf00a51e481b5f56721",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubok Aceh",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

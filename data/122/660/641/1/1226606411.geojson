@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574251134483: \"8715546f-8e1f-44c7-ac4b-82a7a47844a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1633642
+        "gn:id":1633642,
+        "ovtr:id":"8715546f-8e1f-44c7-ac4b-82a7a47844a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"402d2d82c5ef78273f6a052d27877417",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ohiran",
     "wof:parent_id":1108796835,
     "wof:placetype":"locality",

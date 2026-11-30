@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189785056002: \"d72fe160-5738-4f44-bf99-5acf278800bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701525
+        "gn:id":6701525,
+        "ovtr:id":"d72fe160-5738-4f44-bf99-5acf278800bb"
     },
     "wof:country":"ID",
     "wof:geomhash":"80a53ddc83391ded694b64b849f4543c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukasama",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

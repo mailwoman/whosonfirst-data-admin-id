@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815464100356: \"d769b2f9-cb47-4c1c-a3b0-3d763d00c938\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733357
+        "gn:id":6733357,
+        "ovtr:id":"d769b2f9-cb47-4c1c-a3b0-3d763d00c938"
     },
     "wof:country":"ID",
     "wof:geomhash":"e4fd4431734329765d48f7935b57010b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanrangan",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

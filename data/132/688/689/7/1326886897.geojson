@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169307486768: \"23d2cd80-811e-4f24-b854-7677f8903afa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706124
+        "gn:id":6706124,
+        "ovtr:id":"23d2cd80-811e-4f24-b854-7677f8903afa"
     },
     "wof:country":"ID",
     "wof:geomhash":"f5f3db9e278a89746e499c87e7b9866f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjung Bberingin",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539123839350: \"2d0e3a92-1ea8-4344-ac61-e17d33cdb343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614832
+        "gn:id":8614832,
+        "ovtr:id":"2d0e3a92-1ea8-4344-ac61-e17d33cdb343"
     },
     "wof:country":"ID",
     "wof:geomhash":"6e1904126e4844d1ce12ad0bcc0da717",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hurase",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

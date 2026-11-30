@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909698234386: \"22f28e9a-eb1d-4c02-afd0-4ef49f3fa08f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7375383
+        "gn:id":7375383,
+        "ovtr:id":"22f28e9a-eb1d-4c02-afd0-4ef49f3fa08f"
     },
     "wof:country":"ID",
     "wof:geomhash":"57e71168be2ec12aa5cdf4f042be49de",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mojo Wetan",
     "wof:parent_id":102073309,
     "wof:placetype":"locality",

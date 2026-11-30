@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101634897914: \"490ff174-9442-4728-873d-7e1590bc8b92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863315
+        "gn:id":7863315,
+        "ovtr:id":"490ff174-9442-4728-873d-7e1590bc8b92"
     },
     "wof:country":"ID",
     "wof:geomhash":"009792ac11a87571f640f0385c91fdcb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614721405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungterang",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

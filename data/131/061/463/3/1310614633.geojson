@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087757405984: \"82331f48-4ca0-496b-ab52-646d234b2e1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711630
+        "gn:id":6711630,
+        "ovtr:id":"82331f48-4ca0-496b-ab52-646d234b2e1c"
     },
     "wof:country":"ID",
     "wof:geomhash":"c78e370c71e25eff8e0d02fb7c2a2726",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Peunawa",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

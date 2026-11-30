@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896661731367: \"d2b22136-2698-4ad3-8e1a-952d0187626e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6200049
+        "gn:id":6200049,
+        "ovtr:id":"d2b22136-2698-4ad3-8e1a-952d0187626e"
     },
     "wof:country":"ID",
     "wof:geomhash":"768edd19fe15c9b23058de1703d94221",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwadunganjurang",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

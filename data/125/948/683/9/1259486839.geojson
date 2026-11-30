@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596668029030: \"259b5883-fc57-473e-b4a8-8f0a496500d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713792
+        "gn:id":6713792,
+        "ovtr:id":"259b5883-fc57-473e-b4a8-8f0a496500d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"565f5a8a0fa610c0af04a1e10555dc08",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujongpadang",
     "wof:parent_id":102073099,
     "wof:placetype":"locality",

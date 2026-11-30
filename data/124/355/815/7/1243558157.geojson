@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371143130241: \"13ebc476-b0b5-4098-8902-91716d2e484b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705624
+        "gn:id":6705624,
+        "ovtr:id":"13ebc476-b0b5-4098-8902-91716d2e484b"
     },
     "wof:country":"ID",
     "wof:geomhash":"39bd365487de48ffdea94c9867a4af30",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Mesjid",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

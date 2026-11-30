@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982712930293: \"c1ad50ad-6b9b-49ca-a382-9f1819cc8723\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6828762
+        "gn:id":6828762,
+        "ovtr:id":"c1ad50ad-6b9b-49ca-a382-9f1819cc8723"
     },
     "wof:country":"ID",
     "wof:geomhash":"bae3b2d3b7c9d31bcb1e14fe0adb9543",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangsentul",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

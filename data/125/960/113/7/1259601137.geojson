@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819137162817: \"9cefa053-e2be-4359-a66e-0ca9c4fae662\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1622224
+        "gn:id":1622224,
+        "ovtr:id":"9cefa053-e2be-4359-a66e-0ca9c4fae662"
     },
     "wof:country":"ID",
     "wof:geomhash":"47407badfc371044adffe915ee052b8d",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walang Tengah",
     "wof:parent_id":1108796843,
     "wof:placetype":"locality",

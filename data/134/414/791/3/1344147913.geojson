@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065911976319: \"79797ce6-62c4-4bff-a859-a43d6ca1fcfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257733
+        "gn:id":6257733,
+        "ovtr:id":"79797ce6-62c4-4bff-a859-a43d6ca1fcfa"
     },
     "wof:country":"ID",
     "wof:geomhash":"46afbb2a73d115afcf4b75810066993c",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Warunglanang",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

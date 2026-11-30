@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8669004390068: \"8a9d4b0b-274d-4c85-b943-539b31728dc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1969636
+        "gn:id":1969636,
+        "ovtr:id":"8a9d4b0b-274d-4c85-b943-539b31728dc3"
     },
     "wof:country":"ID",
     "wof:geomhash":"d3566833aeec8d455b0659e588a2fadf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bitoeng",
     "wof:parent_id":102072633,
     "wof:placetype":"locality",

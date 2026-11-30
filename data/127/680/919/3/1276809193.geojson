@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624601138417: \"7e4e3e57-0684-4827-8099-13be1b419156\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634916
+        "gn:id":1634916,
+        "ovtr:id":"7e4e3e57-0684-4827-8099-13be1b419156"
     },
     "wof:country":"ID",
     "wof:geomhash":"433eab1cd3ea69f320f56c67bc93a364",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muarabatun",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

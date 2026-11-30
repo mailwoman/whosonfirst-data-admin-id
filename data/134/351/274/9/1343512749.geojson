@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259121546094: \"cfe0a6b5-b5b9-45b7-bdc2-2644709b3997\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736161
+        "gn:id":6736161,
+        "ovtr:id":"cfe0a6b5-b5b9-45b7-bdc2-2644709b3997"
     },
     "wof:country":"ID",
     "wof:geomhash":"b8b1f1cf1629ebd704db0611269c2fff",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balangbalang",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

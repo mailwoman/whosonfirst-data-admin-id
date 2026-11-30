@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858227815254: \"b04a3551-7796-45c7-87f7-8fa1affb9007\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711610
+        "gn:id":6711610,
+        "ovtr:id":"b04a3551-7796-45c7-87f7-8fa1affb9007"
     },
     "wof:country":"ID",
     "wof:geomhash":"13555fbe7c6472524158e34132848902",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Bateung Brok",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

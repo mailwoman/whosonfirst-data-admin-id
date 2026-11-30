@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035777586478: \"02b8478b-7ecc-4c3f-af5a-dc6dd0d5ff1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1651541
+        "gn:id":1651541,
+        "ovtr:id":"02b8478b-7ecc-4c3f-af5a-dc6dd0d5ff1f"
     },
     "wof:country":"ID",
     "wof:geomhash":"d24a18c90fa7e04537d84c48a4b31673",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambengambeng",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

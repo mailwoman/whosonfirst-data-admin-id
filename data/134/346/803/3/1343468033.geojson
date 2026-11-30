@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145132673470: \"55d5d46f-6134-4977-ad8e-0fc3a43cabe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711937
+        "gn:id":6711937,
+        "ovtr:id":"55d5d46f-6134-4977-ad8e-0fc3a43cabe2"
     },
     "wof:country":"ID",
     "wof:geomhash":"c9c38497c267aae5fb93325a97c3bdb0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Simpo",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

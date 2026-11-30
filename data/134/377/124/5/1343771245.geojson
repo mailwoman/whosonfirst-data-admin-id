@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786138210197: \"173d7595-016a-409f-856c-6fd92fcbbe8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704172
+        "gn:id":6704172,
+        "ovtr:id":"173d7595-016a-409f-856c-6fd92fcbbe8a"
     },
     "wof:country":"ID",
     "wof:geomhash":"04fc870dea8b6fcc5347be909ade2044",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungbayu",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

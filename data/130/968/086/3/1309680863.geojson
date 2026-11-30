@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268138875956: \"b7f67d65-2948-42e8-8fa7-f385fc37c16a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976989
+        "gn:id":1976989,
+        "ovtr:id":"b7f67d65-2948-42e8-8fa7-f385fc37c16a"
     },
     "wof:country":"ID",
     "wof:geomhash":"9def0ad1a407c983640322de9bb4026d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kafofo",
     "wof:parent_id":102072761,
     "wof:placetype":"locality",

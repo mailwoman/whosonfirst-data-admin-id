@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319649349654: \"c420de04-8366-4f2f-842c-a4aeec27bb9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625911
+        "gn:id":1625911,
+        "ovtr:id":"c420de04-8366-4f2f-842c-a4aeec27bb9a"
     },
     "wof:country":"ID",
     "wof:geomhash":"219b082d61f76bfb573dd83615785f47",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungourangas",
     "wof:parent_id":102072961,
     "wof:placetype":"locality",

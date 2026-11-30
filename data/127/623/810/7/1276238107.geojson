@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603051535283: \"6cf06449-84e6-480d-a656-76b75e9b0e49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632680
+        "gn:id":1632680,
+        "ovtr:id":"6cf06449-84e6-480d-a656-76b75e9b0e49"
     },
     "wof:country":"ID",
     "wof:geomhash":"fe6d0240d08a30339813b6bbbaba5c27",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangkalan lampara",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

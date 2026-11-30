@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105314365449: \"5df6a095-9ab7-4b39-a657-31f95ca64e4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8581265
+        "gn:id":8581265,
+        "ovtr:id":"5df6a095-9ab7-4b39-a657-31f95ca64e4e"
     },
     "wof:country":"ID",
     "wof:geomhash":"d726d6e5b0b664b24df9f620c9d2528e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Congcongtengah",
     "wof:parent_id":1108796905,
     "wof:placetype":"locality",

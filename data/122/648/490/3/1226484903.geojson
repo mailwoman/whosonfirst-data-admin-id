@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070305458498: \"a63b8f03-eabd-4a54-b8a8-a999b0f0052e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734309
+        "gn:id":6734309,
+        "ovtr:id":"a63b8f03-eabd-4a54-b8a8-a999b0f0052e"
     },
     "wof:country":"ID",
     "wof:geomhash":"45f0e0228eb3d9ad0951b1e02f9b51b7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moncongloelappara",
     "wof:parent_id":102073549,
     "wof:placetype":"locality",

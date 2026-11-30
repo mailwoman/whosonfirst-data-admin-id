@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528823532376: \"7a021fe6-8b27-47d0-b9f6-17629702bfb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971397
+        "gn:id":1971397,
+        "ovtr:id":"7a021fe6-8b27-47d0-b9f6-17629702bfb5"
     },
     "wof:country":"ID",
     "wof:geomhash":"35818711055e796cf9a976481cfbc015",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wringinpitu",
     "wof:parent_id":102073553,
     "wof:placetype":"locality",

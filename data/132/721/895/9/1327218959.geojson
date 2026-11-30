@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576938637163: \"36ef7ae4-c14a-4430-a480-e7d1c6cc625f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410039
+        "gn:id":6410039,
+        "ovtr:id":"36ef7ae4-c14a-4430-a480-e7d1c6cc625f"
     },
     "wof:country":"ID",
     "wof:geomhash":"cea2d205ec24137ddd90faa4413a057c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangbanyu",
     "wof:parent_id":102072775,
     "wof:placetype":"locality",

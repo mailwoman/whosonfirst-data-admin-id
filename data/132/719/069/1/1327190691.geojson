@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541669630721: \"41b65803-9a60-4f47-9e68-663d5df05fdb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702930
+        "gn:id":6702930,
+        "ovtr:id":"41b65803-9a60-4f47-9e68-663d5df05fdb"
     },
     "wof:country":"ID",
     "wof:geomhash":"b5ac1c0f63f7f742c79cc945c510cbc0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hilijihono",
     "wof:parent_id":102072653,
     "wof:placetype":"locality",

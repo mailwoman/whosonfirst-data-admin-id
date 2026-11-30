@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495213273188: \"15df0e60-8a92-481a-be28-e7c07df8c6b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632772
+        "gn:id":1632772,
+        "ovtr:id":"15df0e60-8a92-481a-be28-e7c07df8c6b7"
     },
     "wof:country":"ID",
     "wof:geomhash":"cf447bc97c4e54c0ae0ced0a3e3ca67b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangelah",
     "wof:parent_id":102073513,
     "wof:placetype":"locality",

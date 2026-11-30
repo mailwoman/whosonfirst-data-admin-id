@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237242687101: \"2bf328a0-bcf0-49cd-ab89-0ba9514aa52f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1647756
+        "gn:id":1647756,
+        "ovtr:id":"2bf328a0-bcf0-49cd-ab89-0ba9514aa52f"
     },
     "wof:country":"ID",
     "wof:geomhash":"eb71f99a211a1a65e1a960d5de42f84b",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulucenrana",
     "wof:parent_id":102072745,
     "wof:placetype":"locality",

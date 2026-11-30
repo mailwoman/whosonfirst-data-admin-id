@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182039109468: \"dd29926e-b85c-4f9f-9807-2fceea9193fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649094
+        "gn:id":1649094,
+        "ovtr:id":"dd29926e-b85c-4f9f-9807-2fceea9193fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"ff5fd47d1145b5cc48c3f4ea3560613b",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benua-lawas",
     "wof:parent_id":102072791,
     "wof:placetype":"locality",

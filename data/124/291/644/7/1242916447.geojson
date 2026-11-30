@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730060677035: \"8d431043-23a3-4267-8f4e-235ddc0165bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8610669
+        "gn:id":8610669,
+        "ovtr:id":"8d431043-23a3-4267-8f4e-235ddc0165bc"
     },
     "wof:country":"ID",
     "wof:geomhash":"561b8895e8f682334ab1c797018cca45",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukberembun",
     "wof:parent_id":1108796923,
     "wof:placetype":"locality",

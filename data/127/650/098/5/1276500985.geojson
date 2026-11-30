@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303991112086: \"df0d9021-afeb-4de0-9d55-a4d80c22c75b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721212
+        "gn:id":6721212,
+        "ovtr:id":"df0d9021-afeb-4de0-9d55-a4d80c22c75b"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8b7a8ef80513f8f47549ed2709ab023",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantai Labu Pekan Tiga",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

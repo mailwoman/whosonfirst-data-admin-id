@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103092368937: \"538bcdd2-0b61-4167-b984-26e300e1cb26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214912
+        "gn:id":1214912,
+        "ovtr:id":"538bcdd2-0b61-4167-b984-26e300e1cb26"
     },
     "wof:country":"ID",
     "wof:geomhash":"92b29330f197a99635c0d90ac509aea1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keude Karieng",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

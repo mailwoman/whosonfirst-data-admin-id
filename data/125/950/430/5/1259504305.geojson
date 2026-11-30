@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154375833408: \"9e6989be-0452-4dc4-8216-5c8d6ac71d5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563532
+        "gn:id":6563532,
+        "ovtr:id":"9e6989be-0452-4dc4-8216-5c8d6ac71d5d"
     },
     "wof:country":"ID",
     "wof:geomhash":"3ba2234eda85501a72fcc8c1588954e0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukuhpos",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

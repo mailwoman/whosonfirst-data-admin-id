@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418943223737: \"ccbe345b-1764-4ad0-9a5e-2f3a91ed9349\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7582120
+        "gn:id":7582120,
+        "ovtr:id":"ccbe345b-1764-4ad0-9a5e-2f3a91ed9349"
     },
     "wof:country":"ID",
     "wof:geomhash":"5ede25cac8122ac093892dc9a2ba3fb8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pondokdalam",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

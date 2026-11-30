@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808863392094: \"a522492e-9f25-4b8f-9093-2702a2426fdb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7545477
+        "gn:id":7545477,
+        "ovtr:id":"a522492e-9f25-4b8f-9093-2702a2426fdb"
     },
     "wof:country":"ID",
     "wof:geomhash":"73aeeaa693e0a9d95a41bc4591f56cc6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batulayar Utara",
     "wof:parent_id":102073147,
     "wof:placetype":"locality",

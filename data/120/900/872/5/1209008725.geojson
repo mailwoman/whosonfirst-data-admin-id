@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643077330366: \"6ee3ca3b-34d3-4228-9151-07045ee50543\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8453986
+        "gn:id":8453986,
+        "ovtr:id":"6ee3ca3b-34d3-4228-9151-07045ee50543"
     },
     "wof:country":"ID",
     "wof:geomhash":"8ee67a8554a5949fd61ba7635ed232ff",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614715215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungpasir",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

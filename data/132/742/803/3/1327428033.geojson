@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347976967482: \"ebc344e6-ca55-4ab3-997d-27263a213fa7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6370806
+        "gn:id":6370806,
+        "ovtr:id":"ebc344e6-ca55-4ab3-997d-27263a213fa7"
     },
     "wof:country":"ID",
     "wof:geomhash":"04d14376b0b597b78b7e75b9a54216ed",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penican",
     "wof:parent_id":102072921,
     "wof:placetype":"locality",

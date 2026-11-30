@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890065929139: \"b2a179c9-ba5f-4668-8caf-e0b4d6a2b78b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704303
+        "gn:id":6704303,
+        "ovtr:id":"b2a179c9-ba5f-4668-8caf-e0b4d6a2b78b"
     },
     "wof:country":"ID",
     "wof:geomhash":"6f179846958b6b1f3d30d0e71f66b5d8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutagodang",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012653942333: \"21f69b04-658d-4abf-b5b0-8dafd58f19b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1952040
+        "gn:id":1952040,
+        "ovtr:id":"21f69b04-658d-4abf-b5b0-8dafd58f19b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"73064c31fdcd8c6e894e410c32b23970",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Astomulyo",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

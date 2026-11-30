@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612232159699: \"2f1780b7-f012-41c1-b3bb-c298893238c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364746
+        "gn:id":8364746,
+        "ovtr:id":"2f1780b7-f012-41c1-b3bb-c298893238c9"
     },
     "wof:country":"ID",
     "wof:geomhash":"e6c7794c898cff0bcda5979df260a3cd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungjati",
     "wof:parent_id":102073475,
     "wof:placetype":"locality",

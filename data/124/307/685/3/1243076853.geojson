@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641772320582: \"e573b696-65be-4fab-b54f-f0f8c014bc27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728246
+        "gn:id":6728246,
+        "ovtr:id":"e573b696-65be-4fab-b54f-f0f8c014bc27"
     },
     "wof:country":"ID",
     "wof:geomhash":"ee88e62f35548758511c87e6f417d1e2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Me",
     "wof:parent_id":1108796777,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937523969785: \"c0a2e04f-bded-489a-bfb4-6133795846a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8551284
+        "gn:id":8551284,
+        "ovtr:id":"c0a2e04f-bded-489a-bfb4-6133795846a2"
     },
     "wof:country":"ID",
     "wof:geomhash":"3a89f9b09622027e1d54a86df6be5609",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungairutas",
     "wof:parent_id":102073345,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949752918216: \"11da571d-87ee-468a-b7c4-42650e0d7628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701883
+        "gn:id":6701883,
+        "ovtr:id":"11da571d-87ee-468a-b7c4-42650e0d7628"
     },
     "wof:country":"ID",
     "wof:geomhash":"3581a22df7d8229fba3f664f66d2d493",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perbaingan",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

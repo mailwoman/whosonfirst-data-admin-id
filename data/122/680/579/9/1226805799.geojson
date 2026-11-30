@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898791323880: \"142906fb-bc8a-4463-be76-66683b347e3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701847
+        "gn:id":6701847,
+        "ovtr:id":"142906fb-bc8a-4463-be76-66683b347e3b"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf3fbc13dc96ad1a8e1424e0a57d296c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durian Puluhan",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266318260618: \"92df5b7f-0572-4a30-96f2-281881053b48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8632965
+        "gn:id":8632965,
+        "ovtr:id":"92df5b7f-0572-4a30-96f2-281881053b48"
     },
     "wof:country":"ID",
     "wof:geomhash":"5df99c1c940295d56546e0ba331af2d9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burburan",
     "wof:parent_id":102073109,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782360985215: \"caf65a44-5eea-4ad6-be53-e928f41c56cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1969341
+        "gn:id":1969341,
+        "ovtr:id":"caf65a44-5eea-4ad6-be53-e928f41c56cd"
     },
     "wof:country":"ID",
     "wof:geomhash":"b3ea0a967bd2021507554e4f057d0672",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teteuri",
     "wof:parent_id":1108796929,
     "wof:placetype":"locality",

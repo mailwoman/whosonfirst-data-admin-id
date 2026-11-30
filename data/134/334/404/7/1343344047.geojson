@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402404479820: \"65a512ba-ff12-476b-becc-13bef8b7bb66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8362528
+        "gn:id":8362528,
+        "ovtr:id":"65a512ba-ff12-476b-becc-13bef8b7bb66"
     },
     "wof:country":"ID",
     "wof:geomhash":"3957be03cd6fd572d38f9929aa9a1d83",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srinumpi",
     "wof:parent_id":102072943,
     "wof:placetype":"locality",

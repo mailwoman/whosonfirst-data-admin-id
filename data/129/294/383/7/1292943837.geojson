@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203433169874: \"ec0bc8f7-ebc7-4d1d-8ae0-68ad7fda8b09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723307
+        "gn:id":6723307,
+        "ovtr:id":"ec0bc8f7-ebc7-4d1d-8ae0-68ad7fda8b09"
     },
     "wof:country":"ID",
     "wof:geomhash":"51202a2c75b69ecd6d08fe0efc02ffc6",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batulangkah Besar",
     "wof:parent_id":1108796925,
     "wof:placetype":"locality",

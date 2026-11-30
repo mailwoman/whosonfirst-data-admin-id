@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641600884820: \"4239f25e-67bf-4832-9e07-e984a1e1dc1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705642
+        "gn:id":6705642,
+        "ovtr:id":"4239f25e-67bf-4832-9e07-e984a1e1dc1a"
     },
     "wof:country":"ID",
     "wof:geomhash":"900531bb2f3d9ee71c1aca621ec1f15d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gampong Cot",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

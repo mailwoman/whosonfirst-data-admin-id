@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101600098021: \"72cf79a7-65cd-4c2b-ade1-475d6f426704\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6259954
+        "gn:id":6259954,
+        "ovtr:id":"72cf79a7-65cd-4c2b-ade1-475d6f426704"
     },
     "wof:country":"ID",
     "wof:geomhash":"5c8c90fb9ff310e9cf7dd4230ffc9349",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sedangmulyo",
     "wof:parent_id":102073469,
     "wof:placetype":"locality",

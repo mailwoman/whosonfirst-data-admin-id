@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287085473922: \"dd0b86f3-6beb-4e83-8806-7cdc1a952e92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615280
+        "gn:id":8615280,
+        "ovtr:id":"dd0b86f3-6beb-4e83-8806-7cdc1a952e92"
     },
     "wof:country":"ID",
     "wof:geomhash":"3b483f4987a66a37f5480a2b1d55f307",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Tuhul",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530511629184: \"3c18475a-6f04-4656-8f22-23ca4a2af118\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724699
+        "gn:id":6724699,
+        "ovtr:id":"3c18475a-6f04-4656-8f22-23ca4a2af118"
     },
     "wof:country":"ID",
     "wof:geomhash":"0c842b888f7a6553b12dc847d1fbe519",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Te Bing Tinggi",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

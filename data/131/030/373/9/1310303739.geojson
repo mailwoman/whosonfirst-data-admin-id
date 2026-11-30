@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745144129457: \"51a9f595-daf8-45d2-b4a1-80db5a6d5b81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640621
+        "gn:id":8640621,
+        "ovtr:id":"51a9f595-daf8-45d2-b4a1-80db5a6d5b81"
     },
     "wof:country":"ID",
     "wof:geomhash":"a3e7fa21f5231e42d4c2ef623c4fb00f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaubetung",
     "wof:parent_id":102073285,
     "wof:placetype":"locality",

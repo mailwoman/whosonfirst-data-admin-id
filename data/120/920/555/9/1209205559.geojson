@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8078819404960: \"427a1e6d-a7e4-4fd7-ae58-7e43572bb15c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6261698
+        "gn:id":6261698,
+        "ovtr:id":"427a1e6d-a7e4-4fd7-ae58-7e43572bb15c"
     },
     "wof:country":"ID",
     "wof:geomhash":"fec43db2be7d22d4251514ff34174947",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brenggong Lor",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

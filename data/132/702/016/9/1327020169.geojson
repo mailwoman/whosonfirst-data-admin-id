@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519936235153: \"8260ebf4-47bd-4a52-8691-d6c8205e34a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1971386
+        "gn:id":1971386,
+        "ovtr:id":"8260ebf4-47bd-4a52-8691-d6c8205e34a3"
     },
     "wof:country":"ID",
     "wof:geomhash":"8699e60273ba4aa2ebff71bfac09303b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakungpringgodani",
     "wof:parent_id":102073553,
     "wof:placetype":"locality",

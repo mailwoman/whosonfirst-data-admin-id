@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862270810952: \"70b326ed-3258-45a0-a5f9-e8183a48a4f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719438
+        "gn:id":6719438,
+        "ovtr:id":"70b326ed-3258-45a0-a5f9-e8183a48a4f8"
     },
     "wof:country":"ID",
     "wof:geomhash":"f033d8ca70b3aa6b0bbc3779e9ec81b9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiular",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

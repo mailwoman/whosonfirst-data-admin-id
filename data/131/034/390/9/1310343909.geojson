@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976152297298: \"1a595fe6-0529-46d4-8c9b-b53033502b6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732958
+        "gn:id":6732958,
+        "ovtr:id":"1a595fe6-0529-46d4-8c9b-b53033502b6b"
     },
     "wof:country":"ID",
     "wof:geomhash":"7db624d475adcf2a9afcf237300e510f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontorea",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

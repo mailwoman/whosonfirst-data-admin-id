@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267638768122: \"6f466cc9-39d1-4f31-b63c-5fcb1f195728\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705922
+        "gn:id":6705922,
+        "ovtr:id":"6f466cc9-39d1-4f31-b63c-5fcb1f195728"
     },
     "wof:country":"ID",
     "wof:geomhash":"785088aadb0bd8af81efbcd6843dc268",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aludrien",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

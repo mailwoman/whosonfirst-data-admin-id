@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147924959277: \"3f1d2e9c-7901-420a-a63f-b9f525e5f5eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1621340
+        "gn:id":1621340,
+        "ovtr:id":"3f1d2e9c-7901-420a-a63f-b9f525e5f5eb"
     },
     "wof:country":"ID",
     "wof:geomhash":"34e7adb8117556abaf62e1a8ffff8c3d",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wotariri",
     "wof:parent_id":102072595,
     "wof:placetype":"locality",

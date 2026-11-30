@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124616376686: \"f1105301-e0e7-4bda-a624-977861c7b370\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647514
+        "gn:id":8647514,
+        "ovtr:id":"f1105301-e0e7-4bda-a624-977861c7b370"
     },
     "wof:country":"ID",
     "wof:geomhash":"58a7ecb91a27572960d91dd940ac965e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dayakpitap",
     "wof:parent_id":102072829,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203675312612: \"8f8708d1-c335-4a63-bdb2-d3619e0bd86f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723203
+        "gn:id":6723203,
+        "ovtr:id":"8f8708d1-c335-4a63-bdb2-d3619e0bd86f"
     },
     "wof:country":"ID",
     "wof:geomhash":"875f7df7b6c77b7e3085b7e62500c8e7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gleputuh",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

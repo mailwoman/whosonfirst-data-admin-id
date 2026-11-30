@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636410537123: \"28c8a81b-9c19-4b56-85b1-b2f882c959bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712922
+        "gn:id":6712922,
+        "ovtr:id":"28c8a81b-9c19-4b56-85b1-b2f882c959bb"
     },
     "wof:country":"ID",
     "wof:geomhash":"deae8f3004acd3c58f174c34b6205375",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Air Tenang",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639314846400: \"4741a9a3-2d81-40fa-94fb-4bb76cfac968\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712592
+        "gn:id":6712592,
+        "ovtr:id":"4741a9a3-2d81-40fa-94fb-4bb76cfac968"
     },
     "wof:country":"ID",
     "wof:geomhash":"d2e9856286740a2bbce8cb6877a667f9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Merianjaya",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

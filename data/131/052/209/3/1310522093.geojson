@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139805612137: \"ef2fc98d-12a5-482b-bcd6-ab4f2745ee38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745690
+        "gn:id":6745690,
+        "ovtr:id":"ef2fc98d-12a5-482b-bcd6-ab4f2745ee38"
     },
     "wof:country":"ID",
     "wof:geomhash":"0c41baae83b41dbbe61f82941bbe955e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungbaru",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

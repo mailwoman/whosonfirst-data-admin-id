@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091869841530: \"37c37024-d9fa-4f77-aa69-edc47e3bc437\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719206
+        "gn:id":6719206,
+        "ovtr:id":"37c37024-d9fa-4f77-aa69-edc47e3bc437"
     },
     "wof:country":"ID",
     "wof:geomhash":"5406db275cfb0ca0084b2828c573330b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Rambee",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

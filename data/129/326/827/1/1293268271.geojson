@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208203311114: \"46ecbf87-3487-41ed-b14d-f47226b6353a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7376576
+        "gn:id":7376576,
+        "ovtr:id":"46ecbf87-3487-41ed-b14d-f47226b6353a"
     },
     "wof:country":"ID",
     "wof:geomhash":"622296cf739e09bcbe78495afa2dbac9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meremeng",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

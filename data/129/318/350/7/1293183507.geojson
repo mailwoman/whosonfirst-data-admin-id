@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989793501914: \"c57fccfb-73de-4031-a5d4-1bad4ed4a13b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7862140
+        "gn:id":7862140,
+        "ovtr:id":"c57fccfb-73de-4031-a5d4-1bad4ed4a13b"
     },
     "wof:country":"ID",
     "wof:geomhash":"20ae229ca2d1d0348bccdd10609bb455",
@@ -58,7 +65,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangbuah",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

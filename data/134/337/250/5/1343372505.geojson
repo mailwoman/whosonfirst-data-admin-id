@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361198274898: \"76ef445e-ced9-4f48-9cb3-94acbe7c57b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704906
+        "gn:id":6704906,
+        "ovtr:id":"76ef445e-ced9-4f48-9cb3-94acbe7c57b4"
     },
     "wof:country":"ID",
     "wof:geomhash":"ecafa57d972027ec105034ed0a3a1aad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rentang",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

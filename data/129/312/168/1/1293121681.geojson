@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705833553865: \"daeca4a7-b7f2-4a13-96a8-3f8c96d8305d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2007806
+        "gn:id":2007806,
+        "ovtr:id":"daeca4a7-b7f2-4a13-96a8-3f8c96d8305d"
     },
     "wof:country":"ID",
     "wof:geomhash":"945f4b8c5899f735cfb0c0bf01420139",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangmanis",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

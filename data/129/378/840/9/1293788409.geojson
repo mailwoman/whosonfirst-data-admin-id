@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222402496350: \"4cd9b710-ef68-4345-8a30-9dec78682be9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640682
+        "gn:id":8640682,
+        "ovtr:id":"4cd9b710-ef68-4345-8a30-9dec78682be9"
     },
     "wof:country":"ID",
     "wof:geomhash":"41879187847fd5bde4e55ccfc57eea90",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangunjayo",
     "wof:parent_id":102073075,
     "wof:placetype":"locality",

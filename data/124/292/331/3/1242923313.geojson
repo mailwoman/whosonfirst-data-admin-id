@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635320665291: \"3024d88c-4f47-4541-b6d9-a97b89a42822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1949412
+        "gn:id":1949412,
+        "ovtr:id":"3024d88c-4f47-4541-b6d9-a97b89a42822"
     },
     "wof:country":"ID",
     "wof:geomhash":"1be8dbc7753b269aab09e7ea5ff95011",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cibogo Hilir",
     "wof:parent_id":102073471,
     "wof:placetype":"locality",

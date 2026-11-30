@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952038126681: \"d2f36b7a-3c62-4381-9489-93bdeeeefcaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1643208
+        "gn:id":1643208,
+        "ovtr:id":"d2f36b7a-3c62-4381-9489-93bdeeeefcaf"
     },
     "wof:country":"ID",
     "wof:geomhash":"657fcd14303ffdf149c689e98bfccafe",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibuldalem",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",

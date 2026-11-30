@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831347328622: \"45796b16-5463-46ea-9418-6e89123d152a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646740
+        "gn:id":8646740,
+        "ovtr:id":"45796b16-5463-46ea-9418-6e89123d152a"
     },
     "wof:country":"ID",
     "wof:geomhash":"92dd063a710e0d8c912d82ff0c926ff2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614714706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tembaba",
     "wof:parent_id":102072601,
     "wof:placetype":"locality",

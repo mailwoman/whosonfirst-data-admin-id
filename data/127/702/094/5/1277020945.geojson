@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711281724802: \"81639003-991c-4a0b-9f0a-773fcaf52de2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8516334
+        "gn:id":8516334,
+        "ovtr:id":"81639003-991c-4a0b-9f0a-773fcaf52de2"
     },
     "wof:country":"ID",
     "wof:geomhash":"146c8cb0ec1d45ef2ba52f8063dd72cb",
@@ -86,7 +93,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selmana",
     "wof:parent_id":1108796827,
     "wof:placetype":"locality",

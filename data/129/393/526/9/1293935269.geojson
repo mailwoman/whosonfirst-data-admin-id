@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960667252385: \"ab92e041-d05d-45d9-ba26-aadc5b1a1875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8597212
+        "gn:id":8597212,
+        "ovtr:id":"ab92e041-d05d-45d9-ba26-aadc5b1a1875"
     },
     "wof:country":"ID",
     "wof:geomhash":"fdd334d30201860ccead1e964498063d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Merantibunting",
     "wof:parent_id":1108796911,
     "wof:placetype":"locality",

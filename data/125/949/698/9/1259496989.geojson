@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065329865240: \"46f6db93-500d-4ca7-8b09-3512033bc68e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718388
+        "gn:id":6718388,
+        "ovtr:id":"46f6db93-500d-4ca7-8b09-3512033bc68e"
     },
     "wof:country":"ID",
     "wof:geomhash":"ac13487739eb4eb1701bb8845582a5eb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krueng Lingka Timur",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

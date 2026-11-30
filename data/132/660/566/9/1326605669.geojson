@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327416762756: \"c732b9d4-405e-49b4-a532-a69e0be1f305\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8425069
+        "gn:id":8425069,
+        "ovtr:id":"c732b9d4-405e-49b4-a532-a69e0be1f305"
     },
     "wof:country":"ID",
     "wof:geomhash":"4d6a6af596113a4b31196d5e639c4a61",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Riangpadu",
     "wof:parent_id":102072817,
     "wof:placetype":"locality",

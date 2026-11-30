@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512508671558: \"24cd5f00-6881-43d8-b3aa-027e418cc500\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8627166
+        "gn:id":8627166,
+        "ovtr:id":"24cd5f00-6881-43d8-b3aa-027e418cc500"
     },
     "wof:country":"ID",
     "wof:geomhash":"e5edcc00d9f82bc650650cbc9ab9529c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungtua Julu",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

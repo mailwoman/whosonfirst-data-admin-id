@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549044977089: \"9991ec9e-cbf7-4686-8f66-d3e980ea7d2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471289
+        "gn:id":8471289,
+        "ovtr:id":"9991ec9e-cbf7-4686-8f66-d3e980ea7d2d"
     },
     "wof:country":"ID",
     "wof:geomhash":"233320793fad2eb22d686d250805035c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungdalam",
     "wof:parent_id":102073363,
     "wof:placetype":"locality",

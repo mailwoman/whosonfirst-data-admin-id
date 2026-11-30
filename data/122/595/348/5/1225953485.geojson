@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003902421666: \"95a93362-a7f0-4a30-af00-489fc7a4287e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708294
+        "gn:id":6708294,
+        "ovtr:id":"95a93362-a7f0-4a30-af00-489fc7a4287e"
     },
     "wof:country":"ID",
     "wof:geomhash":"13ac3569463c2457ea3d1a1e2dc4906c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurongraya",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

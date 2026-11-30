@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598879924220: \"6ab57c97-fda5-41f9-9189-8d01b0372913\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562962
+        "gn:id":6562962,
+        "ovtr:id":"6ab57c97-fda5-41f9-9189-8d01b0372913"
     },
     "wof:country":"ID",
     "wof:geomhash":"c21d4ce20b74c2400cc6dad0cb360036",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pengondalan",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

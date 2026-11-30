@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456502185414: \"d29e3ca3-46b0-4653-b614-677de8e0132e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381166
+        "gn:id":6381166,
+        "ovtr:id":"d29e3ca3-46b0-4653-b614-677de8e0132e"
     },
     "wof:country":"ID",
     "wof:geomhash":"c3371265ce68bc8c4c65133ceb169453",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maja Tengah",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

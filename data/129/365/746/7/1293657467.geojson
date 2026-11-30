@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505180259744: \"bd0a2682-11ca-4c19-a448-a51ef0ec64a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104106
+        "gn:id":7104106,
+        "ovtr:id":"bd0a2682-11ca-4c19-a448-a51ef0ec64a0"
     },
     "wof:country":"ID",
     "wof:geomhash":"ed44a7f4c9239748bba80a612bbabd48",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Labahpanjang",
     "wof:parent_id":102072683,
     "wof:placetype":"locality",

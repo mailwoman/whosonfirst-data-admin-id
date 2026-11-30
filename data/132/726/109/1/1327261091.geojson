@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268928189313: \"27f7940c-236d-454c-857c-1eea86415d8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8613696
+        "gn:id":8613696,
+        "ovtr:id":"27f7940c-236d-454c-857c-1eea86415d8c"
     },
     "wof:country":"ID",
     "wof:geomhash":"fa53d3e13345e3d886e78e14819b78ac",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunung Serlang",
     "wof:parent_id":102072657,
     "wof:placetype":"locality",

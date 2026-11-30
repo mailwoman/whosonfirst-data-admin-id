@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958004417672: \"35b6c9b9-decb-4a0c-94ae-d64a39c3f7f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700228
+        "gn:id":6700228,
+        "ovtr:id":"35b6c9b9-decb-4a0c-94ae-d64a39c3f7f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"ede059d23eadd1aea2d5f2dc031e028f",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Cingkam Dua",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

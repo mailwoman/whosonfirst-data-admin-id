@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339989943419: \"0a60e279-36b2-4889-bd17-1f4904dd6de2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611658
+        "gn:id":8611658,
+        "ovtr:id":"0a60e279-36b2-4889-bd17-1f4904dd6de2"
     },
     "wof:country":"ID",
     "wof:geomhash":"801bfba15b0bb4ec5d2a212f5f15fc16",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pundunjae",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

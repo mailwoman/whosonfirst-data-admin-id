@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502158690700: \"a385d59a-3c77-4ded-bb15-9fb174b23b51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1643586
+        "gn:id":1643586,
+        "ovtr:id":"a385d59a-3c77-4ded-bb15-9fb174b23b51"
     },
     "wof:country":"ID",
     "wof:geomhash":"9a35055e3a396dbb2977797b95da8170",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungputri",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

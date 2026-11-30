@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301003684270: \"f6a424a1-61e1-4517-a166-d146082e9d9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634423
+        "gn:id":1634423,
+        "ovtr:id":"f6a424a1-61e1-4517-a166-d146082e9d9a"
     },
     "wof:country":"ID",
     "wof:geomhash":"d4c659e213d45ea0abd21096cc192b49",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangaserawai",
     "wof:parent_id":102073121,
     "wof:placetype":"locality",

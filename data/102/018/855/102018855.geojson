@@ -12,6 +12,12 @@
     "iso:country":"ID",
     "lbl:latitude":-1.909659,
     "lbl:longitude":116.193335,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551894909606: \"60abff4b-fb5d-4fd1-b36a-b1c951b0a963\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-1.909659,
     "mps:longitude":116.193335,
     "mz:hierarchy_label":1,
@@ -43,7 +49,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1625175,
-        "gp:id":1048511
+        "gp:id":1048511,
+        "ovtr:id":"60abff4b-fb5d-4fd1-b36a-b1c951b0a963"
     },
     "wof:country":"ID",
     "wof:geomhash":"301e6643de794826157cfc4b1a0bdba2",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614712747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanahgrogot",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

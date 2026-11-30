@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668704486120: \"9933a66a-f2c0-473c-8f3c-d88a6f559995\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7054348,
+        "ovtr:id":"9933a66a-f2c0-473c-8f3c-d88a6f559995",
         "qs:id":1039529
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desa Pengeragoan",
     "wof:parent_id":102073261,
     "wof:placetype":"localadmin",

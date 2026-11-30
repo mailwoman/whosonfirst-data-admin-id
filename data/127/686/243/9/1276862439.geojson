@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533236593701: \"70129d6b-d24d-4297-bec1-ba56951f3710\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563049
+        "gn:id":6563049,
+        "ovtr:id":"70129d6b-d24d-4297-bec1-ba56951f3710"
     },
     "wof:country":"ID",
     "wof:geomhash":"985424fdf417c9afdee8492296091ba4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mojotengah",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

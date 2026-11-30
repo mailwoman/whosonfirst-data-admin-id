@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586336497692: \"6d76061a-87b8-4503-bbe7-65482e062cea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8776434
+        "gn:id":8776434,
+        "ovtr:id":"6d76061a-87b8-4503-bbe7-65482e062cea"
     },
     "wof:country":"ID",
     "wof:geomhash":"5fd2638187b6a675eab5b94cf92330ad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangduku",
     "wof:parent_id":102072875,
     "wof:placetype":"locality",

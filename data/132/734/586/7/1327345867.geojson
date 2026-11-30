@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477530132909: \"c87e3c6c-805b-4623-ae42-93ca229f949f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7038900
+        "gn:id":7038900,
+        "ovtr:id":"c87e3c6c-805b-4623-ae42-93ca229f949f"
     },
     "wof:country":"ID",
     "wof:geomhash":"0f28d2206007d43d87a4a3cfd453f9b5",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payangandesa",
     "wof:parent_id":102073127,
     "wof:placetype":"locality",

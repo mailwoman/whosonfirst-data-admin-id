@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682701323393: \"48c82da5-f29a-4288-b019-ef233a2af678\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8423379
+        "gn:id":8423379,
+        "ovtr:id":"48c82da5-f29a-4288-b019-ef233a2af678"
     },
     "wof:country":"ID",
     "wof:geomhash":"56521f8d00e03cecd6faad96c9ca4ce6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614715390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bungkil",
     "wof:parent_id":102072703,
     "wof:placetype":"locality",

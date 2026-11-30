@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784996960105: \"f42f421c-93f6-4466-8b35-eead21c499ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1622781
+        "gn:id":1622781,
+        "ovtr:id":"f42f421c-93f6-4466-8b35-eead21c499ec"
     },
     "wof:country":"ID",
     "wof:geomhash":"ae9e139163536a2dbd131bacea71c25b",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungtanjung",
     "wof:parent_id":1108796923,
     "wof:placetype":"locality",

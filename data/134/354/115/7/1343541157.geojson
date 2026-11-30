@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627281375229: \"463b50eb-7451-4df6-b61b-0d2d3f2e0516\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626012
+        "gn:id":1626012,
+        "ovtr:id":"463b50eb-7451-4df6-b61b-0d2d3f2e0516"
     },
     "wof:country":"ID",
     "wof:geomhash":"14e9e4eee21a2522089ee7a9edc8f121",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaibuluh",
     "wof:parent_id":102073427,
     "wof:placetype":"locality",

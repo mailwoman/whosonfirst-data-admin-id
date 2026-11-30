@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100498560316: \"2ff2d0d2-bdb6-479f-8357-642cf242bfc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8390508
+        "gn:id":8390508,
+        "ovtr:id":"2ff2d0d2-bdb6-479f-8357-642cf242bfc4"
     },
     "wof:country":"ID",
     "wof:geomhash":"727b5f59e89ff40aef00eecc5c38b376",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirpanjang",
     "wof:parent_id":102073039,
     "wof:placetype":"locality",

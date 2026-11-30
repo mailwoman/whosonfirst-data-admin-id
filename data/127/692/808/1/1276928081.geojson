@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260576687307: \"ec56e21b-cf98-4ad2-951c-f6077f6e573c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624277
+        "gn:id":1624277,
+        "ovtr:id":"ec56e21b-cf98-4ad2-951c-f6077f6e573c"
     },
     "wof:country":"ID",
     "wof:geomhash":"8aa45e2d2c7a5a74d983ce2b7b29a8ad",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukmuda",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032991338407: \"8bd376ca-a1eb-4c47-a537-aa2719970b3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526986
+        "gn:id":8526986,
+        "ovtr:id":"8bd376ca-a1eb-4c47-a537-aa2719970b3d"
     },
     "wof:country":"ID",
     "wof:geomhash":"ae348159bb9e7f706988eb5a099ef50c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gedungagung",
     "wof:parent_id":102072847,
     "wof:placetype":"locality",

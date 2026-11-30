@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354532561470: \"126f5c64-5386-4103-a0f2-4d5efc32cdb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611750
+        "gn:id":8611750,
+        "ovtr:id":"126f5c64-5386-4103-a0f2-4d5efc32cdb6"
     },
     "wof:country":"ID",
     "wof:geomhash":"5a8da5317df1a77f8763b200e3902f48",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simangambat",
     "wof:parent_id":102073109,
     "wof:placetype":"locality",

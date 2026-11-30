@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530876017345: \"5ce1a5ab-fbb6-4c44-8740-3913e041af70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1628324
+        "gn:id":1628324,
+        "ovtr:id":"5ce1a5ab-fbb6-4c44-8740-3913e041af70"
     },
     "wof:country":"ID",
     "wof:geomhash":"2a942a6c0a17f93cc668d7a3836da281",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seblat",
     "wof:parent_id":102072769,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412377647630: \"3b192f62-d070-4fea-b72b-d1fda7ec1a87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646867
+        "gn:id":8646867,
+        "ovtr:id":"3b192f62-d070-4fea-b72b-d1fda7ec1a87"
     },
     "wof:country":"ID",
     "wof:geomhash":"fa1cea88b9655615afa0398817dd2003",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaituak",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278852824819: \"4d6cfb51-b971-4069-b9bf-2d9ce170b8a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257802
+        "gn:id":6257802,
+        "ovtr:id":"4d6cfb51-b971-4069-b9bf-2d9ce170b8a1"
     },
     "wof:country":"ID",
     "wof:geomhash":"8b58319daed2e01044679a14d50078a0",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nglerak",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

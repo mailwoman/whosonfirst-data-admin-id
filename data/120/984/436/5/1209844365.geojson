@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447812411297: \"2a3839d9-39a7-49e9-882f-568c99039475\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967921
+        "gn:id":1967921,
+        "ovtr:id":"2a3839d9-39a7-49e9-882f-568c99039475"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -67,7 +74,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1706239774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Labuanuki",
     "wof:parent_id":1108796943,
     "wof:placetype":"locality",

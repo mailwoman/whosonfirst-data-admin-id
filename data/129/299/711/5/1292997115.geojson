@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866184619858: \"93d9e693-2e8f-493b-8fd2-04b705bfb9cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2007905
+        "gn:id":2007905,
+        "ovtr:id":"93d9e693-2e8f-493b-8fd2-04b705bfb9cb"
     },
     "wof:country":"ID",
     "wof:geomhash":"ba239c63311e57057a514720b0a55bad",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bendosari",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

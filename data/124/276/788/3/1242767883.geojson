@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091193008414: \"d7db78ab-aa66-4220-8da3-028e481e2723\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6864527
+        "gn:id":6864527,
+        "ovtr:id":"d7db78ab-aa66-4220-8da3-028e481e2723"
     },
     "wof:country":"ID",
     "wof:geomhash":"8b7ad8021c3aaca049c9218022701ac5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukoh Kidul",
     "wof:parent_id":102073377,
     "wof:placetype":"locality",

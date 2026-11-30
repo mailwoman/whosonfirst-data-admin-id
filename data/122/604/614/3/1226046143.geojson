@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418180854290: \"6b04421d-4b54-4768-a1ef-3bf9b9d99ebc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712877
+        "gn:id":6712877,
+        "ovtr:id":"6b04421d-4b54-4768-a1ef-3bf9b9d99ebc"
     },
     "wof:country":"ID",
     "wof:geomhash":"a15cca366490c3721faa33f5863e04a1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Baru",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

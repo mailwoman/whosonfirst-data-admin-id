@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281642473512: \"ac890919-2626-4d54-9962-cc61da3d1343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1633401
+        "gn:id":1633401,
+        "ovtr:id":"ac890919-2626-4d54-9962-cc61da3d1343"
     },
     "wof:country":"ID",
     "wof:geomhash":"078a2d5ff527eb3be8953c47d21e20de",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangairdingin",
     "wof:parent_id":1108796965,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097794274478: \"07528f96-04d8-4cb6-bb6d-7ac818812766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758690
+        "gn:id":6758690,
+        "ovtr:id":"07528f96-04d8-4cb6-bb6d-7ac818812766"
     },
     "wof:country":"ID",
     "wof:geomhash":"b5af6c951fad93399e100984c6586e97",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dringomesjid",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

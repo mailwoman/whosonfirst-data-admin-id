@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437850498147: \"483be3fb-b949-41e0-a7e8-3b4f8889584c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624271
+        "gn:id":1624271,
+        "ovtr:id":"483be3fb-b949-41e0-a7e8-3b4f8889584c"
     },
     "wof:country":"ID",
     "wof:geomhash":"820163788d87ca957b59d47e4bc4c80d",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukpambang",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

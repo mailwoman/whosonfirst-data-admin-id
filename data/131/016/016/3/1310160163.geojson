@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183465308502: \"b870c3ec-db86-4f74-b08b-2b6a7617ee5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701426
+        "gn:id":6701426,
+        "ovtr:id":"b870c3ec-db86-4f74-b08b-2b6a7617ee5b"
     },
     "wof:country":"ID",
     "wof:geomhash":"2f6ca9dac3e89242e1306a42b8926634",
@@ -80,7 +87,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambunan",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998457716782: \"6743084f-1a7c-44b1-a5cb-226d023f3d55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718809
+        "gn:id":6718809,
+        "ovtr:id":"6743084f-1a7c-44b1-a5cb-226d023f3d55"
     },
     "wof:country":"ID",
     "wof:geomhash":"95b844a79877bcf5921e1c496a2a7b1f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keude Krueng",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

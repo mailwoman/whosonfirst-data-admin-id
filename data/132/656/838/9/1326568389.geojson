@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199771716261: \"32e6d8b7-9465-47cf-945b-f6b31b4a15fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644074
+        "gn:id":1644074,
+        "ovtr:id":"32e6d8b7-9465-47cf-945b-f6b31b4a15fa"
     },
     "wof:country":"ID",
     "wof:geomhash":"1934624ac3c05f7b0503e975b675f63c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gilirang",
     "wof:parent_id":102073393,
     "wof:placetype":"locality",

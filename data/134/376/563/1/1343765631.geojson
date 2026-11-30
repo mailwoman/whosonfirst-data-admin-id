@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530279167722: \"dda4b458-0cf2-462f-ac48-1e58a4b6e7dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729843
+        "gn:id":6729843,
+        "ovtr:id":"dda4b458-0cf2-462f-ac48-1e58a4b6e7dd"
     },
     "wof:country":"ID",
     "wof:geomhash":"ebe808c3652d5766b8bd09b7864366d0",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Buket",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

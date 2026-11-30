@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376362979835: \"b5554b89-64f5-415e-8b1e-edf2686946a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640916
+        "gn:id":1640916,
+        "ovtr:id":"b5554b89-64f5-415e-8b1e-edf2686946a2"
     },
     "wof:country":"ID",
     "wof:geomhash":"b28935f2ba7a80a436fb2832e6697de4",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaurgading",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

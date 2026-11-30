@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772639235296: \"a51fa42b-4ea5-42a5-aee6-20e9cb70c321\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626804
+        "gn:id":1626804,
+        "ovtr:id":"a51fa42b-4ea5-42a5-aee6-20e9cb70c321"
     },
     "wof:country":"ID",
     "wof:geomhash":"81b33fdb54b5b4f3fa40b29d420a20ed",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitombol",
     "wof:parent_id":102072729,
     "wof:placetype":"locality",

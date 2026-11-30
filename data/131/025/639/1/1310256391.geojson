@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484499541657: \"512325bb-72cf-46ea-91fc-9e05560f09c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8475694
+        "gn:id":8475694,
+        "ovtr:id":"512325bb-72cf-46ea-91fc-9e05560f09c2"
     },
     "wof:country":"ID",
     "wof:geomhash":"bef30255cf4e42d17e1824b0aef1df1c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangjerinjing",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

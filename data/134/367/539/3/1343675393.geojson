@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092820615552: \"81e2dff5-b875-45fd-857d-75b84ced1178\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712039
+        "gn:id":6712039,
+        "ovtr:id":"81e2dff5-b875-45fd-857d-75b84ced1178"
     },
     "wof:country":"ID",
     "wof:geomhash":"38ee9dceb6589cdbf3c70b9444d1575b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Labuhankeude",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191467389564: \"7b82b212-096d-4782-9dce-6111066f9374\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8457987
+        "gn:id":8457987,
+        "ovtr:id":"7b82b212-096d-4782-9dce-6111066f9374"
     },
     "wof:country":"ID",
     "wof:geomhash":"2d76b7f188592a59a3c10242d9bcbeaa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamanpanjang",
     "wof:parent_id":102072821,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459525883678: \"4b0991b2-7da9-4ef7-ba91-05e06571acb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1968012
+        "gn:id":1968012,
+        "ovtr:id":"4b0991b2-7da9-4ef7-ba91-05e06571acb2"
     },
     "wof:country":"ID",
     "wof:geomhash":"d10b44e9cfea7d68c4f2e892f4e27c84",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matalibaru",
     "wof:parent_id":1108796945,
     "wof:placetype":"locality",

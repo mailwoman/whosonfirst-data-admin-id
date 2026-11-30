@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184207533049: \"37651725-f72d-41e0-bc21-55d7e6ce7502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6761708
+        "gn:id":6761708,
+        "ovtr:id":"37651725-f72d-41e0-bc21-55d7e6ce7502"
     },
     "wof:country":"ID",
     "wof:geomhash":"6d6195c7943e09b6f4ab627f2b09077a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiwulandu",
     "wof:parent_id":102073119,
     "wof:placetype":"locality",

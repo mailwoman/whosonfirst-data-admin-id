@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899479173871: \"15d4f8f2-2d7d-4bf9-8e7f-80d767e45e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8390671
+        "gn:id":8390671,
+        "ovtr:id":"15d4f8f2-2d7d-4bf9-8e7f-80d767e45e34"
     },
     "wof:country":"ID",
     "wof:geomhash":"73459cb13dd386d2af0c0693c5f3bbe2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nunbaundelha",
     "wof:parent_id":102073039,
     "wof:placetype":"locality",

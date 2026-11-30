@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646715989120: \"a368111f-67c8-4ae8-958c-4630bc6be130\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8530135
+        "gn:id":8530135,
+        "ovtr:id":"a368111f-67c8-4ae8-958c-4630bc6be130"
     },
     "wof:country":"ID",
     "wof:geomhash":"4baa37909b128bc139c050479ac717bd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebanagung",
     "wof:parent_id":102073279,
     "wof:placetype":"locality",

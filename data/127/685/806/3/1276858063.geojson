@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523178749805: \"05f210bc-6aaa-45a4-a04f-d63e75573e9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8552173
+        "gn:id":8552173,
+        "ovtr:id":"05f210bc-6aaa-45a4-a04f-d63e75573e9f"
     },
     "wof:country":"ID",
     "wof:geomhash":"3f73e621e0370b68db2fa67087a65bf3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bekarangan",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

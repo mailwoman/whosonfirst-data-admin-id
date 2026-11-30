@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533362440582: \"107e7264-5eef-49ad-8a66-c55f0e67fe33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471645
+        "gn:id":8471645,
+        "ovtr:id":"107e7264-5eef-49ad-8a66-c55f0e67fe33"
     },
     "wof:country":"ID",
     "wof:geomhash":"b6697933838d7676f846cdac94feb5ce",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangpanjang",
     "wof:parent_id":1108796789,
     "wof:placetype":"locality",

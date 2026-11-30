@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346519593727: \"77867ed4-2af4-491d-87fc-53ccf7b8b128\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733289
+        "gn:id":6733289,
+        "ovtr:id":"77867ed4-2af4-491d-87fc-53ccf7b8b128"
     },
     "wof:country":"ID",
     "wof:geomhash":"f952d1afad94b4ad0497f25f80eb194d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumana",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

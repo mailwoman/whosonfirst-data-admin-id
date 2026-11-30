@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989937636756: \"afe01be3-ddc8-4a08-bb67-f5615fb8e9f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706024
+        "gn:id":6706024,
+        "ovtr:id":"afe01be3-ddc8-4a08-bb67-f5615fb8e9f3"
     },
     "wof:country":"ID",
     "wof:geomhash":"6f89312822111fc4779207f12e39542a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutakepar",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

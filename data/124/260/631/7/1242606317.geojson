@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913559204819: \"259156e1-5511-4ccd-9778-a8477ee9c91e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967226
+        "gn:id":1967226,
+        "ovtr:id":"259156e1-5511-4ccd-9778-a8477ee9c91e"
     },
     "wof:country":"ID",
     "wof:geomhash":"cc54eaa3e0cd8e3788b48816b23dc71a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayubesi",
     "wof:parent_id":102073343,
     "wof:placetype":"locality",

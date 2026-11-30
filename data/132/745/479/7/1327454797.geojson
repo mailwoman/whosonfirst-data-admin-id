@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518133596405: \"703ef742-0bca-4ad5-ab02-377fcb2e8cf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827560
+        "gn:id":6827560,
+        "ovtr:id":"703ef742-0bca-4ad5-ab02-377fcb2e8cf4"
     },
     "wof:country":"ID",
     "wof:geomhash":"285b39fc8c7c31efdbb320af492d1445",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedungsari",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

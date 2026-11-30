@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212028776025: \"d9e706dd-b770-4f10-85cf-060113d1ad78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2005006
+        "gn:id":2005006,
+        "ovtr:id":"d9e706dd-b770-4f10-85cf-060113d1ad78"
     },
     "wof:country":"ID",
     "wof:geomhash":"70db06a752ea5db3b93f5ad23d3758d5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guwongan",
     "wof:parent_id":102072863,
     "wof:placetype":"locality",

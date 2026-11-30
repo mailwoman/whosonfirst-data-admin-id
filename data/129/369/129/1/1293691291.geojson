@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671929469689: \"6de188c4-3965-42bd-8af5-3fcfd83bb017\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625867
+        "gn:id":1625867,
+        "ovtr:id":"6de188c4-3965-42bd-8af5-3fcfd83bb017"
     },
     "wof:country":"ID",
     "wof:geomhash":"b57acf6dd48b6e19a6d93a7e23047eae",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiulak",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

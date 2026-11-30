@@ -14,6 +14,12 @@
     "gn:pop":0,
     "gp:adm0":23424846,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581293637078: \"630556d8-1db9-4b2c-94f6-398cd8380b41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,6 +46,7 @@
     "wof:concordances":{
         "gn:id":7054551,
         "gp:id":56013133,
+        "ovtr:id":"630556d8-1db9-4b2c-94f6-398cd8380b41",
         "qs:id":984285
     },
     "wof:country":"ID",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blimbingsari",
     "wof:parent_id":102073261,
     "wof:placetype":"locality",

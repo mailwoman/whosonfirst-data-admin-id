@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461422852161: \"bf513d3f-d214-40ef-a8fa-32e60c92d732\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725304
+        "gn:id":6725304,
+        "ovtr:id":"bf513d3f-d214-40ef-a8fa-32e60c92d732"
     },
     "wof:country":"ID",
     "wof:geomhash":"dfcbd51987e16a2eb0d11764be1e7053",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolok Seribu Bangun",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

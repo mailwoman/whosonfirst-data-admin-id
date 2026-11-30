@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957986687029: \"26a455ff-d60b-4409-892b-4462bc80ec27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715110
+        "gn:id":6715110,
+        "ovtr:id":"26a455ff-d60b-4409-892b-4462bc80ec27"
     },
     "wof:country":"ID",
     "wof:geomhash":"457b5c036e1cbcaa5286262c854e48de",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saragi",
     "wof:parent_id":102073175,
     "wof:placetype":"locality",

@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280081412092: \"2437cd36-ede4-4e4b-9125-915e6d534bdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7528899,
+        "ovtr:id":"2437cd36-ede4-4e4b-9125-915e6d534bdc",
         "qs:id":380877
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desa Danginpuri Kelod",
     "wof:parent_id":102072583,
     "wof:placetype":"localadmin",

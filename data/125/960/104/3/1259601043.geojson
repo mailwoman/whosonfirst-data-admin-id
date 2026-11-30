@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997942502391: \"9a82e147-77c0-4582-b5e0-9b5eb841536f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1649392
+        "gn:id":1649392,
+        "ovtr:id":"9a82e147-77c0-4582-b5e0-9b5eb841536f"
     },
     "wof:country":"ID",
     "wof:geomhash":"d0325cc247a35e4b6b47f839ec9291c6",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bejayau",
     "wof:parent_id":102073565,
     "wof:placetype":"locality",

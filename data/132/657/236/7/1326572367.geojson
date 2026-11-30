@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779979464293: \"f3698e73-2ff7-4d41-bb87-be121ceaff6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967054
+        "gn:id":1967054,
+        "ovtr:id":"f3698e73-2ff7-4d41-bb87-be121ceaff6c"
     },
     "wof:country":"ID",
     "wof:geomhash":"ef6cd050226415ce257f61e03bb03106",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palapalasa",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

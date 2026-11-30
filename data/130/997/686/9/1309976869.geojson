@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052187716536: \"bfc237bb-8758-4b69-8869-ca54c9d1e284\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1633721
+        "gn:id":1633721,
+        "ovtr:id":"bfc237bb-8758-4b69-8869-ca54c9d1e284"
     },
     "wof:country":"ID",
     "wof:geomhash":"a8febd1a970be5bd0705cf0796165998",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyeribungan",
     "wof:parent_id":102072993,
     "wof:placetype":"locality",

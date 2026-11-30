@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337305140513: \"bf16158f-939a-4f98-8daf-b9933ae72391\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712387
+        "gn:id":6712387,
+        "ovtr:id":"bf16158f-939a-4f98-8daf-b9933ae72391"
     },
     "wof:country":"ID",
     "wof:geomhash":"23856b003fc889b00e6d6945d2b3a2ee",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batee Meutudong",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589660306739: \"544533c4-0c49-46ae-8f96-5fec4ba60ded\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1648649
+        "gn:id":1648649,
+        "ovtr:id":"544533c4-0c49-46ae-8f96-5fec4ba60ded"
     },
     "wof:country":"ID",
     "wof:geomhash":"eb55f86f96d6a2d4c08042391779fae8",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bissoloro",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

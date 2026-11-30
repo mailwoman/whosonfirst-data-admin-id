@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261733982346: \"af28b06f-3ff3-4839-a75c-c36f7b72fa95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1969269
+        "gn:id":1969269,
+        "ovtr:id":"af28b06f-3ff3-4839-a75c-c36f7b72fa95"
     },
     "wof:country":"ID",
     "wof:geomhash":"1719a0e36b4a52c5cc1f7cfd881c74aa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tulungasari",
     "wof:parent_id":1108796929,
     "wof:placetype":"locality",

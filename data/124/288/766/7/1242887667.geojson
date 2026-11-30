@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031767337923: \"0b2001bf-7e7f-4a67-91ad-045198d0fe0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707134
+        "gn:id":6707134,
+        "ovtr:id":"0b2001bf-7e7f-4a67-91ad-045198d0fe0b"
     },
     "wof:country":"ID",
     "wof:geomhash":"e829f6fc5f40e98e5b6675f90bf5c300",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dayacot",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

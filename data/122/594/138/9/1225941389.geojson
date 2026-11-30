@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915807661840: \"2cb15034-6464-4880-ab48-4e29045fdf31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7375932
+        "gn:id":7375932,
+        "ovtr:id":"2cb15034-6464-4880-ab48-4e29045fdf31"
     },
     "wof:country":"ID",
     "wof:geomhash":"1859578000940b1567fc949513beca24",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberagung",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

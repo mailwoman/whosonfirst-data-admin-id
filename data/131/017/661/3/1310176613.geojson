@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298274998382: \"e393f97b-fef0-452f-9da0-b86e6c8be47c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644268
+        "gn:id":1644268,
+        "ovtr:id":"e393f97b-fef0-452f-9da0-b86e6c8be47c"
     },
     "wof:country":"ID",
     "wof:geomhash":"d5e36c53f987d2b9e4439173ed804997",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelinggang",
     "wof:parent_id":102072799,
     "wof:placetype":"locality",

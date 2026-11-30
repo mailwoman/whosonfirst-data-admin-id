@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164416844669: \"e093d61e-d837-4671-9928-d1db9d293541\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257577
+        "gn:id":6257577,
+        "ovtr:id":"e093d61e-d837-4671-9928-d1db9d293541"
     },
     "wof:country":"ID",
     "wof:geomhash":"506c556f973f8a83cc31401ad0c8c2bc",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candisar",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

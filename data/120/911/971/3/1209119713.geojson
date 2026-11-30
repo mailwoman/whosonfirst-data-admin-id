@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506671941337: \"cd7ffbc4-86df-4dbf-9ffa-8b3d9aac588e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724381
+        "gn:id":6724381,
+        "ovtr:id":"cd7ffbc4-86df-4dbf-9ffa-8b3d9aac588e"
     },
     "wof:country":"ID",
     "wof:geomhash":"118d5663a2b8a1ace03b8a4c80515748",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614714940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blangbalig",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

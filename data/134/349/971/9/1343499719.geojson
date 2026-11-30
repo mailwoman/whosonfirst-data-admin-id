@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776301091054: \"6c4f1af3-4fdd-4ad4-936f-72e6db0e2420\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736072
+        "gn:id":6736072,
+        "ovtr:id":"6c4f1af3-4fdd-4ad4-936f-72e6db0e2420"
     },
     "wof:country":"ID",
     "wof:geomhash":"880a234a067451d8b7b149d81778662d",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dongkalang",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

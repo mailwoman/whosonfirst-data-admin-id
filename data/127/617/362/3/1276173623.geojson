@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886589055384: \"09b944ab-06d7-4dcc-83a3-86d9e8e27ee3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1959702
+        "gn:id":1959702,
+        "ovtr:id":"09b944ab-06d7-4dcc-83a3-86d9e8e27ee3"
     },
     "wof:country":"ID",
     "wof:geomhash":"f6e1c878ff66597c997e2a9a6ac21aef",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bojongnangka",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

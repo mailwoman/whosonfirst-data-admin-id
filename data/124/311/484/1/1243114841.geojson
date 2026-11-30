@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957805056327: \"195da32f-8326-401b-a8fa-3138a21380f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736980
+        "gn:id":6736980,
+        "ovtr:id":"195da32f-8326-401b-a8fa-3138a21380f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"93e0edda3109dc57d0ee66ffa397d6fe",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontolembang",
     "wof:parent_id":102072999,
     "wof:placetype":"locality",

@@ -13,6 +13,12 @@
     "gn:fcode":"PPL",
     "gn:pop":18888,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045190943976: \"c13f9f9f-4c29-4c9c-8beb-080f99b999a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -31,6 +37,7 @@
     "wof:concordances":{
         "gn:id":1636322,
         "gp:id":90038685,
+        "ovtr:id":"c13f9f9f-4c29-4c9c-8beb-080f99b999a7",
         "qs:id":133723
     },
     "wof:country":"ID",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manismata",
     "wof:parent_id":102072839,
     "wof:placetype":"locality",

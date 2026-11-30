@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601127575644: \"77143150-ff06-4d3b-96b5-0d81813d0cb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615114
+        "gn:id":8615114,
+        "ovtr:id":"77143150-ff06-4d3b-96b5-0d81813d0cb0"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b833fca11a56b8937715c30de93c392",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panobasan Lombang",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531059953739: \"6ea48c16-1a07-4e79-afd1-673957f3594f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634472
+        "gn:id":1634472,
+        "ovtr:id":"6ea48c16-1a07-4e79-afd1-673957f3594f"
     },
     "wof:country":"ID",
     "wof:geomhash":"3066bdad52173c512ff6c02da8158225",
@@ -66,7 +73,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangakayan",
     "wof:parent_id":102073057,
     "wof:placetype":"locality",

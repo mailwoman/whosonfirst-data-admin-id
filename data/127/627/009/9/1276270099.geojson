@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345226247437: \"fef43688-d22d-454a-88d3-9fd99f84bb46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2082371
+        "gn:id":2082371,
+        "ovtr:id":"fef43688-d22d-454a-88d3-9fd99f84bb46"
     },
     "wof:country":"ID",
     "wof:geomhash":"72c8dc68e493d2124b2d14c4ea3ac3bb",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yansip",
     "wof:parent_id":102073081,
     "wof:placetype":"locality",

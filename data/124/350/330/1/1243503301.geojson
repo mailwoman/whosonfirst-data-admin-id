@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259663425932: \"d88429b6-eea9-41ba-ae2d-358fd21075a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8530008
+        "gn:id":8530008,
+        "ovtr:id":"d88429b6-eea9-41ba-ae2d-358fd21075a9"
     },
     "wof:country":"ID",
     "wof:geomhash":"8e600e3d85adca6b77cb7a7fc48f1e27",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulakdjermun",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

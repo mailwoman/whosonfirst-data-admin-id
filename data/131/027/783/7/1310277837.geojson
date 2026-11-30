@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415536693736: \"a8d12e44-2e56-408b-a55d-d6a58cfa45ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629786
+        "gn:id":1629786,
+        "ovtr:id":"a8d12e44-2e56-408b-a55d-d6a58cfa45ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8360d43b1989a7c9df31daa81ad9b4e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rebangtinggi",
     "wof:parent_id":102072943,
     "wof:placetype":"locality",

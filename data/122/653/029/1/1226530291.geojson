@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844564831010: \"9e3b5595-8008-406c-9f02-c6bbc323c0ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1650598
+        "gn:id":1650598,
+        "ovtr:id":"9e3b5595-8008-406c-9f02-c6bbc323c0ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"7febaeab87e24af99f2d28fb89be7761",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaisabut",
     "wof:parent_id":102073327,
     "wof:placetype":"locality",

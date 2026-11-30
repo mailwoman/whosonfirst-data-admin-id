@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848705064933: \"abf0fabf-3cab-4953-b328-ec5b6b9b85a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702074
+        "gn:id":6702074,
+        "ovtr:id":"abf0fabf-3cab-4953-b328-ec5b6b9b85a3"
     },
     "wof:country":"ID",
     "wof:geomhash":"4cb1351ec6d207881cd8ace0a760423b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kota Fajar",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

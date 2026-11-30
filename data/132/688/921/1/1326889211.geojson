@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774415547170: \"6fb1b6bc-47d7-4d70-aee1-0231400d72d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1622651
+        "gn:id":1622651,
+        "ovtr:id":"6fb1b6bc-47d7-4d70-aee1-0231400d72d4"
     },
     "wof:country":"ID",
     "wof:geomhash":"997f086d7aa0e62344a391d5b1cef8bc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unauna",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

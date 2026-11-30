@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421736740658: \"6761d3ca-d698-4a80-9014-bf8c1ca6cf30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758733
+        "gn:id":6758733,
+        "ovtr:id":"6761d3ca-d698-4a80-9014-bf8c1ca6cf30"
     },
     "wof:country":"ID",
     "wof:geomhash":"31b56e9532380d1f97eb84bfddd134b3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kubanglesunggegunung",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

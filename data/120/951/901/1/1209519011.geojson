@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850088718263: \"6d633a0a-eaa7-4e58-be05-a69c1e29de69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704078
+        "gn:id":6704078,
+        "ovtr:id":"6d633a0a-eaa7-4e58-be05-a69c1e29de69"
     },
     "wof:country":"ID",
     "wof:geomhash":"3d46d92c4c30a51abcfd1f0c88c3e535",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pante Peusangan",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

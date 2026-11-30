@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789820000290: \"e63c1648-d1fa-4dbd-8c22-713a4a67bee5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1638580
+        "gn:id":1638580,
+        "ovtr:id":"e63c1648-d1fa-4dbd-8c22-713a4a67bee5"
     },
     "wof:country":"ID",
     "wof:geomhash":"90b273f954ba22f9087234191e06c62e",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamdessar Barat",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

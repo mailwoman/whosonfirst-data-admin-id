@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968040493784: \"3457ccc1-6e63-4bf5-9c7e-11100e04de02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526929
+        "gn:id":8526929,
+        "ovtr:id":"3457ccc1-6e63-4bf5-9c7e-11100e04de02"
     },
     "wof:country":"ID",
     "wof:geomhash":"33c7f44714acf0e2881d834b1f6295dd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rantaupanjang",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

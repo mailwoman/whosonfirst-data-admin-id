@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434300952499: \"6e01de86-c042-49a3-a288-f5636888b600\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8656472
+        "gn:id":8656472,
+        "ovtr:id":"6e01de86-c042-49a3-a288-f5636888b600"
     },
     "wof:country":"ID",
     "wof:geomhash":"ae6551fe4cb4f101a56652d8dbe52f67",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wasarilli",
     "wof:parent_id":1108796831,
     "wof:placetype":"locality",

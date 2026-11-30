@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616057383836: \"29fa0610-d640-4700-854e-4312669ec8ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7589692
+        "gn:id":7589692,
+        "ovtr:id":"29fa0610-d640-4700-854e-4312669ec8ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"13b56bd039a95c572548a1c9557c130c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katonanpadang",
     "wof:parent_id":102073379,
     "wof:placetype":"locality",

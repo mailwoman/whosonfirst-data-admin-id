@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480185518815: \"2287ab90-975e-4b38-8085-bfa9270699d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758368
+        "gn:id":6758368,
+        "ovtr:id":"2287ab90-975e-4b38-8085-bfa9270699d8"
     },
     "wof:country":"ID",
     "wof:geomhash":"7fe325f52f7d4388e9f2e57aa3432048",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serang Ilir",
     "wof:parent_id":102073281,
     "wof:placetype":"locality",

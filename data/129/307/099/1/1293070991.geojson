@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758663228759: \"4df59422-2c6d-456a-a9d5-a167dccd6cc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7667023
+        "gn:id":7667023,
+        "ovtr:id":"4df59422-2c6d-456a-a9d5-a167dccd6cc5"
     },
     "wof:country":"ID",
     "wof:geomhash":"e04d95a7def0f7231a55cbfba1697357",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sribasuki",
     "wof:parent_id":102072615,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388172957502: \"27bdf28a-aa0a-4fdf-9f89-219d8d678e91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6777848
+        "gn:id":6777848,
+        "ovtr:id":"27bdf28a-aa0a-4fdf-9f89-219d8d678e91"
     },
     "wof:country":"ID",
     "wof:geomhash":"adefd0b90598564da7453f4af5f27b71",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waru Wetan",
     "wof:parent_id":102073061,
     "wof:placetype":"locality",

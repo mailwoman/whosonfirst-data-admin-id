@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106694125111: \"7240dc79-6b0f-430f-967c-93a0b01bbafc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9015306
+        "gn:id":9015306,
+        "ovtr:id":"7240dc79-6b0f-430f-967c-93a0b01bbafc"
     },
     "wof:country":"ID",
     "wof:geomhash":"ad7436a7359331cb26907a1df61a378a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Randaulimat",
     "wof:parent_id":102072839,
     "wof:placetype":"locality",

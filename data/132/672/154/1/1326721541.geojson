@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285813572711: \"ace46f7e-e507-4c72-8919-1935ecad7665\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737697
+        "gn:id":6737697,
+        "ovtr:id":"ace46f7e-e507-4c72-8919-1935ecad7665"
     },
     "wof:country":"ID",
     "wof:geomhash":"827cacc5cc0c01d38bc62f96b3a4c944",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karanggayam",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

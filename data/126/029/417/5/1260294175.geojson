@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525538393857: \"6381a011-f375-4c6e-a859-011237c815cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704653
+        "gn:id":6704653,
+        "ovtr:id":"6381a011-f375-4c6e-a859-011237c815cc"
     },
     "wof:country":"ID",
     "wof:geomhash":"5265a7bd9ea0df379cd17dc20a7ffc6e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Panta",
     "wof:parent_id":102073301,
     "wof:placetype":"locality",

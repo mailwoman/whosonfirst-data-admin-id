@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115014610577: \"8dcdc636-160c-40f2-9687-86266a0e9e1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8506829
+        "gn:id":8506829,
+        "ovtr:id":"8dcdc636-160c-40f2-9687-86266a0e9e1d"
     },
     "wof:country":"ID",
     "wof:geomhash":"014fa61a789f71d9c54c05c96b073f3b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wambololi",
     "wof:parent_id":102072793,
     "wof:placetype":"locality",

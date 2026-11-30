@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030876281888: \"7344bc5f-ef92-47ec-a7dc-4c3323549174\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718401
+        "gn:id":6718401,
+        "ovtr:id":"7344bc5f-ef92-47ec-a7dc-4c3323549174"
     },
     "wof:country":"ID",
     "wof:geomhash":"81665f90c5263af12f6faef4b11ba0a2",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Ara",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

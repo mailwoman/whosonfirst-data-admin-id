@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415295212852: \"92652413-53a3-41ef-9401-b08bfdbc144b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1981673
+        "gn:id":1981673,
+        "ovtr:id":"92652413-53a3-41ef-9401-b08bfdbc144b"
     },
     "wof:country":"ID",
     "wof:geomhash":"6905125906666578f2c6218302d963b3",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tolisetubono",
     "wof:parent_id":102073435,
     "wof:placetype":"locality",

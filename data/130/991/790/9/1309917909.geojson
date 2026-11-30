@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371164444015: \"556c61b6-e4db-4870-96e4-f78618e93f17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7334691
+        "gn:id":7334691,
+        "ovtr:id":"556c61b6-e4db-4870-96e4-f78618e93f17"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf94cd6fbb0bd990ee29cbeef7e44a67",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pucaksari",
     "wof:parent_id":102073261,
     "wof:placetype":"locality",

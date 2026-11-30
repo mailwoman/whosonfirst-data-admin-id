@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988096165693: \"5b21844e-e7b4-4bb8-aefb-1f06d1d5fdaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1903030
+        "gn:id":1903030,
+        "ovtr:id":"5b21844e-e7b4-4bb8-aefb-1f06d1d5fdaf"
     },
     "wof:country":"ID",
     "wof:geomhash":"27c29c7aa9286241d2115fbbb84fd917",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palalakkang",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

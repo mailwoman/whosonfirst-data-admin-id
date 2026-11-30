@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929512502678: \"48541f06-df58-4106-9836-da19c0f4c9e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8363465
+        "gn:id":8363465,
+        "ovtr:id":"48541f06-df58-4106-9836-da19c0f4c9e4"
     },
     "wof:country":"ID",
     "wof:geomhash":"2477f53a9c026cf86ce4762ad5e733fb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rawasari",
     "wof:parent_id":102073443,
     "wof:placetype":"locality",

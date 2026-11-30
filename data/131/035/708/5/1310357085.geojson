@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138047813782: \"230ba4e1-ce62-4fb1-ac3e-7f561a1d9117\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632542
+        "gn:id":1632542,
+        "ovtr:id":"230ba4e1-ce62-4fb1-ac3e-7f561a1d9117"
     },
     "wof:country":"ID",
     "wof:geomhash":"8a0a449421d9668c6ee59625bc070ec3",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantairaja",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585605911469: \"3716d804-4458-40d9-8f38-3ba3471b85a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736790
+        "gn:id":6736790,
+        "ovtr:id":"3716d804-4458-40d9-8f38-3ba3471b85a7"
     },
     "wof:country":"ID",
     "wof:geomhash":"cf385f98ee6e6627cf7c07fc8b338b40",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monromonro",
     "wof:parent_id":102072999,
     "wof:placetype":"locality",

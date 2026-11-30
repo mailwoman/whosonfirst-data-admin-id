@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626896084936: \"279d682a-9b5b-4eff-91c9-72e3eb24b7fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252919
+        "gn:id":6252919,
+        "ovtr:id":"279d682a-9b5b-4eff-91c9-72e3eb24b7fe"
     },
     "wof:country":"ID",
     "wof:geomhash":"841555d0a1171aaf9982fb8a5d42309b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candimerapi",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

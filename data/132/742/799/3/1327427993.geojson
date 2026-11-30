@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8049637091533: \"a342e103-726c-4530-981c-09d8ee639648\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6772883
+        "gn:id":6772883,
+        "ovtr:id":"a342e103-726c-4530-981c-09d8ee639648"
     },
     "wof:country":"ID",
     "wof:geomhash":"4d68ba9758cd697fb4039d27bf531bee",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tembokluwung",
     "wof:parent_id":102073417,
     "wof:placetype":"locality",

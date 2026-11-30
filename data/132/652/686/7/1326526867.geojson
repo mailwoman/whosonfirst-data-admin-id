@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210165815268: \"49845623-17ca-4599-9e05-446957f4cc6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6829045
+        "gn:id":6829045,
+        "ovtr:id":"49845623-17ca-4599-9e05-446957f4cc6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e88a50180b96a62abcb29933b6c2812",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebonrejo",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

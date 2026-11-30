@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173883158840: \"7ba5705e-bd94-4270-8ff8-e32645df6740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736291
+        "gn:id":6736291,
+        "ovtr:id":"7ba5705e-bd94-4270-8ff8-e32645df6740"
     },
     "wof:country":"ID",
     "wof:geomhash":"839a707de77926c3855c6314e92e6d5a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buttadidia",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

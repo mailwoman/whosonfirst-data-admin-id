@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594760592033: \"40224c55-50bc-488b-951c-7feb7d9b4d12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6735921
+        "gn:id":6735921,
+        "ovtr:id":"40224c55-50bc-488b-951c-7feb7d9b4d12"
     },
     "wof:country":"ID",
     "wof:geomhash":"59285ba61f4f707fb7ed26b31631b2a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gantarangkeke",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

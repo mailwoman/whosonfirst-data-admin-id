@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843283374768: \"93c0b16f-23b4-492e-92b7-cce65e53c8d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6253054
+        "gn:id":6253054,
+        "ovtr:id":"93c0b16f-23b4-492e-92b7-cce65e53c8d1"
     },
     "wof:country":"ID",
     "wof:geomhash":"5a5c5ea8cfb4dfe32f92c3dddca454a5",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keboan",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

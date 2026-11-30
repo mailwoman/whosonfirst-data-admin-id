@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872121317730: \"68d0a596-5b60-418a-b8df-3b194e4748c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718341
+        "gn:id":6718341,
+        "ovtr:id":"68d0a596-5b60-418a-b8df-3b194e4748c1"
     },
     "wof:country":"ID",
     "wof:geomhash":"832996e0b4a152aa8fc0f05f7a69b708",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulee Titi",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

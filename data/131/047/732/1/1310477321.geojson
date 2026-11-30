@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189422200578: \"f68b7177-46c3-4cd7-ba3c-e0c0e5643cae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8424591
+        "gn:id":8424591,
+        "ovtr:id":"f68b7177-46c3-4cd7-ba3c-e0c0e5643cae"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf7b1382af422aa16f9bed65547bb7df",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Werangere",
     "wof:parent_id":102072817,
     "wof:placetype":"locality",

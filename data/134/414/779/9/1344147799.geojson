@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949872251222: \"0d563587-cc57-4439-a31b-7eb9a78bda9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6791449
+        "gn:id":6791449,
+        "ovtr:id":"0d563587-cc57-4439-a31b-7eb9a78bda9e"
     },
     "wof:country":"ID",
     "wof:geomhash":"6b0a9565e1ff8a3e434b81a5b49099fa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sengarekrajan",
     "wof:parent_id":102072647,
     "wof:placetype":"locality",

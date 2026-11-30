@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086988029667: \"ec535ac5-dab3-49f5-8354-3f1d72f11ed7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8536019
+        "gn:id":8536019,
+        "ovtr:id":"ec535ac5-dab3-49f5-8354-3f1d72f11ed7"
     },
     "wof:country":"ID",
     "wof:geomhash":"748314cc8b26e7b5fc63f9c908d559a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babakaninpres",
     "wof:parent_id":102073209,
     "wof:placetype":"locality",

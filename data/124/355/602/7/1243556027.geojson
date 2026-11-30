@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300405227515: \"37f31a4f-8ad0-48d4-9452-a86f023900f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471234
+        "gn:id":8471234,
+        "ovtr:id":"37f31a4f-8ad0-48d4-9452-a86f023900f7"
     },
     "wof:country":"ID",
     "wof:geomhash":"059d0c19dab431011d4270fdde42b938",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukalangu",
     "wof:parent_id":102073577,
     "wof:placetype":"locality",

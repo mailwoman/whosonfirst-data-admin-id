@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122534848565: \"5371e84f-cee8-4d2e-b383-12b855dd370e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6605076
+        "gn:id":6605076,
+        "ovtr:id":"5371e84f-cee8-4d2e-b383-12b855dd370e"
     },
     "wof:country":"ID",
     "wof:geomhash":"88758f655a097b12db16c477aa8a87aa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cijaura",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

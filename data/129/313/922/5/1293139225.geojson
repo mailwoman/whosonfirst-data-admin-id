@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585832529080: \"14852308-f86c-42bc-9465-b0e49d834624\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7609107
+        "gn:id":7609107,
+        "ovtr:id":"14852308-f86c-42bc-9465-b0e49d834624"
     },
     "wof:country":"ID",
     "wof:geomhash":"6975bd0eba77fddd75bc5d398102541e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waibutu",
     "wof:parent_id":102073379,
     "wof:placetype":"locality",

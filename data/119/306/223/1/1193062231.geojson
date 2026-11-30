@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997025367751: \"d1451058-20be-4a86-9957-3406c7a5230b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733272
+        "gn:id":6733272,
+        "ovtr:id":"d1451058-20be-4a86-9957-3406c7a5230b"
     },
     "wof:country":"ID",
     "wof:geomhash":"3e18410c78315bf7fe3a0107153c68ea",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652567,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matoangin",
     "wof:parent_id":102072931,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187414025484: \"a27a223d-5d3a-4309-9367-e68b90bcb158\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700227
+        "gn:id":6700227,
+        "ovtr:id":"a27a223d-5d3a-4309-9367-e68b90bcb158"
     },
     "wof:country":"ID",
     "wof:geomhash":"4007872624afdd94b6315fca17bc87ad",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Batu Satu",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

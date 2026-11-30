@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969412201846: \"2ecfa20a-ef07-4517-b8c9-24f324be2399\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624978
+        "gn:id":1624978,
+        "ovtr:id":"2ecfa20a-ef07-4517-b8c9-24f324be2399"
     },
     "wof:country":"ID",
     "wof:geomhash":"0e1a0d21f83acb1ec8ca1d4bed98aa31",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungaur",
     "wof:parent_id":102073279,
     "wof:placetype":"locality",

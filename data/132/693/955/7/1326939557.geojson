@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622010281904: \"e5771c95-b12b-4e91-8622-4da2006b7d42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715066
+        "gn:id":6715066,
+        "ovtr:id":"e5771c95-b12b-4e91-8622-4da2006b7d42"
     },
     "wof:country":"ID",
     "wof:geomhash":"e463d5fd576b0b6649d269168cc282b5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sawah Tingkeum",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

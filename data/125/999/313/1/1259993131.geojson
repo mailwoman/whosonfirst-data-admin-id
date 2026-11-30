@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845304186730: \"d0f732ab-3718-4235-b799-0d1c871d811f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721895
+        "gn:id":6721895,
+        "ovtr:id":"d0f732ab-3718-4235-b799-0d1c871d811f"
     },
     "wof:country":"ID",
     "wof:geomhash":"73c79921e5720d0da9d0c4944a28d102",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangkasih",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

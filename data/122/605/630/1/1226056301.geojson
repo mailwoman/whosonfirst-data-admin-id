@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850282389318: \"d125cb32-0d54-4057-b67d-138b081f7582\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710216
+        "gn:id":6710216,
+        "ovtr:id":"d125cb32-0d54-4057-b67d-138b081f7582"
     },
     "wof:country":"ID",
     "wof:geomhash":"49ed1265356c2c9b6f92bd4ae138687e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujung Karang",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

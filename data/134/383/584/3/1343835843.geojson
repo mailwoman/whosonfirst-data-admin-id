@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563664958923: \"5bd64b3c-e338-4ccc-a2c8-4b3e6a9a81d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9022028
+        "gn:id":9022028,
+        "ovtr:id":"5bd64b3c-e338-4ccc-a2c8-4b3e6a9a81d4"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b64bbab1492ba0c53612bd9c021d6d2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kecarit",
     "wof:parent_id":102073323,
     "wof:placetype":"locality",

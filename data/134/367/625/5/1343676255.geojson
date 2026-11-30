@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128072885210: \"7fbc3570-e196-4fb9-a3fd-52babec3cef6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634488
+        "gn:id":1634488,
+        "ovtr:id":"7fbc3570-e196-4fb9-a3fd-52babec3cef6"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e02414dc062dafa4e3c62dfa580281e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanga Ela-hulu",
     "wof:parent_id":102073121,
     "wof:placetype":"locality",

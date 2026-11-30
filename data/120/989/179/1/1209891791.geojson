@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309867875560: \"932672b3-60e6-4563-92cb-e452028db72a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7464027
+        "gn:id":7464027,
+        "ovtr:id":"932672b3-60e6-4563-92cb-e452028db72a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3570a142d1284a1fa602c5e8d79d6968",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kajowain",
     "wof:parent_id":102073235,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796380058379: \"44664270-a391-45f6-a781-4bbef349ace3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611813
+        "gn:id":8611813,
+        "ovtr:id":"44664270-a391-45f6-a781-4bbef349ace3"
     },
     "wof:country":"ID",
     "wof:geomhash":"72f1e0c16e6cff72c0fb753b7ffc93c3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukbunut",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

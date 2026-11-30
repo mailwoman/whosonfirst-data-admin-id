@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857515184152: \"b05c8867-1f91-4ac4-bd69-218916b1b271\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6865387
+        "gn:id":6865387,
+        "ovtr:id":"b05c8867-1f91-4ac4-bd69-218916b1b271"
     },
     "wof:country":"ID",
     "wof:geomhash":"f230f3280b75ce00dcfde0c0c9da2ef6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangmentoyo",
     "wof:parent_id":102073377,
     "wof:placetype":"locality",

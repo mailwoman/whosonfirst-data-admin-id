@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636062601119: \"2fd3f542-daf1-483f-8ae3-f90826189f98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8506548
+        "gn:id":8506548,
+        "ovtr:id":"2fd3f542-daf1-483f-8ae3-f90826189f98"
     },
     "wof:country":"ID",
     "wof:geomhash":"9cd52f1bebbffaa14693e28264426bb4",
@@ -71,7 +78,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karanganyar",
     "wof:parent_id":102073247,
     "wof:placetype":"locality",

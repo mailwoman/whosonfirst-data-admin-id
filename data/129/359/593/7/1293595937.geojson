@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416637674657: \"f99ed0b6-add9-4622-a07c-8e43dc849aea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454151
+        "gn:id":8454151,
+        "ovtr:id":"f99ed0b6-add9-4622-a07c-8e43dc849aea"
     },
     "wof:country":"ID",
     "wof:geomhash":"261a0c3ff883c9c4001146e510bc3d27",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukapindah",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197127959475: \"111dce87-14af-45ca-af74-3610c85ba4a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6568925
+        "gn:id":6568925,
+        "ovtr:id":"111dce87-14af-45ca-af74-3610c85ba4a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"993c3961fae2b0d96b48a5a8527d0892",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalentengah Satu",
     "wof:parent_id":102073193,
     "wof:placetype":"locality",

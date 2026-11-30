@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589471615430: \"879d542c-3f7c-4087-a47a-eb81e8d65e05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827572
+        "gn:id":6827572,
+        "ovtr:id":"879d542c-3f7c-4087-a47a-eb81e8d65e05"
     },
     "wof:country":"ID",
     "wof:geomhash":"45c9d7149fdfcd7e3cd2007ed4544a9d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kruing",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

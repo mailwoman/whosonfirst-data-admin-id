@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384722612167: \"3f10f3c5-7975-44e7-82ce-94f97ef3a081\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364755
+        "gn:id":8364755,
+        "ovtr:id":"3f10f3c5-7975-44e7-82ce-94f97ef3a081"
     },
     "wof:country":"ID",
     "wof:geomhash":"c1ba9fa44cda0e485d02e4d91fa37925",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gedungmenung",
     "wof:parent_id":102072719,
     "wof:placetype":"locality",

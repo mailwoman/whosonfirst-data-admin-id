@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325043053154: \"f38a0244-b721-4994-b063-4a3c4a030626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6715937
+        "gn:id":6715937,
+        "ovtr:id":"f38a0244-b721-4994-b063-4a3c4a030626"
     },
     "wof:country":"ID",
     "wof:geomhash":"bee83df017abfdceb961b6c03b37c77c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payatampak",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

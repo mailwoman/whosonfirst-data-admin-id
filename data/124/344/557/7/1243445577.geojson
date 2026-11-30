@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697952358352: \"bb463745-4c5e-4a51-b822-30414655f32d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6742887
+        "gn:id":6742887,
+        "ovtr:id":"bb463745-4c5e-4a51-b822-30414655f32d"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b5b6f55f77314c1fea643dad1c9ac03",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngablak",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

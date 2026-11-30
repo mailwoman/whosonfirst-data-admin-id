@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684076578949: \"63b47fc8-7829-4672-97b8-07f430ecf47b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6773633
+        "gn:id":6773633,
+        "ovtr:id":"63b47fc8-7829-4672-97b8-07f430ecf47b"
     },
     "wof:country":"ID",
     "wof:geomhash":"601ba2a5f60b45ec4ab654a0aa48f11c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tembelang",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

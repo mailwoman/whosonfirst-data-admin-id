@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683997869757: \"222cd5de-e271-4c24-9ffc-42e183d8b465\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7085742
+        "gn:id":7085742,
+        "ovtr:id":"222cd5de-e271-4c24-9ffc-42e183d8b465"
     },
     "wof:country":"ID",
     "wof:geomhash":"4a547e50b50018f9157a7db6bc51ef6d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temukuning",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

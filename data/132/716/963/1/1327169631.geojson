@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195675652195: \"3b8f1032-65f2-4edb-9bb7-b59cd6453f95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7031172
+        "gn:id":7031172,
+        "ovtr:id":"3b8f1032-65f2-4edb-9bb7-b59cd6453f95"
     },
     "wof:country":"ID",
     "wof:geomhash":"17211b223ab3310bef57771758fd282b",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tompasobaru Satu",
     "wof:parent_id":1108796957,
     "wof:placetype":"locality",

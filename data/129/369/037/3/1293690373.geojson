@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995853985022: \"bdfb91ef-0245-4e0b-a0e3-7525f9dd4313\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705174
+        "gn:id":6705174,
+        "ovtr:id":"bdfb91ef-0245-4e0b-a0e3-7525f9dd4313"
     },
     "wof:country":"ID",
     "wof:geomhash":"5af02e832cc266139b5fdde8fafdc8d0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Sikabu",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

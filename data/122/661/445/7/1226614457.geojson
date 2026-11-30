@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787623858791: \"80e6f2ca-b168-4116-81e1-0da80af09eb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976289
+        "gn:id":1976289,
+        "ovtr:id":"80e6f2ca-b168-4116-81e1-0da80af09eb4"
     },
     "wof:country":"ID",
     "wof:geomhash":"7d2eebbd76e5514d920e211683a498ce",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamongupa",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

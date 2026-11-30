@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990077701743: \"5a55aea2-5e0b-49d8-b317-53906c3bbb5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702161
+        "gn:id":6702161,
+        "ovtr:id":"5a55aea2-5e0b-49d8-b317-53906c3bbb5d"
     },
     "wof:country":"ID",
     "wof:geomhash":"1e228b7ba4920e9e95224d860884d2b1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelumbuk",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

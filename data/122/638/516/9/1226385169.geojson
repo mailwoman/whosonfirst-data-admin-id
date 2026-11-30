@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799908650097: \"e7abcf77-3cc1-4bf3-a813-7040f6bbca9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733085
+        "gn:id":6733085,
+        "ovtr:id":"e7abcf77-3cc1-4bf3-a813-7040f6bbca9b"
     },
     "wof:country":"ID",
     "wof:geomhash":"049f3c41e37204d9dd2a5818a9cd8c9d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontoramba",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

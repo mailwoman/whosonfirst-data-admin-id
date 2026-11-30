@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546964212794: \"384f32dc-56dc-44da-8de5-5177088ec3a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6785015
+        "gn:id":6785015,
+        "ovtr:id":"384f32dc-56dc-44da-8de5-5177088ec3a3"
     },
     "wof:country":"ID",
     "wof:geomhash":"3eed00b231e034cb2394e95c86e71d38",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalianyar",
     "wof:parent_id":102072747,
     "wof:placetype":"locality",

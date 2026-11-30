@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086475744343: \"f7ddf646-3141-4992-b2c2-bd1bcf290f8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732923
+        "gn:id":6732923,
+        "ovtr:id":"f7ddf646-3141-4992-b2c2-bd1bcf290f8e"
     },
     "wof:country":"ID",
     "wof:geomhash":"28f2eb11dfe8f9cc059ee18a657d7a5e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taipanaorang",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214055907562: \"6a1943c1-6709-4bad-acb6-dcaabf6cde4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705185
+        "gn:id":6705185,
+        "ovtr:id":"6a1943c1-6709-4bad-acb6-dcaabf6cde4c"
     },
     "wof:country":"ID",
     "wof:geomhash":"f258fcbea904f70365e6d42316c55c07",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Lada",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

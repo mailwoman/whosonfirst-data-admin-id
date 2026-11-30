@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289323916992: \"518f44c6-d7ce-4db4-9108-6a52ec5712df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732974
+        "gn:id":6732974,
+        "ovtr:id":"518f44c6-d7ce-4db4-9108-6a52ec5712df"
     },
     "wof:country":"ID",
     "wof:geomhash":"a652abe516ba207ae228a79634e542ae",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bontokanang",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

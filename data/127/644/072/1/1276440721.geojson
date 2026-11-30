@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048201743310: \"58071274-a844-45d5-8539-aca5e008f5a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626045
+        "gn:id":1626045,
+        "ovtr:id":"58071274-a844-45d5-8539-aca5e008f5a6"
     },
     "wof:country":"ID",
     "wof:geomhash":"5cea1427c670df8f5bbce48c6dd4874f",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiabu",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819419954154: \"56391381-0fd6-4339-8323-84cf1bf75472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1970095
+        "gn:id":1970095,
+        "ovtr:id":"56391381-0fd6-4339-8323-84cf1bf75472"
     },
     "wof:country":"ID",
     "wof:geomhash":"5116aeed3e0e2e2ce322b86137ec9452",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duduksampean",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

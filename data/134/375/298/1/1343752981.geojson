@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589091424652: \"27d91eef-c6e9-40d5-8e07-a68756e785dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381542
+        "gn:id":6381542,
+        "ovtr:id":"27d91eef-c6e9-40d5-8e07-a68756e785dc"
     },
     "wof:country":"ID",
     "wof:geomhash":"b0b09a70c05ae3708d930fa14d7ef915",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kudangan",
     "wof:parent_id":102072587,
     "wof:placetype":"locality",

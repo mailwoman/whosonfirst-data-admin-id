@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011113236874: \"b3fa633d-3901-4e00-aa99-3aae25f99bd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6706553
+        "gn:id":6706553,
+        "ovtr:id":"b3fa633d-3901-4e00-aa99-3aae25f99bd2"
     },
     "wof:country":"ID",
     "wof:geomhash":"fbf77316d56f51c6312d871acfa78072",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwala Begumit",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

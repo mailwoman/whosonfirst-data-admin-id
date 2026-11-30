@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198001369846: \"75c49785-0a9a-49f4-8359-e81d742d095d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1900188
+        "gn:id":1900188,
+        "ovtr:id":"75c49785-0a9a-49f4-8359-e81d742d095d"
     },
     "wof:country":"ID",
     "wof:geomhash":"9dff0471db750be1a7a83a12d516835a",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suinrat",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

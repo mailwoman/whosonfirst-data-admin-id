@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335410056449: \"91cc8e0a-0d4d-43fd-80c5-0c530bf07e5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1966857
+        "gn:id":1966857,
+        "ovtr:id":"91cc8e0a-0d4d-43fd-80c5-0c530bf07e5d"
     },
     "wof:country":"ID",
     "wof:geomhash":"e74101092096f419c3d0aaa5b76c68db",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pacelekang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

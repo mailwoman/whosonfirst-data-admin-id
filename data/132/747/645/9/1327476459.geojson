@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436636118496: \"aff7c86d-a2d5-424c-a9e2-79110206c661\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733168
+        "gn:id":6733168,
+        "ovtr:id":"aff7c86d-a2d5-424c-a9e2-79110206c661"
     },
     "wof:country":"ID",
     "wof:geomhash":"70a9ac53b8060eb079b412ac392fa211",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamajanang",
     "wof:parent_id":102072831,
     "wof:placetype":"locality",

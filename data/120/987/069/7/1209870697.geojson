@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412095762713: \"7e2cc9eb-fef5-440c-91ce-31053e4ee9a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6726614
+        "gn:id":6726614,
+        "ovtr:id":"7e2cc9eb-fef5-440c-91ce-31053e4ee9a0"
     },
     "wof:country":"ID",
     "wof:geomhash":"33fcc2c0815a61b3d4020824a0be5dfc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolokjior",
     "wof:parent_id":102073249,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586369579284: \"ee36d6e1-36b8-4bce-895f-4aa2246634e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8025898
+        "gn:id":8025898,
+        "ovtr:id":"ee36d6e1-36b8-4bce-895f-4aa2246634e8"
     },
     "wof:country":"ID",
     "wof:geomhash":"89cd00de1166b0e03b0cf2fe8ab37a54",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangsambung",
     "wof:parent_id":102072613,
     "wof:placetype":"locality",

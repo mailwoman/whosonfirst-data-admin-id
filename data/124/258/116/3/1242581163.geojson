@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031164330202: \"81073de6-20ad-47b4-8c78-539e7b6b1621\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712781
+        "gn:id":6712781,
+        "ovtr:id":"81073de6-20ad-47b4-8c78-539e7b6b1621"
     },
     "wof:country":"ID",
     "wof:geomhash":"9455ca66775adf7218ccddc73694f1bf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungai Lueng",
     "wof:parent_id":102073465,
     "wof:placetype":"locality",

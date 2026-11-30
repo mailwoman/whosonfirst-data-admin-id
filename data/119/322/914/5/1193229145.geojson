@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378219479193: \"2ab96ea8-87a6-460e-a50c-8b7c82ed3dad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1900098
+        "gn:id":1900098,
+        "ovtr:id":"2ab96ea8-87a6-460e-a50c-8b7c82ed3dad"
     },
     "wof:country":"ID",
     "wof:geomhash":"c639ede3635538648f07d864106e9d4a",
@@ -54,7 +61,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nguwul",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

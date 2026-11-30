@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929714091469: \"1949d42e-c3d1-432f-a9d4-bf6aa28f75f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7056171
+        "gn:id":7056171,
+        "ovtr:id":"1949d42e-c3d1-432f-a9d4-bf6aa28f75f1"
     },
     "wof:country":"ID",
     "wof:geomhash":"927b852ba2d49f22103b9c22c630e367",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dlundungan Pasar",
     "wof:parent_id":102073027,
     "wof:placetype":"locality",

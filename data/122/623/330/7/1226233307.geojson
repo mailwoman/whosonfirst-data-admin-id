@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018956794828: \"461c0e21-47aa-4c52-9d9b-5289c367d14a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972849
+        "gn:id":1972849,
+        "ovtr:id":"461c0e21-47aa-4c52-9d9b-5289c367d14a"
     },
     "wof:country":"ID",
     "wof:geomhash":"1cdf07d5ce959ceb82c4a9b35c2f879d",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangwuni",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

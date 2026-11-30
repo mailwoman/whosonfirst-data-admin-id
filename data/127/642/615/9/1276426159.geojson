@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091631372914: \"15ba0c48-34a0-4bd4-8439-8e02554e62f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1903205
+        "gn:id":1903205,
+        "ovtr:id":"15ba0c48-34a0-4bd4-8439-8e02554e62f6"
     },
     "wof:country":"ID",
     "wof:geomhash":"95c5c30de54d23db757aa20210929aa6",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambakoso",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

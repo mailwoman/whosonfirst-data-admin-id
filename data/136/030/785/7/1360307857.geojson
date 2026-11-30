@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923340470969: \"65bc2978-3031-4d8e-b5a6-efd82169304f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454205
+        "gn:id":8454205,
+        "ovtr:id":"65bc2978-3031-4d8e-b5a6-efd82169304f"
     },
     "wof:country":"ID",
     "wof:geomhash":"95337bb322adf12efca7cfbba5a42b3a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukpungguk",
     "wof:parent_id":102073009,
     "wof:placetype":"locality",

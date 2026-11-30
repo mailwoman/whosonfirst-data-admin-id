@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224488611608: \"176eaec1-607e-4efd-905a-acd6629fe946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972243
+        "gn:id":1972243,
+        "ovtr:id":"176eaec1-607e-4efd-905a-acd6629fe946"
     },
     "wof:country":"ID",
     "wof:geomhash":"4e30a82de469fdf27d3cb19a1de11cf4",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampelantuk",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

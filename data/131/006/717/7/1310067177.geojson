@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638154796433: \"6f27659c-8e8a-4fe8-8ff6-a94f0894928b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8043733
+        "gn:id":8043733,
+        "ovtr:id":"6f27659c-8e8a-4fe8-8ff6-a94f0894928b"
     },
     "wof:country":"ID",
     "wof:geomhash":"0fbfce1377aab6fc0f3977ff6f52006e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Negerilama",
     "wof:parent_id":1108796829,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687402301924: \"c73ce7ca-39b9-49e1-bb7c-83ba442def5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6881229
+        "gn:id":6881229,
+        "ovtr:id":"c73ce7ca-39b9-49e1-bb7c-83ba442def5e"
     },
     "wof:country":"ID",
     "wof:geomhash":"786a5a4da9735f7c3f30bf87191eb5b5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pagerejo",
     "wof:parent_id":102073375,
     "wof:placetype":"locality",

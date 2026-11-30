@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921777359572: \"522483a7-3674-43aa-8a88-38a60ae7a924\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714781
+        "gn:id":6714781,
+        "ovtr:id":"522483a7-3674-43aa-8a88-38a60ae7a924"
     },
     "wof:country":"ID",
     "wof:geomhash":"4d4fab7422956615e9faaf77c011f982",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuneubok Kandang",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

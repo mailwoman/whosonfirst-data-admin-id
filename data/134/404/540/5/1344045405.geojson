@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702589956095: \"5bcfa8db-2b4c-4046-a642-067e5bc31fd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624947
+        "gn:id":1624947,
+        "ovtr:id":"5bcfa8db-2b4c-4046-a642-067e5bc31fd6"
     },
     "wof:country":"ID",
     "wof:geomhash":"4cc63af1f19bba4207f5fd5b6ac73e66",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungberuang",
     "wof:parent_id":102073003,
     "wof:placetype":"locality",

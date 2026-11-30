@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124725999047: \"e327ecdd-8425-49e7-8ac2-d396c4f5525d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718646
+        "gn:id":6718646,
+        "ovtr:id":"e327ecdd-8425-49e7-8ac2-d396c4f5525d"
     },
     "wof:country":"ID",
     "wof:geomhash":"17a23a33023d10ff87d168326cd22407",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pante Meurbo",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273040290744: \"67c0e1af-6eb0-4270-b91d-11b9faa7ca3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704086
+        "gn:id":6704086,
+        "ovtr:id":"67c0e1af-6eb0-4270-b91d-11b9faa7ca3c"
     },
     "wof:country":"ID",
     "wof:geomhash":"e98e0e2ac6a0c4d6dd10305f7d52d1d4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panteubreuh",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

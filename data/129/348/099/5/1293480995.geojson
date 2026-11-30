@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320073962154: \"59b2e2a3-9fbe-4100-88dd-916004106dc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2007825
+        "gn:id":2007825,
+        "ovtr:id":"59b2e2a3-9fbe-4100-88dd-916004106dc4"
     },
     "wof:country":"ID",
     "wof:geomhash":"d9fa5c93a0dafc3533e4dd57f9b55ab8",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dawokan",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

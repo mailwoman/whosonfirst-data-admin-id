@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341550507993: \"aba2e40d-0972-427d-a01b-e11dc0902270\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701428
+        "gn:id":6701428,
+        "ovtr:id":"aba2e40d-0972-427d-a01b-e11dc0902270"
     },
     "wof:country":"ID",
     "wof:geomhash":"734f0bfe8b168a2a050c643e2272c8ed",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puanggaja",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

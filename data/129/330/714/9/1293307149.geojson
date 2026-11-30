@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619227372062: \"76ed133a-b6b2-45f3-8e7f-afb66bdd8560\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624906
+        "gn:id":1624906,
+        "ovtr:id":"76ed133a-b6b2-45f3-8e7f-afb66bdd8560"
     },
     "wof:country":"ID",
     "wof:geomhash":"0cdb27d5a36aba284b77e2b87e4c0544",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungklumpang",
     "wof:parent_id":1108796783,
     "wof:placetype":"locality",

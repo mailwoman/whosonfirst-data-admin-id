@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010693164602: \"aeabb759-d036-4f67-ad05-f1cd82048ce4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1963294
+        "gn:id":1963294,
+        "ovtr:id":"aeabb759-d036-4f67-ad05-f1cd82048ce4"
     },
     "wof:country":"ID",
     "wof:geomhash":"3b58dbf0d8e660491525beeb18c0151e",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wonoyose",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

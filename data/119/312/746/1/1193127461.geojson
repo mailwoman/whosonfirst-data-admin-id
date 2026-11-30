@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137919946889: \"e2290ee0-cb4e-424f-a4f8-c3804c144d3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6828208
+        "gn:id":6828208,
+        "ovtr:id":"e2290ee0-cb4e-424f-a4f8-c3804c144d3e"
     },
     "wof:country":"ID",
     "wof:geomhash":"b87b1936e17a30bf0d6b6d72c38ce54b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberlumbu",
     "wof:parent_id":102073487,
     "wof:placetype":"locality",

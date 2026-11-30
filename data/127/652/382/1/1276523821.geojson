@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213110476505: \"fa7d6e43-5f65-45f6-84e2-c25607a0fb54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7086598
+        "gn:id":7086598,
+        "ovtr:id":"fa7d6e43-5f65-45f6-84e2-c25607a0fb54"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b1183d477779725e21b65e5198ba0ab",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sampurna",
     "wof:parent_id":102073213,
     "wof:placetype":"locality",

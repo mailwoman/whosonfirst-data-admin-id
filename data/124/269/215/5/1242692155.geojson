@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276426697924: \"21b1b639-3176-4ce9-a730-a22064b4b545\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644589
+        "gn:id":1644589,
+        "ovtr:id":"21b1b639-3176-4ce9-a730-a22064b4b545"
     },
     "wof:country":"ID",
     "wof:geomhash":"9711cfbbf25eed125123deaecbd2d099",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galogalo",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

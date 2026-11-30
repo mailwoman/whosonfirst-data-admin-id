@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527618468947: \"1e7b2029-815f-4e57-9d28-56cd0b1481dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647664
+        "gn:id":8647664,
+        "ovtr:id":"1e7b2029-815f-4e57-9d28-56cd0b1481dd"
     },
     "wof:country":"ID",
     "wof:geomhash":"717bf43d13cbf1b9c0e294a5d49a49b4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariutama",
     "wof:parent_id":102073523,
     "wof:placetype":"locality",

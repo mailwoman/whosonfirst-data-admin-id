@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662693409807: \"d8916acf-7dbd-4114-9747-cd1c5b241584\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7569794
+        "gn:id":7569794,
+        "ovtr:id":"d8916acf-7dbd-4114-9747-cd1c5b241584"
     },
     "wof:country":"ID",
     "wof:geomhash":"0dd4ab114ab230525ea915fc53568ab6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nggirang",
     "wof:parent_id":102073045,
     "wof:placetype":"locality",

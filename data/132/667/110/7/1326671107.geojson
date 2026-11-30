@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765583567440: \"e414524e-de96-4f9b-b7e0-25b40d4b0b9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6758330
+        "gn:id":6758330,
+        "ovtr:id":"e414524e-de96-4f9b-b7e0-25b40d4b0b9a"
     },
     "wof:country":"ID",
     "wof:geomhash":"f64a36c68d136a413d0726e6719d940c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majangan Hilir",
     "wof:parent_id":102073479,
     "wof:placetype":"locality",

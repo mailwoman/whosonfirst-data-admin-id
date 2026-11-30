@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659312824852: \"de4aaf0b-f7e4-4148-9e66-3bf29d2f3fda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731295
+        "gn:id":6731295,
+        "ovtr:id":"de4aaf0b-f7e4-4148-9e66-3bf29d2f3fda"
     },
     "wof:country":"ID",
     "wof:geomhash":"6be439fac77fc7ce16e00ce719442126",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ateucut",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

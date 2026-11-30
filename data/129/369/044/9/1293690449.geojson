@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143998986974: \"15a1b96b-d4bd-431b-9bba-48594c496cd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714432
+        "gn:id":6714432,
+        "ovtr:id":"15a1b96b-d4bd-431b-9bba-48594c496cd3"
     },
     "wof:country":"ID",
     "wof:geomhash":"a85ae3ab245d00dd4efe9cbd810946f9",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blangpauh Satu",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

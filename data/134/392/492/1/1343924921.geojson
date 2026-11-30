@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001652095463: \"1f22d642-c6c5-4583-b52c-243a697d5cdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713255
+        "gn:id":6713255,
+        "ovtr:id":"1f22d642-c6c5-4583-b52c-243a697d5cdc"
     },
     "wof:country":"ID",
     "wof:geomhash":"9508896b5a0135bebdd59ea9b71ac5f8",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambahtampu",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716042075959: \"62e669df-7c86-4dba-af90-7e3316328bd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1973258
+        "gn:id":1973258,
+        "ovtr:id":"62e669df-7c86-4dba-af90-7e3316328bd8"
     },
     "wof:country":"ID",
     "wof:geomhash":"4deb00d480b3ce08bf3d3ead858fc7a9",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungkancil",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688330732362: \"566d16ab-7b80-49cd-9b5f-104a93dd29b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214913
+        "gn:id":1214913,
+        "ovtr:id":"566d16ab-7b80-49cd-9b5f-104a93dd29b5"
     },
     "wof:country":"ID",
     "wof:geomhash":"0a77c327a1f8a8554011d5784993b16c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Le Leubeue",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987043903956: \"1d1eb683-bf72-4101-82a2-321b0adf87d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701986
+        "gn:id":6701986,
+        "ovtr:id":"1d1eb683-bf72-4101-82a2-321b0adf87d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"6f45e04f9965072b480d9ce508769bbc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marumbun Ujung Jawi",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

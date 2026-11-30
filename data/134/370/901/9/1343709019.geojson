@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984924880668: \"f1620cb4-29c9-4846-9db1-729b8b6f3a8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1900152
+        "gn:id":1900152,
+        "ovtr:id":"f1620cb4-29c9-4846-9db1-729b8b6f3a8c"
     },
     "wof:country":"ID",
     "wof:geomhash":"6e6c022c7bb5370b1ed3ede3f541b216",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ohitel",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

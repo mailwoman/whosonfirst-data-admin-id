@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332184310171: \"09375c7f-14c6-4ddd-bb0a-5b6ca97718de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1640575
+        "gn:id":1640575,
+        "ovtr:id":"09375c7f-14c6-4ddd-bb0a-5b6ca97718de"
     },
     "wof:country":"ID",
     "wof:geomhash":"b170e30b7be20fcaa547a457de982572",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kefing",
     "wof:parent_id":1108796843,
     "wof:placetype":"locality",

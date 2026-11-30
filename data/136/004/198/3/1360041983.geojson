@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502675323730: \"9eaf220f-5bf6-42a7-87ad-2e81487045dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713241
+        "gn:id":6713241,
+        "ovtr:id":"9eaf220f-5bf6-42a7-87ad-2e81487045dd"
     },
     "wof:country":"ID",
     "wof:geomhash":"bf8c5b5e0b8fc06d4d8cfc70755c6fee",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasirtengah",
     "wof:parent_id":102072883,
     "wof:placetype":"locality",

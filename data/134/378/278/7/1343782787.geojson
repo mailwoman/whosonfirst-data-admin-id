@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702913828049: \"bddd7040-9703-4a71-99bd-f0af98456e9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257280
+        "gn:id":6257280,
+        "ovtr:id":"bddd7040-9703-4a71-99bd-f0af98456e9d"
     },
     "wof:country":"ID",
     "wof:geomhash":"d39c52af10927cdfece34694f7a06b96",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plalar Kulon",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

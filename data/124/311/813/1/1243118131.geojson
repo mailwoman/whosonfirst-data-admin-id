@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846553504491: \"d5245c85-49be-42e5-b3b7-c36b8338dc12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6568926
+        "gn:id":6568926,
+        "ovtr:id":"d5245c85-49be-42e5-b3b7-c36b8338dc12"
     },
     "wof:country":"ID",
     "wof:geomhash":"0faff89bc0679230a06b75513d5252fa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogeg Dua",
     "wof:parent_id":102073193,
     "wof:placetype":"locality",

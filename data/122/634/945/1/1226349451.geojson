@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955592157858: \"9ee2cf60-408b-456c-b4b1-c3eefbda2b07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471622
+        "gn:id":8471622,
+        "ovtr:id":"9ee2cf60-408b-456c-b4b1-c3eefbda2b07"
     },
     "wof:country":"ID",
     "wof:geomhash":"ef93e6da07eb6c8b1ee793dfb64053db",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangratu",
     "wof:parent_id":1108796789,
     "wof:placetype":"locality",

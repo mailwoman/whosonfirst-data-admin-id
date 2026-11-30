@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946414605286: \"57879e4d-86d3-47ba-9e11-bd092815c37b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701560
+        "gn:id":6701560,
+        "ovtr:id":"57879e4d-86d3-47ba-9e11-bd092815c37b"
     },
     "wof:country":"ID",
     "wof:geomhash":"9631ebed19e7e7b092ed170c9726bc65",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungtinggi",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

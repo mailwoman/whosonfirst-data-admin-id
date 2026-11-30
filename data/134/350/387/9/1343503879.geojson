@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390921847738: \"f6811be4-43e5-42a9-9789-64845ad30de2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1648774
+        "gn:id":1648774,
+        "ovtr:id":"f6811be4-43e5-42a9-9789-64845ad30de2"
     },
     "wof:country":"ID",
     "wof:geomhash":"c9fe0f3c5eb5b899856ef5d917dc294f",
@@ -95,7 +102,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bilibili",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254536402316: \"a5bdad22-479d-46f2-9ea1-8547cf7c013d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737419
+        "gn:id":6737419,
+        "ovtr:id":"a5bdad22-479d-46f2-9ea1-8547cf7c013d"
     },
     "wof:country":"ID",
     "wof:geomhash":"638bc3b6dad04ac1078c9b152666e143",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidedes",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

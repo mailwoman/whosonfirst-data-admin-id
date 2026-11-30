@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916450428129: \"3ef454a6-1a32-4575-8d67-efb1ca19ea74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7665033
+        "gn:id":7665033,
+        "ovtr:id":"3ef454a6-1a32-4575-8d67-efb1ca19ea74"
     },
     "wof:country":"ID",
     "wof:geomhash":"4956bcef48d8d8d38bf6e757e9b5b3b9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brajaharjosari",
     "wof:parent_id":102072615,
     "wof:placetype":"locality",

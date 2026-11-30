@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520238629663: \"4dc70f20-1a4d-430f-b136-a6b71af0ee44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8576651
+        "gn:id":8576651,
+        "ovtr:id":"4dc70f20-1a4d-430f-b136-a6b71af0ee44"
     },
     "wof:country":"ID",
     "wof:geomhash":"679a8db52a13e981694f32329544cc68",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pangkalanlesung",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

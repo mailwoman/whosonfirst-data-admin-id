@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632237468559: \"2cbdda12-5c5b-4e2c-89cf-5c6e7e798096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1635034
+        "gn:id":1635034,
+        "ovtr:id":"2cbdda12-5c5b-4e2c-89cf-5c6e7e798096"
     },
     "wof:country":"ID",
     "wof:geomhash":"55970f82d2410c77b20ce158192a4264",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monggui",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

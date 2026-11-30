@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729610038035: \"7fa59563-a870-423d-b7ae-eee3d8b929c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8467378
+        "gn:id":8467378,
+        "ovtr:id":"7fa59563-a870-423d-b7ae-eee3d8b929c6"
     },
     "wof:country":"ID",
     "wof:geomhash":"66192dc13ca45fba68f594dd3a2024cf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaracuban",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

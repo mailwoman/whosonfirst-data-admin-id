@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270622806618: \"6392c5a8-91f0-4e8c-9241-a3b21315e977\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705050
+        "gn:id":6705050,
+        "ovtr:id":"6392c5a8-91f0-4e8c-9241-a3b21315e977"
     },
     "wof:country":"ID",
     "wof:geomhash":"a660b44c617aa9cb972ca66aab42136c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seumatok",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

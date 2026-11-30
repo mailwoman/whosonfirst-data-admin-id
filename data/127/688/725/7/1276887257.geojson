@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462630549286: \"4966cc4d-c05d-4446-95a8-29cab234e41f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6719212
+        "gn:id":6719212,
+        "ovtr:id":"4966cc4d-c05d-4446-95a8-29cab234e41f"
     },
     "wof:country":"ID",
     "wof:geomhash":"ef57a364227cc8fd30136e38db550970",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Dalam Tunong",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

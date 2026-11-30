@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258527266207: \"cc60cff9-4d56-4b95-8e85-f4678cb812e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1471147
+        "gn:id":1471147,
+        "ovtr:id":"cc60cff9-4d56-4b95-8e85-f4678cb812e9"
     },
     "wof:country":"ID",
     "wof:geomhash":"dbe973aee0ab3e37a0ba53a6aa936d79",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seuping",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

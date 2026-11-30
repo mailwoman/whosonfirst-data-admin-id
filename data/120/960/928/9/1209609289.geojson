@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127726748677: \"00e7ba76-b2da-48ef-b155-b0b24de7e292\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792455
+        "gn:id":6792455,
+        "ovtr:id":"00e7ba76-b2da-48ef-b155-b0b24de7e292"
     },
     "wof:country":"ID",
     "wof:geomhash":"8198f21022979206307ed385df853684",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sojomerto",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

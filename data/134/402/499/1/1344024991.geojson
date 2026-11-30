@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702901538706: \"53a89298-b5de-445c-8b95-6036b2835096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214089
+        "gn:id":1214089,
+        "ovtr:id":"53a89298-b5de-445c-8b95-6036b2835096"
     },
     "wof:country":"ID",
     "wof:geomhash":"5e0416715fc03b212bff5cd4b1121a74",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rajamaligas Satu",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

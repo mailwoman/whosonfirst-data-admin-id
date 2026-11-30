@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745644445701: \"76aecfab-0369-4ab2-ad90-a6468f5c0362\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6857136
+        "gn:id":6857136,
+        "ovtr:id":"76aecfab-0369-4ab2-ad90-a6468f5c0362"
     },
     "wof:country":"ID",
     "wof:geomhash":"49de4fb06bc274be6c4f064fd69aebdc",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kemirisewu",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

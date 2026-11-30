@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508033595828: \"0c9e6966-cfc7-4b15-9547-26e014ac2b5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614987
+        "gn:id":8614987,
+        "ovtr:id":"0c9e6966-cfc7-4b15-9547-26e014ac2b5a"
     },
     "wof:country":"ID",
     "wof:geomhash":"6ee9f342285e9bb76f7211b7595d01a0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siamporik Dolok",
     "wof:parent_id":1108796993,
     "wof:placetype":"locality",

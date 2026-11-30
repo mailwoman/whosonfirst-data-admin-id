@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574203834717: \"29380a63-9ba0-48cf-bc7f-c2e4ba081c81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6563769
+        "gn:id":6563769,
+        "ovtr:id":"29380a63-9ba0-48cf-bc7f-c2e4ba081c81"
     },
     "wof:country":"ID",
     "wof:geomhash":"8efa523b871103bdbacbd2ef9f0e9d0b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jlegong",
     "wof:parent_id":102073169,
     "wof:placetype":"locality",

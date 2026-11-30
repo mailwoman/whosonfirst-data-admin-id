@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196906199688: \"38c968c0-6557-43f0-8c15-985eb0eb5334\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8601127
+        "gn:id":8601127,
+        "ovtr:id":"38c968c0-6557-43f0-8c15-985eb0eb5334"
     },
     "wof:country":"ID",
     "wof:geomhash":"ca0be1eacaa1f21178e7251d8e845509",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjunggemuk",
     "wof:parent_id":1108796911,
     "wof:placetype":"locality",

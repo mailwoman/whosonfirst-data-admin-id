@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810595339116: \"ad317331-c0d7-4a81-9e96-390191ac76ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6713194
+        "gn:id":6713194,
+        "ovtr:id":"ad317331-c0d7-4a81-9e96-390191ac76ab"
     },
     "wof:country":"ID",
     "wof:geomhash":"e6eb00a217e3459329bc01f87b2ff602",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutabuara",
     "wof:parent_id":102073463,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926702521906: \"b2b7c505-271f-4d22-b9e0-c5c0309a5dc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967350
+        "gn:id":1967350,
+        "ovtr:id":"b2b7c505-271f-4d22-b9e0-c5c0309a5dc3"
     },
     "wof:country":"ID",
     "wof:geomhash":"5070bc3671e8af9000adefecf378946b",
@@ -89,7 +96,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Termal",
     "wof:parent_id":102073343,
     "wof:placetype":"locality",

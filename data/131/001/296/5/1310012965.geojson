@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296159109090: \"198cb51b-fbd7-4f73-bdaf-5872c813a269\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471602
+        "gn:id":8471602,
+        "ovtr:id":"198cb51b-fbd7-4f73-bdaf-5872c813a269"
     },
     "wof:country":"ID",
     "wof:geomhash":"9adb22987ce0e4d56f351c980b387e46",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasarpedati",
     "wof:parent_id":1108796789,
     "wof:placetype":"locality",

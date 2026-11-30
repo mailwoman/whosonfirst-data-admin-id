@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983794149857: \"5b505f1c-4e1d-40cb-9198-fbd396d2b2b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718615
+        "gn:id":6718615,
+        "ovtr:id":"5b505f1c-4e1d-40cb-9198-fbd396d2b2b9"
     },
     "wof:country":"ID",
     "wof:geomhash":"a9addc5b527e52e4ae24eee47daec72a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ceumeucot",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

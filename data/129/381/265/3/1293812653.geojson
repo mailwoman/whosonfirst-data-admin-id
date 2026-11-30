@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381998501339: \"5753f01d-f6db-419f-b586-2b3ad02e4efd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6966383
+        "gn:id":6966383,
+        "ovtr:id":"5753f01d-f6db-419f-b586-2b3ad02e4efd"
     },
     "wof:country":"ID",
     "wof:geomhash":"8ca38b301b53d770d127cfecd1d1b8e9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumokangbaru",
     "wof:parent_id":1108796943,
     "wof:placetype":"locality",

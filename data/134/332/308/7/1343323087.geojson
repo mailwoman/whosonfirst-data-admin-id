@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491829683709: \"0dd59b4a-6365-4829-b6c5-ce202494ca3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644537
+        "gn:id":1644537,
+        "ovtr:id":"0dd59b4a-6365-4829-b6c5-ce202494ca3b"
     },
     "wof:country":"ID",
     "wof:geomhash":"39484eb6f2d0bd0fa73f6ec0373d6f64",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gamkahe",
     "wof:parent_id":102073503,
     "wof:placetype":"locality",

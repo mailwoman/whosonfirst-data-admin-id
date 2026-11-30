@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609247316453: \"72882d6a-e6b6-454a-9a77-74912fb24edc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8473777
+        "gn:id":8473777,
+        "ovtr:id":"72882d6a-e6b6-454a-9a77-74912fb24edc"
     },
     "wof:country":"ID",
     "wof:geomhash":"50df4dc55ff5a3af397d938009361c81",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukanggung",
     "wof:parent_id":102073577,
     "wof:placetype":"locality",

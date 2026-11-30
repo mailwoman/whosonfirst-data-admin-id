@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760636085920: \"514f0707-eedd-4e46-835b-42e7bc6647b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1644501
+        "gn:id":1644501,
+        "ovtr:id":"514f0707-eedd-4e46-835b-42e7bc6647b4"
     },
     "wof:country":"ID",
     "wof:geomhash":"cfd26dc32a9c77493ba0843c88b56d0f",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandering",
     "wof:parent_id":102072601,
     "wof:placetype":"locality",

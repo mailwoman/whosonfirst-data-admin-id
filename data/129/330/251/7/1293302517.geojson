@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296260388093: \"3c90efb5-cd46-414e-855d-5e447ea4e5d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637111
+        "gn:id":1637111,
+        "ovtr:id":"3c90efb5-cd46-414e-855d-5e447ea4e5d2"
     },
     "wof:country":"ID",
     "wof:geomhash":"93a3759cd40b26c574899b07cfe47e47",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luhulele",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

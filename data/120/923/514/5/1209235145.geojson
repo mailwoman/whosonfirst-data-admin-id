@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962645772425: \"959cc80b-f19e-492e-b5a1-6571ee7155a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792507
+        "gn:id":6792507,
+        "ovtr:id":"959cc80b-f19e-492e-b5a1-6571ee7155a6"
     },
     "wof:country":"ID",
     "wof:geomhash":"c91ddb7bc8ebd062be01ed170dea2963",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koripan",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

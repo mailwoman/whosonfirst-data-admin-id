@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482807411079: \"e26b28c7-2f81-480d-84a8-30feaf5adadd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7351393
+        "gn:id":7351393,
+        "ovtr:id":"e26b28c7-2f81-480d-84a8-30feaf5adadd"
     },
     "wof:country":"ID",
     "wof:geomhash":"4e3678b60f6748042d639c5fcceedda7",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gawahpadak",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

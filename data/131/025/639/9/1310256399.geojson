@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088984866517: \"456e6ea4-9e9a-47db-8b35-e16672ae0e1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8576658
+        "gn:id":8576658,
+        "ovtr:id":"456e6ea4-9e9a-47db-8b35-e16672ae0e1d"
     },
     "wof:country":"ID",
     "wof:geomhash":"69d81a5f380c30bfbb3e1f4ee6e8fd7c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Redangseko",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

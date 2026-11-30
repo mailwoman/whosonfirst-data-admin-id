@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091028908518: \"b902b34c-90ec-4602-934f-802c60fbbef3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6836439
+        "gn:id":6836439,
+        "ovtr:id":"b902b34c-90ec-4602-934f-802c60fbbef3"
     },
     "wof:country":"ID",
     "wof:geomhash":"6ec28147c78a46e379779127bf156969",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pedusan",
     "wof:parent_id":102073375,
     "wof:placetype":"locality",

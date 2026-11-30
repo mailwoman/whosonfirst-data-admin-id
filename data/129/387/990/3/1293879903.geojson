@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518212165949: \"e09771cc-ae1e-4edd-a3fe-dd4481c615e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562906
+        "gn:id":6562906,
+        "ovtr:id":"e09771cc-ae1e-4edd-a3fe-dd4481c615e7"
     },
     "wof:country":"ID",
     "wof:geomhash":"e8cf03318344ddae40aa50945c64cb71",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberejo Dua",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

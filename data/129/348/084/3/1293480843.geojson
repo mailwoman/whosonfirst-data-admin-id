@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751192421362: \"8bd0a84c-a045-4c77-b172-588b7f7f64ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732665
+        "gn:id":6732665,
+        "ovtr:id":"8bd0a84c-a045-4c77-b172-588b7f7f64ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"86f9c7dec0140e6175afb4570435f510",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulu Wetan",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

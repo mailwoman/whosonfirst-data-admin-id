@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099045231423: \"c5ab0645-4d50-45b5-88d7-37a3f788b962\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637816
+        "gn:id":1637816,
+        "ovtr:id":"c5ab0645-4d50-45b5-88d7-37a3f788b962"
     },
     "wof:country":"ID",
     "wof:geomhash":"8f330e899246f9fb6ce999a0c7717775",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loktuan",
     "wof:parent_id":102073227,
     "wof:placetype":"locality",

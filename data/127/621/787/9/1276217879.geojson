@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010530037926: \"66674d4f-1752-4ff8-ae18-9d9234e0f1c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6737455
+        "gn:id":6737455,
+        "ovtr:id":"66674d4f-1752-4ff8-ae18-9d9234e0f1c4"
     },
     "wof:country":"ID",
     "wof:geomhash":"0dadc358a3ad08d3993521370de4fd07",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selotugu",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

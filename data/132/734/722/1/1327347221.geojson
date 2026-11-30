@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157116247417: \"df0485df-8be5-4e78-a374-fd51a149b88f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6709310
+        "gn:id":6709310,
+        "ovtr:id":"df0485df-8be5-4e78-a374-fd51a149b88f"
     },
     "wof:country":"ID",
     "wof:geomhash":"64cd573001cb41faf9b3b6209f5341d3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alum Berawe",
     "wof:parent_id":102073465,
     "wof:placetype":"locality",

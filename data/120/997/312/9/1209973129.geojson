@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861919286306: \"5022cc2f-ab96-4a9f-841b-4b7c5f94ea69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6915645
+        "gn:id":6915645,
+        "ovtr:id":"5022cc2f-ab96-4a9f-841b-4b7c5f94ea69"
     },
     "wof:country":"ID",
     "wof:geomhash":"5bf3743bccdcb01b97d5261af42afb14",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lembahsubur",
     "wof:parent_id":1108796937,
     "wof:placetype":"locality",

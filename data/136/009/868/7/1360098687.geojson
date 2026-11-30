@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615734187659: \"9554ff0c-ac6c-4955-9b95-04400b5a26cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214548
+        "gn:id":1214548,
+        "ovtr:id":"9554ff0c-ac6c-4955-9b95-04400b5a26cb"
     },
     "wof:country":"ID",
     "wof:geomhash":"29c50b9b85f56d32cb8554f357127b4e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Cut",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

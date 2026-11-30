@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832545431983: \"b73326df-a544-4bac-8c87-9ed42e715e32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6253016
+        "gn:id":6253016,
+        "ovtr:id":"b73326df-a544-4bac-8c87-9ed42e715e32"
     },
     "wof:country":"ID",
     "wof:geomhash":"00d05560a9ae3a06ec061a5dc3c7baa9",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedungpuser",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

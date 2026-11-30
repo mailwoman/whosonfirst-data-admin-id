@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405676304308: \"e8d790a2-b5b0-490a-9dcc-db566d0b3c7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611398
+        "gn:id":8611398,
+        "ovtr:id":"e8d790a2-b5b0-490a-9dcc-db566d0b3c7b"
     },
     "wof:country":"ID",
     "wof:geomhash":"e0158d29b54412b4280b9996743e7210",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614723064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salusuhan",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926044749370: \"a8ac5799-a1ed-40d0-9873-a0777d1c28be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702126
+        "gn:id":6702126,
+        "ovtr:id":"a8ac5799-a1ed-40d0-9873-a0777d1c28be"
     },
     "wof:country":"ID",
     "wof:geomhash":"d2c7e5d42a1d4962fac45d080bd7850d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614721416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ie Mirah",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

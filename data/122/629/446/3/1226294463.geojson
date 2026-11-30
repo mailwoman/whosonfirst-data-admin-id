@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421840563071: \"a90b5194-85d1-4311-b493-5cea1fcfd46f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8608757
+        "gn:id":8608757,
+        "ovtr:id":"a90b5194-85d1-4311-b493-5cea1fcfd46f"
     },
     "wof:country":"ID",
     "wof:geomhash":"0d10fbec943b07a9c63e912c25a9cc3d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutanrayu",
     "wof:parent_id":1108796903,
     "wof:placetype":"locality",

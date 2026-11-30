@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656820919067: \"f376c8d6-b73c-42c5-bc98-f726424dcd54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1881601
+        "gn:id":1881601,
+        "ovtr:id":"f376c8d6-b73c-42c5-bc98-f726424dcd54"
     },
     "wof:country":"ID",
     "wof:geomhash":"8aa3afad6ae681bbfbc1559d66170a64",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulungkor",
     "wof:parent_id":102073517,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817862078369: \"d8fa1ec7-1b50-49b6-8d89-8cc116764e5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526937
+        "gn:id":8526937,
+        "ovtr:id":"d8fa1ec7-1b50-49b6-8d89-8cc116764e5c"
     },
     "wof:country":"ID",
     "wof:geomhash":"89e5191eacda8a5d09ef59d4078a9113",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangperi",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

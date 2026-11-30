@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862066173909: \"63e31de0-9dca-42b9-a80c-1d5d05f52121\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6762376,
+        "ovtr:id":"63e31de0-9dca-42b9-a80c-1d5d05f52121",
         "qs:id":1153653
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desa Sawahluhur",
     "wof:parent_id":102073479,
     "wof:placetype":"localadmin",

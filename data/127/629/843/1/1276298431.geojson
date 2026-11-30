@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102750566044: \"1e821478-e88d-495a-bfa0-607a0e623a5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7554725
+        "gn:id":7554725,
+        "ovtr:id":"1e821478-e88d-495a-bfa0-607a0e623a5b"
     },
     "wof:country":"ID",
     "wof:geomhash":"4ad3703caa257bf2c31e0228d699bd6c",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dasanbetik",
     "wof:parent_id":1108796847,
     "wof:placetype":"locality",

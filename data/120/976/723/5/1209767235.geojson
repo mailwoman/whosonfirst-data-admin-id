@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485188562332: \"88e3bf46-c5f6-4bd3-b7db-5f55fc129e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625434
+        "gn:id":1625434,
+        "ovtr:id":"88e3bf46-c5f6-4bd3-b7db-5f55fc129e34"
     },
     "wof:country":"ID",
     "wof:geomhash":"b170801fcb7f064f2334ab9eb74bf379",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614638509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talayap",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

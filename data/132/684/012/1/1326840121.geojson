@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085449928940: \"f66ca6ec-3580-4069-b964-d984f78e9abc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1643180
+        "gn:id":1643180,
+        "ovtr:id":"f66ca6ec-3580-4069-b964-d984f78e9abc"
     },
     "wof:country":"ID",
     "wof:geomhash":"88907c0f9f32e6e21c511639b82ba7a4",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igobola",
     "wof:parent_id":102073503,
     "wof:placetype":"locality",

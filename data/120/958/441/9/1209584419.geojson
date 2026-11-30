@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746409329669: \"b46c3022-a674-4f90-9918-4f228fdcd249\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -32,7 +38,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1974245
+        "gn:id":1974245,
+        "ovtr:id":"b46c3022-a674-4f90-9918-4f228fdcd249"
     },
     "wof:country":"ID",
     "wof:geomhash":"3edcf5f0cfc191782a96671f9ea32048",
@@ -50,7 +57,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benubenua",
     "wof:parent_id":85632203,
     "wof:placetype":"locality",

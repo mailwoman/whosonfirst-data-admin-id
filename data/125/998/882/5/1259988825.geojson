@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044397056251: \"af2c3f37-447a-48be-9e80-a3cfeb2d1604\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702536
+        "gn:id":6702536,
+        "ovtr:id":"af2c3f37-447a-48be-9e80-a3cfeb2d1604"
     },
     "wof:country":"ID",
     "wof:geomhash":"b9b6d5583ac54b0f1d4a0b10163bfb04",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Kucak",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125307113158: \"a4e038ed-77db-47f9-ada5-471ee04a4b32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721250
+        "gn:id":6721250,
+        "ovtr:id":"a4e038ed-77db-47f9-ada5-471ee04a4b32"
     },
     "wof:country":"ID",
     "wof:geomhash":"6f5484b1b4b01982745046a7ecbd72ac",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637675,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cintadamai",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

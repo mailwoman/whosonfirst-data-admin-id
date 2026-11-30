@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526416094508: \"dca239ef-9c29-4292-8e53-4fd4cad368f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712896
+        "gn:id":6712896,
+        "ovtr:id":"dca239ef-9c29-4292-8e53-4fd4cad368f5"
     },
     "wof:country":"ID",
     "wof:geomhash":"3979f740a0b5ccbacc21c719745d32d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alur Cucur",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

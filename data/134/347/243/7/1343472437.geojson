@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505965891736: \"bc96559d-75b0-45d5-9e56-bc3b369040aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714642
+        "gn:id":6714642,
+        "ovtr:id":"bc96559d-75b0-45d5-9e56-bc3b369040aa"
     },
     "wof:country":"ID",
     "wof:geomhash":"8417f996ef37cf5ee9e07c0c09307e09",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Kunyit",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671893194882: \"652ce001-8181-4374-8adf-2ec3753055fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629689
+        "gn:id":1629689,
+        "ovtr:id":"652ce001-8181-4374-8adf-2ec3753055fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"2cf8ce74387e8477a161adcf991026a9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Retakhilir",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

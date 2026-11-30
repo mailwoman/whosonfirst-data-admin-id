@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291678086848: \"e2579ad3-85b3-4381-9c97-cb7849fb37bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1637136
+        "gn:id":1637136,
+        "ovtr:id":"e2579ad3-85b3-4381-9c97-cb7849fb37bb"
     },
     "wof:country":"ID",
     "wof:geomhash":"bed51d3b4c215fb8f9bfced76f350b10",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubungsahung",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835274392868: \"caa81153-5e80-4c95-b10c-987d0f51e239\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6410708
+        "gn:id":6410708,
+        "ovtr:id":"caa81153-5e80-4c95-b10c-987d0f51e239"
     },
     "wof:country":"ID",
     "wof:geomhash":"bb1e10aa87c0673c14ce85efa569adb6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kupangrengas",
     "wof:parent_id":102072709,
     "wof:placetype":"locality",

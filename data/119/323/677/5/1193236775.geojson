@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779741274531: \"575d38a9-5d17-4a66-840f-cfeec78abe06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976806
+        "gn:id":1976806,
+        "ovtr:id":"575d38a9-5d17-4a66-840f-cfeec78abe06"
     },
     "wof:country":"ID",
     "wof:geomhash":"f2223edd8e8ea7c8cb748619fdf83cc1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangunsari",
     "wof:parent_id":102072761,
     "wof:placetype":"locality",

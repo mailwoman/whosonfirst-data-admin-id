@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007652105153: \"f52e4513-de41-4f9c-99dc-de8c225e2231\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6827569
+        "gn:id":6827569,
+        "ovtr:id":"f52e4513-de41-4f9c-99dc-de8c225e2231"
     },
     "wof:country":"ID",
     "wof:geomhash":"b5a582d11a3a6526fcd3e6de12670e49",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pedangsari",
     "wof:parent_id":102072727,
     "wof:placetype":"locality",

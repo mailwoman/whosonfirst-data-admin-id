@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152103218050: \"95ec9790-36d3-46c8-abdc-92d9aa885d2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745727
+        "gn:id":6745727,
+        "ovtr:id":"95ec9790-36d3-46c8-abdc-92d9aa885d2f"
     },
     "wof:country":"ID",
     "wof:geomhash":"8b7ec7e54f257c41e3ce7dae631ab326",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suwukan",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

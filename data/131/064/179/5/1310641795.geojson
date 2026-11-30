@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528201915201: \"a60baf2f-467e-4bad-b442-3d06901fee69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632502
+        "gn:id":1632502,
+        "ovtr:id":"a60baf2f-467e-4bad-b442-3d06901fee69"
     },
     "wof:country":"ID",
     "wof:geomhash":"8fcf0c945d2cfd682d2899cb331052d3",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panyaungan Barat",
     "wof:parent_id":102073209,
     "wof:placetype":"locality",

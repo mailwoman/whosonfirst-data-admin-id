@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729656554394: \"11e98263-d1af-41b0-9d36-a884220a8a3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702580
+        "gn:id":6702580,
+        "ovtr:id":"11e98263-d1af-41b0-9d36-a884220a8a3b"
     },
     "wof:country":"ID",
     "wof:geomhash":"72235f0887d4c960faebda903b0ddf2a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamur Ujung",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

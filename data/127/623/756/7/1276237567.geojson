@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588905202638: \"f29015b0-cb12-447d-923a-275426761900\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705905
+        "gn:id":6705905,
+        "ovtr:id":"f29015b0-cb12-447d-923a-275426761900"
     },
     "wof:country":"ID",
     "wof:geomhash":"13d66fe7d6c44e34326775233369404e",
@@ -80,7 +87,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ketapang",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

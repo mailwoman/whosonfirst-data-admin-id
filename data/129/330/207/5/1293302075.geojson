@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195096651311: \"9c774335-98e3-4942-b074-05730bff069b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703757
+        "gn:id":6703757,
+        "ovtr:id":"9c774335-98e3-4942-b074-05730bff069b"
     },
     "wof:country":"ID",
     "wof:geomhash":"73e870ba6db6a97909c7ae5e0ac62a34",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuta Blang",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

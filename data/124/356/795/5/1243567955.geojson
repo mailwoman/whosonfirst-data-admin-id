@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985251247947: \"a5fbedcb-7329-4043-80f3-8d36a91d2439\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705580
+        "gn:id":6705580,
+        "ovtr:id":"a5fbedcb-7329-4043-80f3-8d36a91d2439"
     },
     "wof:country":"ID",
     "wof:geomhash":"992be7eb6975db5098fe63afa7429805",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Baro",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

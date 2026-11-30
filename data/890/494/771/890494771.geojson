@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586336844141: \"38ad127a-a3ae-47b3-b2ca-f388597d26bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7086966,
+        "ovtr:id":"38ad127a-a3ae-47b3-b2ca-f388597d26bd",
         "qs:id":1039808
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desa Padangkerta",
     "wof:parent_id":102073027,
     "wof:placetype":"localadmin",

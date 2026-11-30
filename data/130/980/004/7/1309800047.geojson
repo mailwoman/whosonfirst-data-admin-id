@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8959438236139: \"e2739f29-b16d-4fb4-bbc2-b51c4be8d8a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1934468
+        "gn:id":1934468,
+        "ovtr:id":"e2739f29-b16d-4fb4-bbc2-b51c4be8d8a4"
     },
     "wof:country":"ID",
     "wof:geomhash":"42a28ca91af3afca5e11f024124ff958",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kedungkanoman",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

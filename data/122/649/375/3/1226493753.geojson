@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925530525725: \"8d77d4dd-a650-4c6d-9317-1d963d8a438e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736045
+        "gn:id":6736045,
+        "ovtr:id":"8d77d4dd-a650-4c6d-9317-1d963d8a438e"
     },
     "wof:country":"ID",
     "wof:geomhash":"89ea25e8967afade95c6c90dbd437122",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lembangjaya",
     "wof:parent_id":102073243,
     "wof:placetype":"locality",

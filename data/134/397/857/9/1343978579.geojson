@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880928551594: \"61f01ee2-5819-4b52-82aa-5fbccc03a879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6566025
+        "gn:id":6566025,
+        "ovtr:id":"61f01ee2-5819-4b52-82aa-5fbccc03a879"
     },
     "wof:country":"ID",
     "wof:geomhash":"18b97fdcabbd127ab33fd05014293d64",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubangdukuh",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

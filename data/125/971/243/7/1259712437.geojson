@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224592942425: \"46e98831-4b13-4585-9840-d496919c916e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8613698
+        "gn:id":8613698,
+        "ovtr:id":"46e98831-4b13-4585-9840-d496919c916e"
     },
     "wof:country":"ID",
     "wof:geomhash":"d8bf5999132ab929d15f932a8e9a84d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tengkapa",
     "wof:parent_id":102072657,
     "wof:placetype":"locality",

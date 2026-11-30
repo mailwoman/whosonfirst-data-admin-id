@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476728464026: \"e65a71e9-dd57-49cc-a39d-bbc33495c2a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8562981
+        "gn:id":8562981,
+        "ovtr:id":"e65a71e9-dd57-49cc-a39d-bbc33495c2a4"
     },
     "wof:country":"ID",
     "wof:geomhash":"b860474fe42d565a153ee342d31fd001",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukagung",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

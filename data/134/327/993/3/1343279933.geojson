@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219053837927: \"8388bb9e-255e-4b94-9800-8aa58dafc3c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8529246
+        "gn:id":8529246,
+        "ovtr:id":"8388bb9e-255e-4b94-9800-8aa58dafc3c0"
     },
     "wof:country":"ID",
     "wof:geomhash":"f45f50ca7106c199d0daf628bc1c0034",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematangpauh",
     "wof:parent_id":102072953,
     "wof:placetype":"locality",

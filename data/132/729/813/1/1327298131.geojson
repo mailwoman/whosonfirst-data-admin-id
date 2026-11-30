@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904015775089: \"14999fa9-3dad-4416-bd55-3466223502b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6996643
+        "gn:id":6996643,
+        "ovtr:id":"14999fa9-3dad-4416-bd55-3466223502b9"
     },
     "wof:country":"ID",
     "wof:geomhash":"c70dc8f98bcf899f2c06a5ab4e863759",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbuangmbuang",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

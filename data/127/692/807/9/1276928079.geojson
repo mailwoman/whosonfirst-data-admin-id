@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486494616280: \"10e24072-c89b-4c9a-92a5-5dc89c59d8d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8597138
+        "gn:id":8597138,
+        "ovtr:id":"10e24072-c89b-4c9a-92a5-5dc89c59d8d5"
     },
     "wof:country":"ID",
     "wof:geomhash":"4d020f1da3ba2287a9ea88762f7d8d1e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sialangkayubatu",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

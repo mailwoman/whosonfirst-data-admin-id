@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804579033889: \"233b1744-0119-4478-b3a2-a8193928c3af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6261463
+        "gn:id":6261463,
+        "ovtr:id":"233b1744-0119-4478-b3a2-a8193928c3af"
     },
     "wof:country":"ID",
     "wof:geomhash":"86763ef39b59019987a58f070f1e2f8b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ketawang",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

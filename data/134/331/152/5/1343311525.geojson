@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648115334574: \"28733c6c-4d3c-4d4e-b0ef-901122e9e7da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6779920
+        "gn:id":6779920,
+        "ovtr:id":"28733c6c-4d3c-4d4e-b0ef-901122e9e7da"
     },
     "wof:country":"ID",
     "wof:geomhash":"ebea607e08a72495cab804e42c7ec7ad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adidarma",
     "wof:parent_id":102073505,
     "wof:placetype":"locality",

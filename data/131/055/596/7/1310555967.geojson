@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824057705923: \"57cea746-545c-42f0-9a93-e891aa1fb1e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8616774
+        "gn:id":8616774,
+        "ovtr:id":"57cea746-545c-42f0-9a93-e891aa1fb1e2"
     },
     "wof:country":"ID",
     "wof:geomhash":"9c9ac84826df6a8384aedceb13af43e1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Siala",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

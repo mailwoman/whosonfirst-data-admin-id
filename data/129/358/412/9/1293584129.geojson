@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895007613861: \"5a1af1c9-3e6b-407f-8ea7-aae9364a14de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7347358
+        "gn:id":7347358,
+        "ovtr:id":"5a1af1c9-3e6b-407f-8ea7-aae9364a14de"
     },
     "wof:country":"ID",
     "wof:geomhash":"1ed989302d2dd85528d887239dbfdd38",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebondeli Selatan",
     "wof:parent_id":102072995,
     "wof:placetype":"locality",

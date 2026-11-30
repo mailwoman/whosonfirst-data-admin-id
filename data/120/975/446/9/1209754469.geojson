@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556298726972: \"0a0435c0-d8c8-4147-8314-8b19eede9f43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8573741
+        "gn:id":8573741,
+        "ovtr:id":"0a0435c0-d8c8-4147-8314-8b19eede9f43"
     },
     "wof:country":"ID",
     "wof:geomhash":"7af98d61b6e105d66b173e9548e1a21a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungailala",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

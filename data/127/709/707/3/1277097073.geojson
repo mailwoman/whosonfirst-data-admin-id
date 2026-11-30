@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204879098954: \"4a94b14e-09a9-4973-b6c5-ade6a2830a04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2008349
+        "gn:id":2008349,
+        "ovtr:id":"4a94b14e-09a9-4973-b6c5-ade6a2830a04"
     },
     "wof:country":"ID",
     "wof:geomhash":"7c6e399a2fcd8854d2d81a50c30c69d3",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurungbaru",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

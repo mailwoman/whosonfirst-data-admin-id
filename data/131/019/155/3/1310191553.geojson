@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554508665917: \"d1219fb6-3507-42a6-ae4a-b0f69d2ec37e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1633112
+        "gn:id":1633112,
+        "ovtr:id":"d1219fb6-3507-42a6-ae4a-b0f69d2ec37e"
     },
     "wof:country":"ID",
     "wof:geomhash":"27af5d3f929a992fd4953c54f8a9045f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palangsian",
     "wof:parent_id":102073251,
     "wof:placetype":"locality",

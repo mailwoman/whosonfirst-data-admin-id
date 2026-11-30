@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984126522124: \"1b2334b9-2099-4e6c-8c45-f26b7f1ca011\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729923
+        "gn:id":6729923,
+        "ovtr:id":"1b2334b9-2099-4e6c-8c45-f26b7f1ca011"
     },
     "wof:country":"ID",
     "wof:geomhash":"f75130f2ff58e45ba2ae9ffaf65f06d9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Ulim",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

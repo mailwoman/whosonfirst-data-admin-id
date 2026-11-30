@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8043561992323: \"ea7a6fc6-98ba-452c-b401-6adc15ce21a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -30,7 +36,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1904250
+        "gn:id":1904250,
+        "ovtr:id":"ea7a6fc6-98ba-452c-b401-6adc15ce21a4"
     },
     "wof:country":"ID",
     "wof:geomhash":"686f20039b23656ccfb455cbfb54d105",
@@ -50,7 +57,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batangduku",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

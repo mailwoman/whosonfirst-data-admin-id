@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525587323987: \"cac18dbc-6997-4ce2-bd3a-d1964ae5f5f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6374152
+        "gn:id":6374152,
+        "ovtr:id":"cac18dbc-6997-4ce2-bd3a-d1964ae5f5f4"
     },
     "wof:country":"ID",
     "wof:geomhash":"fe6846ff96b78edbb7a684a75f1c0ed7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sikonco",
     "wof:parent_id":102072819,
     "wof:placetype":"locality",

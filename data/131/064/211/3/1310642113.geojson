@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732373763009: \"f7d0d17b-78fb-4d7c-ac82-9aef9332ca86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508902
+        "gn:id":8508902,
+        "ovtr:id":"f7d0d17b-78fb-4d7c-ac82-9aef9332ca86"
     },
     "wof:country":"ID",
     "wof:geomhash":"fbfd6d44f3b319ec68ca763960d3c786",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duriandangkal",
     "wof:parent_id":102073279,
     "wof:placetype":"locality",

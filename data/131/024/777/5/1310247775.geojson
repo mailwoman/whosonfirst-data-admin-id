@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584520960188: \"26ff6516-8703-43a4-992f-ae3f043424d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8573391
+        "gn:id":8573391,
+        "ovtr:id":"26ff6516-8703-43a4-992f-ae3f043424d4"
     },
     "wof:country":"ID",
     "wof:geomhash":"e2ebd198108415e5c9a4818819a4c9e6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaiberingin",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

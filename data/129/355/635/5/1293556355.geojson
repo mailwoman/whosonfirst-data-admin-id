@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439833711986: \"1591ecdc-af3d-4e68-8aa7-d151234b5bfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7743004
+        "gn:id":7743004,
+        "ovtr:id":"1591ecdc-af3d-4e68-8aa7-d151234b5bfd"
     },
     "wof:country":"ID",
     "wof:geomhash":"3b4d653729e7286dcec32baa5aa5c535",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tigaraja",
     "wof:parent_id":102073085,
     "wof:placetype":"locality",

@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826170744218: \"638f533c-03c7-48c4-9d70-556b6b21bfeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1638965
+        "gn:id":1638965,
+        "ovtr:id":"638f533c-03c7-48c4-9d70-556b6b21bfeb"
     },
     "wof:country":"ID",
     "wof:geomhash":"453a0bc676698f55e97f5cee3fada60f",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuwinda Nae",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

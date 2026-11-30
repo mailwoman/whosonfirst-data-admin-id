@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471703158988: \"ffbf2090-039d-4685-989d-989b45fb00db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2012020
+        "gn:id":2012020,
+        "ovtr:id":"ffbf2090-039d-4685-989d-989b45fb00db"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ca706a47d0f33e67f1c005b09ab6d6f",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumurwatu",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

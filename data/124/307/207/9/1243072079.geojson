@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914130753112: \"12e5a4cd-d791-484e-93f2-c81e0a57505e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8640612
+        "gn:id":8640612,
+        "ovtr:id":"12e5a4cd-d791-484e-93f2-c81e0a57505e"
     },
     "wof:country":"ID",
     "wof:geomhash":"683753886fc1db62edd0b9b0bdae03f7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambutanmasam",
     "wof:parent_id":102073285,
     "wof:placetype":"locality",

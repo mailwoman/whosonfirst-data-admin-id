@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607055645184: \"803eb7bc-5691-4849-a10b-ee3285039b2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718746
+        "gn:id":6718746,
+        "ovtr:id":"803eb7bc-5691-4849-a10b-ee3285039b2e"
     },
     "wof:country":"ID",
     "wof:geomhash":"30c289f2878046284bf08a474e15a4a1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Panyang",
     "wof:parent_id":102073091,
     "wof:placetype":"locality",

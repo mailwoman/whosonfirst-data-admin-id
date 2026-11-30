@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650726496591: \"9bd6ec8c-b807-41b1-b322-e5d7e19bd275\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562754
+        "gn:id":6562754,
+        "ovtr:id":"9bd6ec8c-b807-41b1-b322-e5d7e19bd275"
     },
     "wof:country":"ID",
     "wof:geomhash":"c1c4501fba998e91744146a9f48aa0f2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palasari",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

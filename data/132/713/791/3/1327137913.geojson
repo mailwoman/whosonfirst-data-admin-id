@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225370961311: \"a37c7b2a-cf25-46fd-a4e7-b34f960b1c6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708377
+        "gn:id":6708377,
+        "ovtr:id":"a37c7b2a-cf25-46fd-a4e7-b34f960b1c6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"3a4759d1ba7acf90786f39d27c777142",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uleebirah",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

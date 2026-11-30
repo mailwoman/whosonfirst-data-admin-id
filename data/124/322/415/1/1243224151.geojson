@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907935182900: \"185f1eda-a0b9-4c87-9d5c-67cf32ac1560\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1959699
+        "gn:id":1959699,
+        "ovtr:id":"185f1eda-a0b9-4c87-9d5c-67cf32ac1560"
     },
     "wof:country":"ID",
     "wof:geomhash":"e7f1bbec69ffea00ba9d76084133221d",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kembangkuning",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216706851709: \"7ac77428-3d37-4051-98de-65cfaef0ccba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712838
+        "gn:id":6712838,
+        "ovtr:id":"7ac77428-3d37-4051-98de-65cfaef0ccba"
     },
     "wof:country":"ID",
     "wof:geomhash":"8d3edde94eb7dfc8cf1ab1d955ae6f25",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lebintah",
     "wof:parent_id":102073525,
     "wof:placetype":"locality",

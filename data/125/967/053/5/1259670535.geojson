@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140990060814: \"f432eccf-a538-4383-9610-5cecd96b263e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625931
+        "gn:id":1625931,
+        "ovtr:id":"f432eccf-a538-4383-9610-5cecd96b263e"
     },
     "wof:country":"ID",
     "wof:geomhash":"e4bdf60c3aaf033b5ac6755ed5d6a958",
@@ -60,7 +67,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaipasir",
     "wof:parent_id":102072791,
     "wof:placetype":"locality",

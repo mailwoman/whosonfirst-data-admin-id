@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894538776615: \"ea831c42-7e2b-47aa-a77e-604c487df140\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454017
+        "gn:id":8454017,
+        "ovtr:id":"ea831c42-7e2b-47aa-a77e-604c487df140"
     },
     "wof:country":"ID",
     "wof:geomhash":"3dde492be3c3fb28c1591ccc3b217632",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1636502420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tebingtinggi",
     "wof:parent_id":102072673,
     "wof:placetype":"locality",

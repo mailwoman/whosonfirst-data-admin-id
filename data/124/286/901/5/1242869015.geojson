@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361927159638: \"47b0dd3d-4a4a-4e89-83c4-70f4cd4f7d6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8170781
+        "gn:id":8170781,
+        "ovtr:id":"47b0dd3d-4a4a-4e89-83c4-70f4cd4f7d6d"
     },
     "wof:country":"ID",
     "wof:geomhash":"2d00267f21f729c05337db59c05fe725",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ringin Kembar",
     "wof:parent_id":102073017,
     "wof:placetype":"locality",

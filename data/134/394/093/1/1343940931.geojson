@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716629271607: \"2a7edc80-77a7-460a-87ae-bf50c51eff12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646840
+        "gn:id":8646840,
+        "ovtr:id":"2a7edc80-77a7-460a-87ae-bf50c51eff12"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b71dda72d94a4e0af6a508b8f658989",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muaratoyu",
     "wof:parent_id":102072721,
     "wof:placetype":"locality",

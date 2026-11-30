@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978920897273: \"ab0c3d94-b490-4b6b-b5f9-bb666b1b3631\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7862812
+        "gn:id":7862812,
+        "ovtr:id":"ab0c3d94-b490-4b6b-b5f9-bb666b1b3631"
     },
     "wof:country":"ID",
     "wof:geomhash":"4e80d039c30779d1b755ba629a1628c8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candiretno",
     "wof:parent_id":1108796811,
     "wof:placetype":"locality",

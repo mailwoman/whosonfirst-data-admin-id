@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933422205019: \"35e2f0ca-f884-48d7-8feb-26f67346de73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1631721
+        "gn:id":1631721,
+        "ovtr:id":"35e2f0ca-f884-48d7-8feb-26f67346de73"
     },
     "wof:country":"ID",
     "wof:geomhash":"77a373f5d673efff93e1a9692d7bb739",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petampat",
     "wof:parent_id":102072867,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723570807475: \"d0338a7d-2a52-4c3d-9f1a-c7409a0bb8c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6821934
+        "gn:id":6821934,
+        "ovtr:id":"d0338a7d-2a52-4c3d-9f1a-c7409a0bb8c2"
     },
     "wof:country":"ID",
     "wof:geomhash":"f9d391d21e9598c9d6251fb144fe1960",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dawuhan",
     "wof:parent_id":102072593,
     "wof:placetype":"locality",

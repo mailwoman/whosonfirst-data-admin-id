@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463739774181: \"18a74105-eb91-4fc9-a1f3-a7a39ea2e91c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1627005
+        "gn:id":1627005,
+        "ovtr:id":"18a74105-eb91-4fc9-a1f3-a7a39ea2e91c"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ad67c816d76f9932a942a4b32e9d818",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simpangtiga",
     "wof:parent_id":1108796783,
     "wof:placetype":"locality",

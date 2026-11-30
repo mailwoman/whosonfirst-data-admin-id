@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678897969441: \"6075571e-9339-4393-9433-8a8774702165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704613
+        "gn:id":6704613,
+        "ovtr:id":"6075571e-9339-4393-9433-8a8774702165"
     },
     "wof:country":"ID",
     "wof:geomhash":"1a19df649de8f7946b6b05f5d868c7ca",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Lango",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

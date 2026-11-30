@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996395779646: \"9813b804-bd7e-4ec0-9241-ed847f5e8508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630533
+        "gn:id":1630533,
+        "ovtr:id":"9813b804-bd7e-4ec0-9241-ed847f5e8508"
     },
     "wof:country":"ID",
     "wof:geomhash":"af47d5d9ff2e94e9872ad24e6016be0e",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaugemantung",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

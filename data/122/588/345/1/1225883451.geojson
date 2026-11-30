@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738801238365: \"100f95d1-5875-45ae-8867-6f65a449dcae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8562713
+        "gn:id":8562713,
+        "ovtr:id":"100f95d1-5875-45ae-8867-6f65a449dcae"
     },
     "wof:country":"ID",
     "wof:geomhash":"fcd70a49f308d0628529b637e26a4d35",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukkebun",
     "wof:parent_id":1108796919,
     "wof:placetype":"locality",

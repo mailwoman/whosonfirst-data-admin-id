@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112664340478: \"9776751e-851f-498b-b549-0dc33dd5d746\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1639293
+        "gn:id":1639293,
+        "ovtr:id":"9776751e-851f-498b-b549-0dc33dd5d746"
     },
     "wof:country":"ID",
     "wof:geomhash":"99384ad12130ef83798ce872d599496f",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kualasamboja",
     "wof:parent_id":102072813,
     "wof:placetype":"locality",

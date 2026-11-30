@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373068758648: \"5b43fcf3-a368-4408-86a9-d3e3b391741d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625114
+        "gn:id":1625114,
+        "ovtr:id":"5b43fcf3-a368-4408-86a9-d3e3b391741d"
     },
     "wof:country":"ID",
     "wof:geomhash":"a944d58d8986fde1cdda04ae55974c2e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tandingmarga",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

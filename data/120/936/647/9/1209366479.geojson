@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905775613394: \"bd749c0e-c62d-4d31-9c87-52483c355a90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8568918
+        "gn:id":8568918,
+        "ovtr:id":"bd749c0e-c62d-4d31-9c87-52483c355a90"
     },
     "wof:country":"ID",
     "wof:geomhash":"65a66ac3a9d61a279c949ed207a3ca1a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampungdagang",
     "wof:parent_id":1108796907,
     "wof:placetype":"locality",

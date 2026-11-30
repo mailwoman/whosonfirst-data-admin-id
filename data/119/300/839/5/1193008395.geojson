@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525239728290: \"1ee4165b-243f-43f5-b303-628fa5eeed50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6768890
+        "gn:id":6768890,
+        "ovtr:id":"1ee4165b-243f-43f5-b303-628fa5eeed50"
     },
     "wof:country":"ID",
     "wof:geomhash":"e59b2ad4144add8ec9642415d0cce48b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toyomerto",
     "wof:parent_id":102073201,
     "wof:placetype":"locality",

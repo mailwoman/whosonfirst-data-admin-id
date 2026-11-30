@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941176015532: \"97626c5a-a9c6-47ef-a166-32792f5b4590\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718354
+        "gn:id":6718354,
+        "ovtr:id":"97626c5a-a9c6-47ef-a166-32792f5b4590"
     },
     "wof:country":"ID",
     "wof:geomhash":"d40cbcc9c909b2409128dfe0d62c5556",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Kiran",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

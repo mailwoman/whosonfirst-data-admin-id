@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379876859427: \"c8679f1d-b7c8-4efc-9b76-795c5c51ce7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6252921
+        "gn:id":6252921,
+        "ovtr:id":"c8679f1d-b7c8-4efc-9b76-795c5c51ce7a"
     },
     "wof:country":"ID",
     "wof:geomhash":"75379391f61eb6d112c614c583f27f72",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidodadi",
     "wof:parent_id":102072983,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776681919562: \"82fb998d-dd15-4a93-b110-7abf419a46ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2012079
+        "gn:id":2012079,
+        "ovtr:id":"82fb998d-dd15-4a93-b110-7abf419a46ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"507e02e94944070d10c06c4448c1dc8f",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kepondong",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

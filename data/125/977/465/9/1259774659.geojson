@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573726338459: \"4d1ae6ae-6278-4c0b-b88c-68001edb05da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6257834
+        "gn:id":6257834,
+        "ovtr:id":"4d1ae6ae-6278-4c0b-b88c-68001edb05da"
     },
     "wof:country":"ID",
     "wof:geomhash":"bd63fa6cbbcf8cb54ff5a1fa611c6d30",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bancan Utara",
     "wof:parent_id":102072765,
     "wof:placetype":"locality",

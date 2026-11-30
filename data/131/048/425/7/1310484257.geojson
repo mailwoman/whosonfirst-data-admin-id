@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906020878987: \"971b1b39-b0b0-4337-a254-0a1be6ce8b06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7666417
+        "gn:id":7666417,
+        "ovtr:id":"971b1b39-b0b0-4337-a254-0a1be6ce8b06"
     },
     "wof:country":"ID",
     "wof:geomhash":"8e3dac3e8b64f8417369551101aa5588",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taman Sari",
     "wof:parent_id":1108796809,
     "wof:placetype":"locality",

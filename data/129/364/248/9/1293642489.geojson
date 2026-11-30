@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217094528407: \"dff2ab3b-41f0-444e-95df-0f54de3d989c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8747631
+        "gn:id":8747631,
+        "ovtr:id":"dff2ab3b-41f0-444e-95df-0f54de3d989c"
     },
     "wof:country":"ID",
     "wof:geomhash":"c3cf5b9bd7af31ee1ed3296eef8b51ca",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arungdalam",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

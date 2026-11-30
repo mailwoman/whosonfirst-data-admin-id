@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472185282133: \"4404c419-c325-4c72-a97f-0e9b49fef641\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700281
+        "gn:id":6700281,
+        "ovtr:id":"4404c419-c325-4c72-a97f-0e9b49fef641"
     },
     "wof:country":"ID",
     "wof:geomhash":"d0b9a903aa0167ad8165f01664150e55",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darul Aman",
     "wof:parent_id":102072965,
     "wof:placetype":"locality",

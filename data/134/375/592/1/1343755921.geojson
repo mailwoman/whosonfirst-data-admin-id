@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574297541302: \"a3fff898-b28a-4cc6-abf3-86f153344a1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2008062
+        "gn:id":2008062,
+        "ovtr:id":"a3fff898-b28a-4cc6-abf3-86f153344a1f"
     },
     "wof:country":"ID",
     "wof:geomhash":"d7fc7971e30d3c783c680fb5c77d498f",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tegalmerbung",
     "wof:parent_id":102073233,
     "wof:placetype":"locality",

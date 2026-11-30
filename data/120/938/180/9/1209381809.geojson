@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974000994613: \"1cf55f13-97dc-4d37-820d-301612c8bb26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8637194
+        "gn:id":8637194,
+        "ovtr:id":"1cf55f13-97dc-4d37-820d-301612c8bb26"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b44e9159b74b21923710b6722921b9e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614719809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Untemungkur",
     "wof:parent_id":102073249,
     "wof:placetype":"locality",

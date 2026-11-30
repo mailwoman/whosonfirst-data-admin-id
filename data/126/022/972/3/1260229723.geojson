@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759595683228: \"4586a17a-517c-4f4a-a3ef-adfd591efa1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8362436
+        "gn:id":8362436,
+        "ovtr:id":"4586a17a-517c-4f4a-a3ef-adfd591efa1d"
     },
     "wof:country":"ID",
     "wof:geomhash":"f8207709894e24426d259014881807be",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukdalam",
     "wof:parent_id":102072985,
     "wof:placetype":"locality",

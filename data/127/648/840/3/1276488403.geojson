@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184048034515: \"03a8a547-5253-47a6-8f1f-9a6a87da787e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724539
+        "gn:id":6724539,
+        "ovtr:id":"03a8a547-5253-47a6-8f1f-9a6a87da787e"
     },
     "wof:country":"ID",
     "wof:geomhash":"61a0ede4c58c4fa1dc3de993f9b9beb7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simpangkubu",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

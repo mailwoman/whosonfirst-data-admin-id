@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748215967141: \"660f4c23-148c-41ef-8d04-04b977929909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634440
+        "gn:id":1634440,
+        "ovtr:id":"660f4c23-148c-41ef-8d04-04b977929909"
     },
     "wof:country":"ID",
     "wof:geomhash":"2ddd8d42c4b65c17c18130d47ca9cd7e",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangapak",
     "wof:parent_id":102073057,
     "wof:placetype":"locality",

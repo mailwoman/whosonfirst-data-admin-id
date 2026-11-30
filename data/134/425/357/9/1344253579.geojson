@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086228149940: \"85bc0134-ca29-48db-b5de-d997ff4782dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972723
+        "gn:id":1972723,
+        "ovtr:id":"85bc0134-ca29-48db-b5de-d997ff4782dd"
     },
     "wof:country":"ID",
     "wof:geomhash":"2854edd6bfd79316c4e7ba4692a98b4e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalikonang",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

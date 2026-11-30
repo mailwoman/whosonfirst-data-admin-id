@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726088712304: \"89f5b0d6-58c9-4d7f-8705-1f0c67a44642\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712019
+        "gn:id":6712019,
+        "ovtr:id":"89f5b0d6-58c9-4d7f-8705-1f0c67a44642"
     },
     "wof:country":"ID",
     "wof:geomhash":"6717b3303efcd539d4c9d1a15e3501e3",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelanggangmerak",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

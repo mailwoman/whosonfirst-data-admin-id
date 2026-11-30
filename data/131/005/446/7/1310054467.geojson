@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824366534130: \"09d9e1b9-b5d8-4e0e-a804-ac5697f97534\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364956
+        "gn:id":8364956,
+        "ovtr:id":"09d9e1b9-b5d8-4e0e-a804-ac5697f97534"
     },
     "wof:country":"ID",
     "wof:geomhash":"b60ce72eaf87a074e35667c510772a45",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batuputih",
     "wof:parent_id":102072985,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530931549192: \"02ea2173-3178-46ef-9bee-0ff44bc764a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8052113
+        "gn:id":8052113,
+        "ovtr:id":"02ea2173-3178-46ef-9bee-0ff44bc764a2"
     },
     "wof:country":"ID",
     "wof:geomhash":"4c90968d744cc81f8a3e719063575116",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidaraja",
     "wof:parent_id":102073515,
     "wof:placetype":"locality",

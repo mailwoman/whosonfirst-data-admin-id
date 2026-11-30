@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114511569736: \"2b6110b2-90cd-4c91-aaad-07bb85060968\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364767
+        "gn:id":8364767,
+        "ovtr:id":"2b6110b2-90cd-4c91-aaad-07bb85060968"
     },
     "wof:country":"ID",
     "wof:geomhash":"79ab02d36a323b5dc656a82e2a817273",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungbetuah",
     "wof:parent_id":102072719,
     "wof:placetype":"locality",

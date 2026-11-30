@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215963159535: \"28db91d9-588b-4995-b529-fa47a7dad32c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6259907
+        "gn:id":6259907,
+        "ovtr:id":"28db91d9-588b-4995-b529-fa47a7dad32c"
     },
     "wof:country":"ID",
     "wof:geomhash":"8c0176128a614cff63b505807d531c2a",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gabahan",
     "wof:parent_id":102073469,
     "wof:placetype":"locality",

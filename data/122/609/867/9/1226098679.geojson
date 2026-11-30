@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751488250747: \"0cce8f39-c779-4808-b1b1-88207bcd3bcf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8615371
+        "gn:id":8615371,
+        "ovtr:id":"0cce8f39-c779-4808-b1b1-88207bcd3bcf"
     },
     "wof:country":"ID",
     "wof:geomhash":"c2cec7f0afdddcc1a0933c35a0aeb798",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614646018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huta Holbung",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

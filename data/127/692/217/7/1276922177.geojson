@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620141228614: \"e36fc339-408f-4112-b82e-0c2ac53bd0a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1961377
+        "gn:id":1961377,
+        "ovtr:id":"e36fc339-408f-4112-b82e-0c2ac53bd0a5"
     },
     "wof:country":"ID",
     "wof:geomhash":"9e8e8292cdfe7dad058327660ebf5edc",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taloklok Satu",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

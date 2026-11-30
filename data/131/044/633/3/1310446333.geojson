@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156698224706: \"44531e68-7e12-43e0-b0ca-5aeb582b38d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8744733
+        "gn:id":8744733,
+        "ovtr:id":"44531e68-7e12-43e0-b0ca-5aeb582b38d9"
     },
     "wof:country":"ID",
     "wof:geomhash":"77740e056cf175a0c8e69023d7d495cb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaidaeng",
     "wof:parent_id":102073367,
     "wof:placetype":"locality",

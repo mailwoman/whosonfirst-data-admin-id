@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854447690511: \"3a7b2ff4-8b74-402d-9d12-3a226b580ee8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6825621
+        "gn:id":6825621,
+        "ovtr:id":"3a7b2ff4-8b74-402d-9d12-3a226b580ee8"
     },
     "wof:country":"ID",
     "wof:geomhash":"10899a41d553449d3967c054d1a56936",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngaraparap",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

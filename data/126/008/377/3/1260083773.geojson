@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758375469800: \"fc934a9a-0685-436b-a2eb-772ee5c2827c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6702600
+        "gn:id":6702600,
+        "ovtr:id":"fc934a9a-0685-436b-a2eb-772ee5c2827c"
     },
     "wof:country":"ID",
     "wof:geomhash":"906064c0cf99853e84e8edfe7f0ee18b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelupak Mata",
     "wof:parent_id":102072619,
     "wof:placetype":"locality",

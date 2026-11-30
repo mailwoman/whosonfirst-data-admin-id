@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257401310536: \"04d2f193-a7b3-438e-b011-b5ae0a2fad03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704210
+        "gn:id":6704210,
+        "ovtr:id":"04d2f193-a7b3-438e-b011-b5ae0a2fad03"
     },
     "wof:country":"ID",
     "wof:geomhash":"3d9bd6d1f30b78faf276e5a01cd6340b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cotjempa",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

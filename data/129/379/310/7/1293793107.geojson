@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251506960414: \"c2060e28-74a5-45a6-a5b8-f31cc5c88411\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700555
+        "gn:id":6700555,
+        "ovtr:id":"c2060e28-74a5-45a6-a5b8-f31cc5c88411"
     },
     "wof:country":"ID",
     "wof:geomhash":"0fc869a1f5728118a4f72c6c166090a6",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Mancang",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

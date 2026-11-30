@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882151497462: \"a982d18f-eb4c-4ee3-bcc3-87b56e6dce09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8058297
+        "gn:id":8058297,
+        "ovtr:id":"a982d18f-eb4c-4ee3-bcc3-87b56e6dce09"
     },
     "wof:country":"ID",
     "wof:geomhash":"63395179e1389188a91cbae35f51d321",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bonagung",
     "wof:parent_id":102072707,
     "wof:placetype":"locality",

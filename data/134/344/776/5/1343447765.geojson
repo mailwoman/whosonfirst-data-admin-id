@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8165847879338: \"7bdba20a-5fc5-47dd-adf9-80fe6c2cabb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8647500
+        "gn:id":8647500,
+        "ovtr:id":"7bdba20a-5fc5-47dd-adf9-80fe6c2cabb0"
     },
     "wof:country":"ID",
     "wof:geomhash":"6942333382b38df861c3fefa79647aaa",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangraya",
     "wof:parent_id":102072829,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203373786958: \"8d4aab48-4ff5-433f-9427-2bea4065bb4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6784834
+        "gn:id":6784834,
+        "ovtr:id":"8d4aab48-4ff5-433f-9427-2bea4065bb4a"
     },
     "wof:country":"ID",
     "wof:geomhash":"8aae31c568a8f525d4da436bcada8189",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peh Wetan",
     "wof:parent_id":102073487,
     "wof:placetype":"locality",

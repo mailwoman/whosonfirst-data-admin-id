@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204222868797: \"18aeb778-0036-484c-a182-ad210eab9019\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6731191
+        "gn:id":6731191,
+        "ovtr:id":"18aeb778-0036-484c-a182-ad210eab9019"
     },
     "wof:country":"ID",
     "wof:geomhash":"d45ece8b7a0006ebf41a4b1f22a1984d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagaumbang",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356965253960: \"a9429b7f-c6b7-4891-ae95-fdb738898796\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718806
+        "gn:id":6718806,
+        "ovtr:id":"a9429b7f-c6b7-4891-ae95-fdb738898796"
     },
     "wof:country":"ID",
     "wof:geomhash":"ebfde908227676e63b5dec7bbd5983a9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keude Bayu",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

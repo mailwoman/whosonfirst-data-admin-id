@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929238457777: \"c62bdac8-dda9-4434-9490-fdef2632de76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1648402
+        "gn:id":1648402,
+        "ovtr:id":"c62bdac8-dda9-4434-9490-fdef2632de76"
     },
     "wof:country":"ID",
     "wof:geomhash":"1b36507b2fc5c067108af1c2aedc611a",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bojongkeding",
     "wof:parent_id":102073295,
     "wof:placetype":"locality",

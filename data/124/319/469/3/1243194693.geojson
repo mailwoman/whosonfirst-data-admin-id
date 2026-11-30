@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546605771677: \"0d6a0905-2dba-4362-a057-82003a316a8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626023
+        "gn:id":1626023,
+        "ovtr:id":"0d6a0905-2dba-4362-a057-82003a316a8b"
     },
     "wof:country":"ID",
     "wof:geomhash":"2cd57229f72462762a602b74c6b6f7f1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaibaung",
     "wof:parent_id":102073333,
     "wof:placetype":"locality",

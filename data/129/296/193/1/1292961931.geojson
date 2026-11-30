@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997325225288: \"62224027-9378-4775-8ab5-6d159536abd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11172031
+        "gn:id":11172031,
+        "ovtr:id":"62224027-9378-4775-8ab5-6d159536abd3"
     },
     "wof:country":"ID",
     "wof:geomhash":"eced11cf85cad3c3088ef6da5d7c4c1a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bua-bua",
     "wof:parent_id":102072979,
     "wof:placetype":"locality",

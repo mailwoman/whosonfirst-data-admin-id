@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512807782645: \"d55748e9-e634-4db6-b960-424de86bb086\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8526815
+        "gn:id":8526815,
+        "ovtr:id":"d55748e9-e634-4db6-b960-424de86bb086"
     },
     "wof:country":"ID",
     "wof:geomhash":"1fbdaff5a5f35de22ee10fe5bed8105f",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selingsingan",
     "wof:parent_id":102073289,
     "wof:placetype":"locality",

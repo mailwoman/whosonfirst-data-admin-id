@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504406971510: \"1c9eb0c3-f7e1-40b1-bf61-f0c2f7c8aaac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723217
+        "gn:id":6723217,
+        "ovtr:id":"1c9eb0c3-f7e1-40b1-bf61-f0c2f7c8aaac"
     },
     "wof:country":"ID",
     "wof:geomhash":"c117e6f7fdab90392699f1f3a83dc0da",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Weh",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

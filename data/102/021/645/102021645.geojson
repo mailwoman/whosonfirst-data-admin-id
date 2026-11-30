@@ -14,6 +14,13 @@
     "iso:country":"ID",
     "lbl:latitude":-0.464474,
     "lbl:longitude":100.415315,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1633375: \"Padangpanjang\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1633375"
+        }
+    ],
     "mps:latitude":-0.464474,
     "mps:longitude":100.415315,
     "mz:hierarchy_label":1,
@@ -296,7 +303,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705568,
+        "gn:id":1633375,
         "gp:id":56006683,
         "wd:id":"Q7256"
     },
@@ -319,7 +326,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1690931333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padang Panjang",
     "wof:parent_id":102073161,
     "wof:placetype":"locality",

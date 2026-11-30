@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291378781200: \"ac49f87d-543d-4c4b-9550-95ef8c42208a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611547
+        "gn:id":8611547,
+        "ovtr:id":"ac49f87d-543d-4c4b-9550-95ef8c42208a"
     },
     "wof:country":"ID",
     "wof:geomhash":"ba059a69f82376038b2fa8419042c123",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Payahaung",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

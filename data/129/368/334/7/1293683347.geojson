@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125803799280: \"f101585c-b48a-482a-9b3c-0979263ab696\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745496
+        "gn:id":6745496,
+        "ovtr:id":"f101585c-b48a-482a-9b3c-0979263ab696"
     },
     "wof:country":"ID",
     "wof:geomhash":"e3b41b2d70b2a96141ccfa0bec0d0c6a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jati Lor",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

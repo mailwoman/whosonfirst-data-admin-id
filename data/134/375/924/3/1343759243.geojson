@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846326735722: \"36758e94-03bb-4397-b561-cc725baa0a39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1632175
+        "gn:id":1632175,
+        "ovtr:id":"36758e94-03bb-4397-b561-cc725baa0a39"
     },
     "wof:country":"ID",
     "wof:geomhash":"9f6810611299e5d17312856bcf0b883c",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasinan",
     "wof:parent_id":102072849,
     "wof:placetype":"locality",

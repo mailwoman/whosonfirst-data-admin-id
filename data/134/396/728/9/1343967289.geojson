@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985597630721: \"04fc08e0-cf68-4d36-9575-610e207d2b00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215231
+        "gn:id":1215231,
+        "ovtr:id":"04fc08e0-cf68-4d36-9575-610e207d2b00"
     },
     "wof:country":"ID",
     "wof:geomhash":"a41b6620fc781b679c319200908135d3",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Puuk",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

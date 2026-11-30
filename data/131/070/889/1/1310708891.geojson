@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441530364862: \"9df9558f-cc0c-4c94-8522-e9bebe7df2c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8454143
+        "gn:id":8454143,
+        "ovtr:id":"9df9558f-cc0c-4c94-8522-e9bebe7df2c7"
     },
     "wof:country":"ID",
     "wof:geomhash":"d78cd79abf777ff8d12905fb73d9e508",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubukgedang",
     "wof:parent_id":102073019,
     "wof:placetype":"locality",

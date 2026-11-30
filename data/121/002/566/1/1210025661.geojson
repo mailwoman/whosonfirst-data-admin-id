@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961689103702: \"8cded5ad-88f6-44de-b08b-134c75587f0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718342
+        "gn:id":6718342,
+        "ovtr:id":"8cded5ad-88f6-44de-b08b-134c75587f0e"
     },
     "wof:country":"ID",
     "wof:geomhash":"9004fe35a258b453351cac24df173882",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lhok Rambiding",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

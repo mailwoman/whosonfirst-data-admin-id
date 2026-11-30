@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604533737679: \"984160a9-ede7-4773-bcd0-4b554874a77d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7083389
+        "gn:id":7083389,
+        "ovtr:id":"984160a9-ede7-4773-bcd0-4b554874a77d"
     },
     "wof:country":"ID",
     "wof:geomhash":"5b037754d7dbf051d23930541e2fc448",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614720147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumberjeruk",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

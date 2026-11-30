@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042094470290: \"423084ac-0502-4897-98aa-12e4e3a6d473\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6711908
+        "gn:id":6711908,
+        "ovtr:id":"423084ac-0502-4897-98aa-12e4e3a6d473"
     },
     "wof:country":"ID",
     "wof:geomhash":"3ce19a8c2dba22613c2d2fc8403e0bca",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alue Dua",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

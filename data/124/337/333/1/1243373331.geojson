@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457191315999: \"bb6d2d25-bd6d-4143-9a0f-0c8da3ad346e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1621204
+        "gn:id":1621204,
+        "ovtr:id":"bb6d2d25-bd6d-4143-9a0f-0c8da3ad346e"
     },
     "wof:country":"ID",
     "wof:geomhash":"05b8f1724ac1e7e9f9e14d8b70406549",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yef Lio",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

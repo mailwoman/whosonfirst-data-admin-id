@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675547579732: \"258c946e-e61b-4200-824b-bf4aff8d8ce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8636626
+        "gn:id":8636626,
+        "ovtr:id":"258c946e-e61b-4200-824b-bf4aff8d8ce5"
     },
     "wof:country":"ID",
     "wof:geomhash":"c432794c9feae9a440df693e95365189",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolok Nauli",
     "wof:parent_id":102072767,
     "wof:placetype":"locality",

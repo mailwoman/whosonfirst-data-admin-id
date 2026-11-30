@@ -14,6 +14,12 @@
     "iso:country":"ID",
     "lbl:latitude":-3.436684,
     "lbl:longitude":102.189291,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225498495329: \"a288df96-132a-486a-aa7e-4d7511cb6626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.437036,
     "mps:longitude":102.189815,
     "mz:hierarchy_label":1,
@@ -54,6 +60,7 @@
     "wof:concordances":{
         "gn:id":1651245,
         "gp:id":1029029,
+        "ovtr:id":"a288df96-132a-486a-aa7e-4d7511cb6626",
         "qs:id":307801,
         "qs_pg:id":307801
     },
@@ -80,7 +87,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614713948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Argamakmur",
     "wof:parent_id":102073577,
     "wof:placetype":"locality",

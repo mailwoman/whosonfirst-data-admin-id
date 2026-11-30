@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451761580673: \"cda9fc29-c4f6-4368-ba29-a7877dbf84c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8597137
+        "gn:id":8597137,
+        "ovtr:id":"cda9fc29-c4f6-4368-ba29-a7877dbf84c5"
     },
     "wof:country":"ID",
     "wof:geomhash":"661a7d08d4c66c1d773c98d67c60759d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balammerah",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

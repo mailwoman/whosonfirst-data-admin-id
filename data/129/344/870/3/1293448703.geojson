@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382366791182: \"e3aa1371-86fc-4e20-be37-d95d8daf7aaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1979897
+        "gn:id":1979897,
+        "ovtr:id":"e3aa1371-86fc-4e20-be37-d95d8daf7aaa"
     },
     "wof:country":"ID",
     "wof:geomhash":"5c64a2f151a32f194423960434af1410",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tongeban",
     "wof:parent_id":102073015,
     "wof:placetype":"locality",

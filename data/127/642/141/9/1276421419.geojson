@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765904165078: \"53aad5ee-fbee-4099-ad50-96aa35619c49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1634449
+        "gn:id":1634449,
+        "ovtr:id":"53aad5ee-fbee-4099-ad50-96aa35619c49"
     },
     "wof:country":"ID",
     "wof:geomhash":"cb19528f772ad48863ec13a45160b8da",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangamentebah",
     "wof:parent_id":102073003,
     "wof:placetype":"locality",

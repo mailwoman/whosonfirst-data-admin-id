@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891731829597: \"04ca2f27-52ff-46ed-9424-b65526b4f149\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8046087
+        "gn:id":8046087,
+        "ovtr:id":"04ca2f27-52ff-46ed-9424-b65526b4f149"
     },
     "wof:country":"ID",
     "wof:geomhash":"c3dd6eaf96e9e780dbb87a14377531de",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614649878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandongan",
     "wof:parent_id":102073245,
     "wof:placetype":"locality",

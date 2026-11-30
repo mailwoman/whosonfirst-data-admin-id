@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005218551919: \"63c08dd8-bf3e-46d0-a911-adb18ab599bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976684
+        "gn:id":1976684,
+        "ovtr:id":"63c08dd8-bf3e-46d0-a911-adb18ab599bf"
     },
     "wof:country":"ID",
     "wof:geomhash":"96a2ce22dcd2284a3f16605a1553d8cf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Raurau",
     "wof:parent_id":102073425,
     "wof:placetype":"locality",

@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241627364579: \"9cbf4220-b8f1-449e-98c5-4494fd45090c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7406822,
+        "ovtr:id":"9cbf4220-b8f1-449e-98c5-4494fd45090c",
         "qs:id":1041282
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desa Kekeran",
     "wof:parent_id":102072781,
     "wof:placetype":"localadmin",

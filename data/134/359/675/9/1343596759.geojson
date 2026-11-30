@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875187622520: \"0a12c3e5-8964-48ea-b3d7-a1c5f6a160a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967913
+        "gn:id":1967913,
+        "ovtr:id":"0a12c3e5-8964-48ea-b3d7-a1c5f6a160a8"
     },
     "wof:country":"ID",
     "wof:geomhash":"d0c5c419f539e70801a6f6882d8d5ee8",
@@ -55,7 +62,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batumerah",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

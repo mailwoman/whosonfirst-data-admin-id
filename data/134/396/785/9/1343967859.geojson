@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469096674418: \"956aa37f-c826-46dc-824a-f6152f391951\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1213490
+        "gn:id":1213490,
+        "ovtr:id":"956aa37f-c826-46dc-824a-f6152f391951"
     },
     "wof:country":"ID",
     "wof:geomhash":"a827c0a4c7adc296f39be27192fb22bc",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukpulailuar",
     "wof:parent_id":1108796981,
     "wof:placetype":"locality",

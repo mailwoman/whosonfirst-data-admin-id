@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971883351323: \"018394e6-39a7-4e91-97c3-5c22de6a13f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1473415
+        "gn:id":1473415,
+        "ovtr:id":"018394e6-39a7-4e91-97c3-5c22de6a13f2"
     },
     "wof:country":"ID",
     "wof:geomhash":"c22824fc9b5e002654e35ea1a034bd58",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dama Pulo",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674592393734: \"d9b958da-d6c6-4368-b7ce-35069fe5396d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6707184
+        "gn:id":6707184,
+        "ovtr:id":"d9b958da-d6c6-4368-b7ce-35069fe5396d"
     },
     "wof:country":"ID",
     "wof:geomhash":"fb3150d73ecf7d7f7b7d9beb109233a9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blang Bungong",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

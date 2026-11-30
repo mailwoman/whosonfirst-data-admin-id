@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055463778216: \"08e521f3-2e49-4893-8e94-40685cbbb4d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8361684
+        "gn:id":8361684,
+        "ovtr:id":"08e521f3-2e49-4893-8e94-40685cbbb4d0"
     },
     "wof:country":"ID",
     "wof:geomhash":"ef0601ce65958fbb0f1f73c4a547d759",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungtiga",
     "wof:parent_id":102072985,
     "wof:placetype":"locality",

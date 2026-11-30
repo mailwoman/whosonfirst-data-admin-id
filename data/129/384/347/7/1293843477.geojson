@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559269931667: \"526e988e-1406-45d9-bc0a-9ff2c6039c73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8506540
+        "gn:id":8506540,
+        "ovtr:id":"526e988e-1406-45d9-bc0a-9ff2c6039c73"
     },
     "wof:country":"ID",
     "wof:geomhash":"7d54c327c6196be4a8e4332faf9c3e99",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galangtinggi",
     "wof:parent_id":102072629,
     "wof:placetype":"locality",

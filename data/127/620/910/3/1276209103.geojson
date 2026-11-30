@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234379705443: \"484a5665-70c6-41d9-9f01-6bb0258bef6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364583
+        "gn:id":8364583,
+        "ovtr:id":"484a5665-70c6-41d9-9f01-6bb0258bef6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"f2f5582bf6ba00e9614186d65adcc81d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalicinta",
     "wof:parent_id":102072989,
     "wof:placetype":"locality",

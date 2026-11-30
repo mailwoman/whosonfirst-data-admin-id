@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695764201742: \"52851104-bfb0-437e-95d3-efb6aa626144\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714716
+        "gn:id":6714716,
+        "ovtr:id":"52851104-bfb0-437e-95d3-efb6aa626144"
     },
     "wof:country":"ID",
     "wof:geomhash":"ab97ba5da30255854b090e1c47f2861a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buket Raya",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

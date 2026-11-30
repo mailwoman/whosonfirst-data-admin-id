@@ -13,6 +13,12 @@
     "gn:fcode":"PPLA3",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010678599163: \"156c1a0c-2db1-49f5-b5db-a1f41fb2d76a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -34,6 +40,7 @@
     "wof:concordances":{
         "gn:id":7863619,
         "gp:id":56007917,
+        "ovtr:id":"156c1a0c-2db1-49f5-b5db-a1f41fb2d76a",
         "qs:id":1154986
     },
     "wof:country":"ID",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalirejo",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

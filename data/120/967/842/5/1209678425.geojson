@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246907983698: \"e13eae1b-f09e-43f8-92f0-6be95aa921f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8390676
+        "gn:id":8390676,
+        "ovtr:id":"e13eae1b-f09e-43f8-92f0-6be95aa921f7"
     },
     "wof:country":"ID",
     "wof:geomhash":"8fc01f83894f7910e9df59d229e281b9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nunbaunsabu",
     "wof:parent_id":102073039,
     "wof:placetype":"locality",

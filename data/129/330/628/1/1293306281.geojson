@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210112493225: \"c930766e-8821-464e-90df-8482306ac36b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214932
+        "gn:id":1214932,
+        "ovtr:id":"c930766e-8821-464e-90df-8482306ac36b"
     },
     "wof:country":"ID",
     "wof:geomhash":"009c8236f94007909cf37956f549d80f",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karueng",
     "wof:parent_id":102073421,
     "wof:placetype":"locality",

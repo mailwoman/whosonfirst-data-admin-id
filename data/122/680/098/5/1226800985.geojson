@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848257839146: \"a9f6ab9a-9061-4b2e-b0ba-11492d6b4eed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8750844
+        "gn:id":8750844,
+        "ovtr:id":"a9f6ab9a-9061-4b2e-b0ba-11492d6b4eed"
     },
     "wof:country":"ID",
     "wof:geomhash":"40512fe51d28dfdce89b3baacf859711",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulauhalangbelakang",
     "wof:parent_id":1108796923,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731237778536: \"cc8775d7-dfbb-413f-87ce-cab2894e542a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6588748
+        "gn:id":6588748,
+        "ovtr:id":"cc8775d7-dfbb-413f-87ce-cab2894e542a"
     },
     "wof:country":"ID",
     "wof:geomhash":"26ee738ca7b6e066a39d20414ab6cc26",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cirimulya",
     "wof:parent_id":102073529,
     "wof:placetype":"locality",

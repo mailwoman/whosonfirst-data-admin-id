@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746558019173: \"08272017-0838-4ba8-a2e3-388b79abac6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7558764
+        "gn:id":7558764,
+        "ovtr:id":"08272017-0838-4ba8-a2e3-388b79abac6a"
     },
     "wof:country":"ID",
     "wof:geomhash":"ff85b0ea9f1ea07cd3ad362f1f72fbbf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bubebaru",
     "wof:parent_id":102072675,
     "wof:placetype":"locality",

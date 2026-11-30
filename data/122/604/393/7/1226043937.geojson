@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757333985081: \"d954eade-a4b4-4eb4-8acf-08b4f2e7c0ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471231
+        "gn:id":8471231,
+        "ovtr:id":"d954eade-a4b4-4eb4-8acf-08b4f2e7c0ca"
     },
     "wof:country":"ID",
     "wof:geomhash":"df3038a8dc37236ce2464c8c4ca41b77",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jagobayo",
     "wof:parent_id":102073577,
     "wof:placetype":"locality",

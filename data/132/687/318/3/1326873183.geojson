@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496670471745: \"4c38c01f-dd97-493e-9f1b-703fdb6818f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8600947
+        "gn:id":8600947,
+        "ovtr:id":"4c38c01f-dd97-493e-9f1b-703fdb6818f9"
     },
     "wof:country":"ID",
     "wof:geomhash":"a0d50615814878bf2fc97311d11b8c64",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telukbakau",
     "wof:parent_id":1108796921,
     "wof:placetype":"locality",

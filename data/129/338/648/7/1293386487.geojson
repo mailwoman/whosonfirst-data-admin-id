@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632820135457: \"66a4bcfe-60c4-4913-ba99-9bca4688e112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6760718
+        "gn:id":6760718,
+        "ovtr:id":"66a4bcfe-60c4-4913-ba99-9bca4688e112"
     },
     "wof:country":"ID",
     "wof:geomhash":"c2f30c80fadfe363f6836408ec4692a5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surodadi",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

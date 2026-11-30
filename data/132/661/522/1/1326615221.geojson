@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444677844377: \"c6a3cd71-6a16-409e-816c-0715a7b6977e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6783887
+        "gn:id":6783887,
+        "ovtr:id":"c6a3cd71-6a16-409e-816c-0715a7b6977e"
     },
     "wof:country":"ID",
     "wof:geomhash":"d6780b87cc8ade0a25bfae30b3a247c8",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Janjangwulung",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793521796668: \"64665c54-d44b-4030-92c9-56f5d7a740ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8022622
+        "gn:id":8022622,
+        "ovtr:id":"64665c54-d44b-4030-92c9-56f5d7a740ff"
     },
     "wof:country":"ID",
     "wof:geomhash":"c0efe455f38053e9c3568ac94702c2af",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gununggede",
     "wof:parent_id":102073307,
     "wof:placetype":"locality",

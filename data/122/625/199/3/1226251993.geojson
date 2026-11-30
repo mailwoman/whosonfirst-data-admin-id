@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916799662099: \"7c3ec06d-5b4c-429f-ae2d-56140dec9cb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6723141
+        "gn:id":6723141,
+        "ovtr:id":"7c3ec06d-5b4c-429f-ae2d-56140dec9cb7"
     },
     "wof:country":"ID",
     "wof:geomhash":"8c3e4f6d71beaabdaf908ac7e7f460cd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meudhen",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

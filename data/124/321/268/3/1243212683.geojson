@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761662141360: \"daca1527-5791-4f7f-bc0c-d6ef6d5aca3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1630525
+        "gn:id":1630525,
+        "ovtr:id":"daca1527-5791-4f7f-bc0c-d6ef6d5aca3f"
     },
     "wof:country":"ID",
     "wof:geomhash":"8e26c1108a4e6dc52e1dd22fbb994fed",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaukidak",
     "wof:parent_id":102073561,
     "wof:placetype":"locality",

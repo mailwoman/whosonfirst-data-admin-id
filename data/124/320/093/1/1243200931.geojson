@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305847818699: \"45dbefef-dae8-4fb0-b2ba-e12da3fb1f8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623368
+        "gn:id":1623368,
+        "ovtr:id":"45dbefef-dae8-4fb0-b2ba-e12da3fb1f8e"
     },
     "wof:country":"ID",
     "wof:geomhash":"686cf6f57e011134c69b9509a70b5b51",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tonsealama",
     "wof:parent_id":102073343,
     "wof:placetype":"locality",

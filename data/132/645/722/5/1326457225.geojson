@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935162849741: \"785c28d2-1a89-462e-a9b1-9f13b509dee8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1967966
+        "gn:id":1967966,
+        "ovtr:id":"785c28d2-1a89-462e-a9b1-9f13b509dee8"
     },
     "wof:country":"ID",
     "wof:geomhash":"7309f80c7317c762d497f6bf23b37917",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Winosota",
     "wof:parent_id":1108796945,
     "wof:placetype":"locality",

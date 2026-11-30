@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873594785231: \"9eaf474c-41f6-464e-b542-e73cea9c21e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215073
+        "gn:id":1215073,
+        "ovtr:id":"9eaf474c-41f6-464e-b542-e73cea9c21e5"
     },
     "wof:country":"ID",
     "wof:geomhash":"86c494884596a114412a2ac846671273",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hilismactanao",
     "wof:parent_id":102072653,
     "wof:placetype":"locality",

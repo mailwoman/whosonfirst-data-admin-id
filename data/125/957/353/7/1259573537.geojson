@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863865590611: \"b0689e36-6136-4326-b2fd-47b7749f88ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7375953
+        "gn:id":7375953,
+        "ovtr:id":"b0689e36-6136-4326-b2fd-47b7749f88ce"
     },
     "wof:country":"ID",
     "wof:geomhash":"2072e0627c0eceee408ce343f0e72ee7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wringinagung",
     "wof:parent_id":102073305,
     "wof:placetype":"locality",

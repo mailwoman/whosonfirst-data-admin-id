@@ -13,6 +13,12 @@
     "gn:fcode":"ADM4",
     "gn:pop":0,
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065957850949: \"49d66075-48cd-46da-a0e8-30b897bebcb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ind_x_preferred":[
@@ -35,6 +41,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7334052,
+        "ovtr:id":"49d66075-48cd-46da-a0e8-30b897bebcb6",
         "qs:id":1154497
     },
     "wof:country":"ID",
@@ -57,7 +64,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1613182747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelurahan Dajanpeken",
     "wof:parent_id":102072905,
     "wof:placetype":"localadmin",

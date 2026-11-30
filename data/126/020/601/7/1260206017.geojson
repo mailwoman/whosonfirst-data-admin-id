@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150240062346: \"58592d16-bd00-43cc-add1-a8f09efe7fba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1633498,
+        "ovtr:id":"58592d16-bd00-43cc-add1-a8f09efe7fba",
         "wk:page":"Paalmerah"
     },
     "wof:country":"ID",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paalmerah Satu",
     "wof:parent_id":102073101,
     "wof:placetype":"locality",

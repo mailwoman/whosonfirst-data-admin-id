@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717265621763: \"ad2c6aa1-f003-4066-97cc-651dfd40bac0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6821490
+        "gn:id":6821490,
+        "ovtr:id":"ad2c6aa1-f003-4066-97cc-651dfd40bac0"
     },
     "wof:country":"ID",
     "wof:geomhash":"80fc565392b2c6cc827fafc1adfcf17f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambalambil",
     "wof:parent_id":102073065,
     "wof:placetype":"locality",

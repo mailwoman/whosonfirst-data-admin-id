@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863960525542: \"33c9fd07-d089-4ccb-851d-279ade2265b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1623012
+        "gn:id":1623012,
+        "ovtr:id":"33c9fd07-d089-4ccb-851d-279ade2265b2"
     },
     "wof:country":"ID",
     "wof:geomhash":"789b0ffa1de26491c0017947721a9e7f",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumpakang",
     "wof:parent_id":102072723,
     "wof:placetype":"locality",

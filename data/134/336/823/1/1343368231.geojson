@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370215470701: \"d9c5fb60-0e2b-41bf-9744-29da1ddc0c51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6703747
+        "gn:id":6703747,
+        "ovtr:id":"d9c5fb60-0e2b-41bf-9744-29da1ddc0c51"
     },
     "wof:country":"ID",
     "wof:geomhash":"a570a7bf5fb885d8bcc1b57b8b1d8dc9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tring Meuduro Baroh",
     "wof:parent_id":102073477,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291230043095: \"cab75efa-7cbe-44eb-a506-2fa8bba17a26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733907
+        "gn:id":6733907,
+        "ovtr:id":"cab75efa-7cbe-44eb-a506-2fa8bba17a26"
     },
     "wof:country":"ID",
     "wof:geomhash":"917ac204133d7db0fc35e91e954e8150",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parasangngang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

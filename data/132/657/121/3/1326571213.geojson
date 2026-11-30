@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242044682313: \"364561fe-ac76-4b5d-a956-a38cb25541fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8529346
+        "gn:id":8529346,
+        "ovtr:id":"364561fe-ac76-4b5d-a956-a38cb25541fe"
     },
     "wof:country":"ID",
     "wof:geomhash":"b1ee42494a0f453b42726157f35e3db6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangbindu",
     "wof:parent_id":102073279,
     "wof:placetype":"locality",

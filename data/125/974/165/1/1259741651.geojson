@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306629227623: \"9c9b70a9-cdeb-413f-a2eb-677caf0a4aa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1629442
+        "gn:id":1629442,
+        "ovtr:id":"9c9b70a9-cdeb-413f-a2eb-677caf0a4aa0"
     },
     "wof:country":"ID",
     "wof:geomhash":"f7cf81d3660ace246102bed485735547",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumbarumba",
     "wof:parent_id":1108796939,
     "wof:placetype":"locality",

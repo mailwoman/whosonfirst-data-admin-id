@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046054353870: \"5786dbfd-0851-43e5-8dd2-ef71d209a428\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8609713
+        "gn:id":8609713,
+        "ovtr:id":"5786dbfd-0851-43e5-8dd2-ef71d209a428"
     },
     "wof:country":"ID",
     "wof:geomhash":"e34542b88736df589a8498523c7635a5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614722895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tasikbetung",
     "wof:parent_id":1108796927,
     "wof:placetype":"locality",

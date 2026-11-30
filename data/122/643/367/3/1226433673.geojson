@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316324749983: \"ce849a22-4cb1-497a-a910-0d2d1f9c57a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1972604
+        "gn:id":1972604,
+        "ovtr:id":"ce849a22-4cb1-497a-a910-0d2d1f9c57a6"
     },
     "wof:country":"ID",
     "wof:geomhash":"07ab8371e8b9716c69be0d5f1f4be62f",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kentengsari",
     "wof:parent_id":102072611,
     "wof:placetype":"locality",

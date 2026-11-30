@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251587787505: \"507d4475-58aa-4a80-82dd-49535189a59f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1985704
+        "gn:id":1985704,
+        "ovtr:id":"507d4475-58aa-4a80-82dd-49535189a59f"
     },
     "wof:country":"ID",
     "wof:geomhash":"9104925010ed273ed5640bf14aa9f8bb",
@@ -65,7 +72,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukamulya",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

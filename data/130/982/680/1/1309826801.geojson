@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584643483220: \"80469f07-1fa6-4d74-bb8b-1b2cf8809952\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6773640
+        "gn:id":6773640,
+        "ovtr:id":"80469f07-1fa6-4d74-bb8b-1b2cf8809952"
     },
     "wof:country":"ID",
     "wof:geomhash":"80ffaff292d1cd4b0a6ceb523f0964a7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Montong",
     "wof:parent_id":102072809,
     "wof:placetype":"locality",

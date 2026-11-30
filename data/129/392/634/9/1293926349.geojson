@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378151611916: \"290203e8-11f4-4d41-9e78-9a89195361b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733900
+        "gn:id":6733900,
+        "ovtr:id":"290203e8-11f4-4d41-9e78-9a89195361b0"
     },
     "wof:country":"ID",
     "wof:geomhash":"ed53a6d229a1098f46181dd5eb7207b3",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batuborong",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

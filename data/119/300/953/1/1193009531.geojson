@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159683705097: \"27ec6ad1-6d80-4675-a438-1f6f11d047e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6750779
+        "gn:id":6750779,
+        "ovtr:id":"27ec6ad1-6d80-4675-a438-1f6f11d047e3"
     },
     "wof:country":"ID",
     "wof:geomhash":"7cfbb88249acaccabaaf6ff9de718a5b",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambakmangan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

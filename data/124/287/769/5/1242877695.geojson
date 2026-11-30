@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844370658699: \"6f96734c-58c4-412d-b2b5-5801ed1484fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704908
+        "gn:id":6704908,
+        "ovtr:id":"6f96734c-58c4-412d-b2b5-5801ed1484fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"af58f6a543fa963c2150c4ad01dfdd02",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunong Meunasah",
     "wof:parent_id":102073353,
     "wof:placetype":"locality",

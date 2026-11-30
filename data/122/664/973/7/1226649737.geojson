@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034609457367: \"bb6f78cb-1b3f-4fa6-ac9d-61ab8e815cea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714622
+        "gn:id":6714622,
+        "ovtr:id":"bb6f78cb-1b3f-4fa6-ac9d-61ab8e815cea"
     },
     "wof:country":"ID",
     "wof:geomhash":"123e3f873573bf23fcaa3757575fade7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meunasah Teungoh",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

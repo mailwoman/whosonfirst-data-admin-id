@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335779377476: \"caa12ec8-cd43-483b-a9ff-edadd45641d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611870
+        "gn:id":8611870,
+        "ovtr:id":"caa12ec8-cd43-483b-a9ff-edadd45641d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"5fb62f12e91924ee4b3dd2f790a400cc",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pringgonanjulu",
     "wof:parent_id":1108796989,
     "wof:placetype":"locality",

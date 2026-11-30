@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484331636878: \"38846e36-c418-4da2-8513-50e122fa43ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8616673
+        "gn:id":8616673,
+        "ovtr:id":"38846e36-c418-4da2-8513-50e122fa43ba"
     },
     "wof:country":"ID",
     "wof:geomhash":"fc4b4a9cbf0cabb4b1c11529afbf1f65",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Tolang",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

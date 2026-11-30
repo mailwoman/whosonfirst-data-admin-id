@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381336302778: \"af58b9ee-b31e-409f-952c-336c2f0c935b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214447
+        "gn:id":1214447,
+        "ovtr:id":"af58b9ee-b31e-409f-952c-336c2f0c935b"
     },
     "wof:country":"ID",
     "wof:geomhash":"48b841612e575fea94f31c2e1927aa6d",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muara Soma",
     "wof:parent_id":102073109,
     "wof:placetype":"locality",

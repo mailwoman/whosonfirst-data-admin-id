@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263838648226: \"b2d91ac2-55b8-4fe6-9b11-dd37b2bba443\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700934
+        "gn:id":6700934,
+        "ovtr:id":"b2d91ac2-55b8-4fe6-9b11-dd37b2bba443"
     },
     "wof:country":"ID",
     "wof:geomhash":"b524c55693c636eae5f8d6137c642948",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamduruy",
     "wof:parent_id":102072805,
     "wof:placetype":"locality",

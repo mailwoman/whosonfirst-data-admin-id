@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890887726971: \"bb439931-aa71-4968-9203-f91bd497257b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6714649
+        "gn:id":6714649,
+        "ovtr:id":"bb439931-aa71-4968-9203-f91bd497257b"
     },
     "wof:country":"ID",
     "wof:geomhash":"57349417893f36d9b6405fd8e7c037c1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Asan",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

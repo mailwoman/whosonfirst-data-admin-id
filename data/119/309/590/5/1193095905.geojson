@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944948785895: \"29ff3416-7254-421a-9864-e9412d46c4ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7089661
+        "gn:id":7089661,
+        "ovtr:id":"29ff3416-7254-421a-9864-e9412d46c4ef"
     },
     "wof:country":"ID",
     "wof:geomhash":"2058fd326eb0e04e87ea65a170419936",
@@ -58,7 +65,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogoamas Satu",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

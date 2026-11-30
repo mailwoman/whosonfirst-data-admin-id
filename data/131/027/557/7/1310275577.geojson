@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783022224537: \"132dad78-a2d0-453c-a1ee-f32858e5367c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8423677
+        "gn:id":8423677,
+        "ovtr:id":"132dad78-a2d0-453c-a1ee-f32858e5367c"
     },
     "wof:country":"ID",
     "wof:geomhash":"47d5bbcd931e8df8c7d1539a4579e669",
@@ -53,7 +60,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanjungmanis",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

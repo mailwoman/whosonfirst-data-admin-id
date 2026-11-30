@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326303743063: \"c4c8d495-bac4-48f5-82c4-236e56b21976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2056993
+        "gn:id":2056993,
+        "ovtr:id":"c4c8d495-bac4-48f5-82c4-236e56b21976"
     },
     "wof:country":"ID",
     "wof:geomhash":"31ccc57c92e4802e5a1381c03da5326d",
@@ -63,7 +70,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uitiuhtuan",
     "wof:parent_id":102073331,
     "wof:placetype":"locality",

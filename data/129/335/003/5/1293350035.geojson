@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041916320478: \"f9a5c1ec-d3f2-4ddd-a917-70e851effc4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624517
+        "gn:id":1624517,
+        "ovtr:id":"f9a5c1ec-d3f2-4ddd-a917-70e851effc4d"
     },
     "wof:country":"ID",
     "wof:geomhash":"5928a73a1c926a249ab34efaa36f7741",
@@ -64,7 +71,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tebingsuluh",
     "wof:parent_id":1108796971,
     "wof:placetype":"locality",

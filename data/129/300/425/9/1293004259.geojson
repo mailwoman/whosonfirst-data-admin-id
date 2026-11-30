@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871416866992: \"332ab7ef-5dd1-42f9-93dd-c3d097eec1d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6721929
+        "gn:id":6721929,
+        "ovtr:id":"332ab7ef-5dd1-42f9-93dd-c3d097eec1d1"
     },
     "wof:country":"ID",
     "wof:geomhash":"a361c953d9dea39fd55ddf8bed8768a5",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pematan Setrak",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

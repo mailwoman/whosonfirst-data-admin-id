@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709908063229: \"7e78a115-96cc-45d2-bd12-4554bcedecca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7553479
+        "gn:id":7553479,
+        "ovtr:id":"7e78a115-96cc-45d2-bd12-4554bcedecca"
     },
     "wof:country":"ID",
     "wof:geomhash":"748e67846a083cc3166a0b75fc5719bd",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurusumanga",
     "wof:parent_id":102072833,
     "wof:placetype":"locality",

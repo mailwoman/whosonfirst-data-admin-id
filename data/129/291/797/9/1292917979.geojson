@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Pontianak",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979204369827: \"83acac63-9d18-4162-901b-4560ea249200\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1624106
+        "gn:id":1624106,
+        "ovtr:id":"83acac63-9d18-4162-901b-4560ea249200"
     },
     "wof:country":"ID",
     "wof:geomhash":"c123959e29c61539c1b693470b76616c",
@@ -56,7 +63,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tengirang",
     "wof:parent_id":102072779,
     "wof:placetype":"locality",

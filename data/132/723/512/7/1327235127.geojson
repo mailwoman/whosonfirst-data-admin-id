@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266929939164: \"7f7c010e-3d53-49c2-88a7-b7bbed61ece7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718757
+        "gn:id":6718757,
+        "ovtr:id":"7f7c010e-3d53-49c2-88a7-b7bbed61ece7"
     },
     "wof:country":"ID",
     "wof:geomhash":"d3729ce90dfd782fc677105167b4132d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blangmajrun",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

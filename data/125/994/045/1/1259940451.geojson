@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731762231504: \"9bd96e97-fe4b-4081-bb9e-694cc62369e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1960415
+        "gn:id":1960415,
+        "ovtr:id":"9bd96e97-fe4b-4081-bb9e-694cc62369e8"
     },
     "wof:country":"ID",
     "wof:geomhash":"0bc7231e5d0e4e4f8567752ca8fd4c3f",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cimapag Hilir",
     "wof:parent_id":102073217,
     "wof:placetype":"locality",

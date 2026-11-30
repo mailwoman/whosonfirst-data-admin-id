@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606927569067: \"2bb6129e-f943-4822-8162-93055e0a44d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733373
+        "gn:id":6733373,
+        "ovtr:id":"2bb6129e-f943-4822-8162-93055e0a44d6"
     },
     "wof:country":"ID",
     "wof:geomhash":"98cbaee43e411b227c5d3324461d658a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ujungbulo",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

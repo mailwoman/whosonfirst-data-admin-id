@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589003731498: \"313801d5-fe9d-40df-9cf5-b38bfcb84496\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6734495
+        "gn:id":6734495,
+        "ovtr:id":"313801d5-fe9d-40df-9cf5-b38bfcb84496"
     },
     "wof:country":"ID",
     "wof:geomhash":"d04bb90c666fb3240f85ce3b817d6ce7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Labbakkang",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

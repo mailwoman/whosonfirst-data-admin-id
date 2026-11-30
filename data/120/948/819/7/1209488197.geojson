@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700665763239: \"b3ebc956-35ea-49d1-9b41-852807a68fc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8362743
+        "gn:id":8362743,
+        "ovtr:id":"b3ebc956-35ea-49d1-9b41-852807a68fc6"
     },
     "wof:country":"ID",
     "wof:geomhash":"a0955bab273cc965d188dcae17d5c9f4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614717769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padangratu",
     "wof:parent_id":102072989,
     "wof:placetype":"locality",

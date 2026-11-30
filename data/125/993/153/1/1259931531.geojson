@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030271700362: \"75e921a7-0227-479d-af00-0d2ad76b5381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1966983
+        "gn:id":1966983,
+        "ovtr:id":"75e921a7-0227-479d-af00-0d2ad76b5381"
     },
     "wof:country":"ID",
     "wof:geomhash":"7d0a95be0e94562d3aa231a439e59b74",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karamasa",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

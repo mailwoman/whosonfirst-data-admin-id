@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933921058003: \"9e882921-7b75-4f6a-ab88-597e017955bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6705143
+        "gn:id":6705143,
+        "ovtr:id":"9e882921-7b75-4f6a-ab88-597e017955bf"
     },
     "wof:country":"ID",
     "wof:geomhash":"ef8fabc47a53cdf22749babb7b2475f2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paya Dua",
     "wof:parent_id":102072763,
     "wof:placetype":"locality",

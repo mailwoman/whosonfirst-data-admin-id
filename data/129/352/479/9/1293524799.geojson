@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073646448604: \"e54869c3-c2c9-4513-8de2-be273a934ee6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6923694
+        "gn:id":6923694,
+        "ovtr:id":"e54869c3-c2c9-4513-8de2-be273a934ee6"
     },
     "wof:country":"ID",
     "wof:geomhash":"b21933b49354b0a342b85cdacf21cc63",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614635421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohonsawang",
     "wof:parent_id":102073137,
     "wof:placetype":"locality",

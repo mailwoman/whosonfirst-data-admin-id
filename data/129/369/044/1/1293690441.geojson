@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431707827769: \"05d66f57-113c-4f3a-b035-9a81c302254f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6725912
+        "gn:id":6725912,
+        "ovtr:id":"05d66f57-113c-4f3a-b035-9a81c302254f"
     },
     "wof:country":"ID",
     "wof:geomhash":"963f6d482148fe3785beeb56f4feaefc",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rauning Dua",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

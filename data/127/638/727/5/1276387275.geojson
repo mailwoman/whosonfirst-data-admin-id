@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469641581156: \"9359cc2c-2c60-43fe-a508-2db6be851482\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8364759
+        "gn:id":8364759,
+        "ovtr:id":"9359cc2c-2c60-43fe-a508-2db6be851482"
     },
     "wof:country":"ID",
     "wof:geomhash":"db1b42e1a04d58296878c0abfe4b2c4a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Airgading",
     "wof:parent_id":102072985,
     "wof:placetype":"locality",

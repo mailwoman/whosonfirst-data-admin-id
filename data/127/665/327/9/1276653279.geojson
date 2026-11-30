@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327543731407: \"de8452ea-752a-4cb0-951f-8b0d12dfbd67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7333259
+        "gn:id":7333259,
+        "ovtr:id":"de8452ea-752a-4cb0-951f-8b0d12dfbd67"
     },
     "wof:country":"ID",
     "wof:geomhash":"3318428612055f48a68b5eab3f464500",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blungu",
     "wof:parent_id":102073309,
     "wof:placetype":"locality",

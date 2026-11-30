@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990584724849: \"c4fceb06-f41e-4a6e-a592-44aed1eb4f6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8388642
+        "gn:id":8388642,
+        "ovtr:id":"c4fceb06-f41e-4a6e-a592-44aed1eb4f6b"
     },
     "wof:country":"ID",
     "wof:geomhash":"dac03757636a6956bc84f446997feaf4",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahplasah",
     "wof:parent_id":102073063,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458419384733: \"5775885e-d4e5-4d1d-9af5-1587e1dba791\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863597
+        "gn:id":7863597,
+        "ovtr:id":"5775885e-d4e5-4d1d-9af5-1587e1dba791"
     },
     "wof:country":"ID",
     "wof:geomhash":"06b035aab1df3324ce99b9efc79be241",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotabaru",
     "wof:parent_id":102072927,
     "wof:placetype":"locality",

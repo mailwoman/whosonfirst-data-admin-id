@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771215829947: \"a99db55a-194c-4305-b2f5-a19c08070738\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6728214
+        "gn:id":6728214,
+        "ovtr:id":"a99db55a-194c-4305-b2f5-a19c08070738"
     },
     "wof:country":"ID",
     "wof:geomhash":"a1b92aa26db94fd9266ce38ff2861cff",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandrah Janeng",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

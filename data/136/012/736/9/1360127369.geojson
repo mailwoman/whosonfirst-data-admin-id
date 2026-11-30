@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956644944600: \"c087d129-dfef-4bf7-a3ef-ac1fe176b874\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6736814
+        "gn:id":6736814,
+        "ovtr:id":"c087d129-dfef-4bf7-a3ef-ac1fe176b874"
     },
     "wof:country":"ID",
     "wof:geomhash":"f1e444bc81219a5ed01d8e99b8e87dbb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614641276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciniayo",
     "wof:parent_id":102073115,
     "wof:placetype":"locality",

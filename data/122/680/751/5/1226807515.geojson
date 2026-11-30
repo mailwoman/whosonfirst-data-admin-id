@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402504821676: \"dc844ddc-c650-496b-8727-17959bfa57d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1976278
+        "gn:id":1976278,
+        "ovtr:id":"dc844ddc-c650-496b-8727-17959bfa57d9"
     },
     "wof:country":"ID",
     "wof:geomhash":"2cc07eec40301336edd52c2134c2544e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Woruworu",
     "wof:parent_id":1108796939,
     "wof:placetype":"locality",

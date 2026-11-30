@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588234816109: \"67b40a31-570f-434e-a253-ee8cfc9c0257\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104009
+        "gn:id":7104009,
+        "ovtr:id":"67b40a31-570f-434e-a253-ee8cfc9c0257"
     },
     "wof:country":"ID",
     "wof:geomhash":"4655d7bc56966b7f7e26b55f340a6d5d",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piobang",
     "wof:parent_id":102073511,
     "wof:placetype":"locality",

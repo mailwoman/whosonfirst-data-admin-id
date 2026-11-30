@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176696368896: \"e0c490d4-d023-4bd8-9d54-04ace309ee9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6729867
+        "gn:id":6729867,
+        "ovtr:id":"e0c490d4-d023-4bd8-9d54-04ace309ee9d"
     },
     "wof:country":"ID",
     "wof:geomhash":"5b1a7798b39f1e058ca76671c097ba48",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cot Gadong",
     "wof:parent_id":102073139,
     "wof:placetype":"locality",

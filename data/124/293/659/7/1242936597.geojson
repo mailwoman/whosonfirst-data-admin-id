@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265886573320: \"33fc5ffa-d56f-4e10-87e9-2f7b6793bd4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7376843
+        "gn:id":7376843,
+        "ovtr:id":"33fc5ffa-d56f-4e10-87e9-2f7b6793bd4e"
     },
     "wof:country":"ID",
     "wof:geomhash":"56f3582ae08e24930ee16ba6926ab97e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614653920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bunmudrak",
     "wof:parent_id":102072705,
     "wof:placetype":"locality",

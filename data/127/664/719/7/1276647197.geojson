@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553445524919: \"c7b55465-8e94-4e57-be59-ae704961ab86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6380727
+        "gn:id":6380727,
+        "ovtr:id":"c7b55465-8e94-4e57-be59-ae704961ab86"
     },
     "wof:country":"ID",
     "wof:geomhash":"c8a0e2bb8f6de8b8f41fcf2c45428196",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purwadadi",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

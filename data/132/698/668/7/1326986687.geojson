@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406625157513: \"a813e303-03dd-4dcd-92e7-6ad3093c4a94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614768
+        "gn:id":8614768,
+        "ovtr:id":"a813e303-03dd-4dcd-92e7-6ad3093c4a94"
     },
     "wof:country":"ID",
     "wof:geomhash":"5c75f762e0004233d60295943d7f8abb",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614633524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aek Uncim",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

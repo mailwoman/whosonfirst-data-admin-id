@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389691323428: \"0c233290-b32a-489d-a4fa-945090f239a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6739987
+        "gn:id":6739987,
+        "ovtr:id":"0c233290-b32a-489d-a4fa-945090f239a5"
     },
     "wof:country":"ID",
     "wof:geomhash":"ec0b0c7685cf55b7015e5290c316da84",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondangpasar",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

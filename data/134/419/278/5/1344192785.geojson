@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341349560068: \"d5cbd92f-4611-44ba-b363-16ad5b24b24c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1968005
+        "gn:id":1968005,
+        "ovtr:id":"d5cbd92f-4611-44ba-b363-16ad5b24b24c"
     },
     "wof:country":"ID",
     "wof:geomhash":"a49b0ca623bb2b7a65ffe84fcbef9e13",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Werdhiagung",
     "wof:parent_id":1108796943,
     "wof:placetype":"locality",

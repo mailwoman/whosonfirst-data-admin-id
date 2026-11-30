@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014502166105: \"1a7718ae-7098-4c5e-83ea-40db6666297a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6389550
+        "gn:id":6389550,
+        "ovtr:id":"1a7718ae-7098-4c5e-83ea-40db6666297a"
     },
     "wof:country":"ID",
     "wof:geomhash":"68521a05e653bc47696175ec4ad2dcad",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danasri",
     "wof:parent_id":102072715,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8791170363758: \"f9973b5b-81b6-45ae-81fa-2e5b4500d606\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1215527
+        "gn:id":1215527,
+        "ovtr:id":"f9973b5b-81b6-45ae-81fa-2e5b4500d606"
     },
     "wof:country":"ID",
     "wof:geomhash":"092887d41e0505a1b676457fff295d0e",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baganasahan",
     "wof:parent_id":102073107,
     "wof:placetype":"locality",

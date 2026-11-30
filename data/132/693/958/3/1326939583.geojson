@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348365205801: \"d8b45ed6-4a88-4281-9058-f8941c491797\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6700902
+        "gn:id":6700902,
+        "ovtr:id":"d8b45ed6-4a88-4281-9058-f8941c491797"
     },
     "wof:country":"ID",
     "wof:geomhash":"b75543e841a4d999737d18dc8107e19a",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cotpaya",
     "wof:parent_id":102073273,
     "wof:placetype":"locality",

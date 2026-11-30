@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390407690172: \"20d22bfe-8382-42b1-8bdb-fe04bb99b572\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712679
+        "gn:id":6712679,
+        "ovtr:id":"20d22bfe-8382-42b1-8bdb-fe04bb99b572"
     },
     "wof:country":"ID",
     "wof:geomhash":"20997b32f4cb23effbce28bb37956414",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuala Gebang",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

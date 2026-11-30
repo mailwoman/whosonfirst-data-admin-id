@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426953407128: \"ec19049b-ec27-4b0e-8313-83c2082ecbcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6717944
+        "gn:id":6717944,
+        "ovtr:id":"ec19049b-ec27-4b0e-8313-83c2082ecbcb"
     },
     "wof:country":"ID",
     "wof:geomhash":"b097d2b20a1d427a656d4ef37cecbf5e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patumbak Kampung",
     "wof:parent_id":102072919,
     "wof:placetype":"locality",

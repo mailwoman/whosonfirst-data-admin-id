@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561959824897: \"72ae0806-e5a6-4d50-bf8b-2501fb3b63c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8376804
+        "gn:id":8376804,
+        "ovtr:id":"72ae0806-e5a6-4d50-bf8b-2501fb3b63c1"
     },
     "wof:country":"ID",
     "wof:geomhash":"5244275aed3f9713f9461c09ca3c85b0",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614640840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlagah",
     "wof:parent_id":102073123,
     "wof:placetype":"locality",

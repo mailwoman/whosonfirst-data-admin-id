@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484085341562: \"4ea41ef8-1bad-4e82-941c-b9635a77df8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7742627
+        "gn:id":7742627,
+        "ovtr:id":"4ea41ef8-1bad-4e82-941c-b9635a77df8a"
     },
     "wof:country":"ID",
     "wof:geomhash":"0af5a43362f4885b86a01feb12dea7d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumban Pinggul",
     "wof:parent_id":102072711,
     "wof:placetype":"locality",

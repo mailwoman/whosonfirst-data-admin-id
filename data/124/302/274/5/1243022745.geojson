@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726941264527: \"6a96c55a-1e6f-4c69-9e83-31d40e2778fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611571
+        "gn:id":8611571,
+        "ovtr:id":"6a96c55a-1e6f-4c69-9e83-31d40e2778fd"
     },
     "wof:country":"ID",
     "wof:geomhash":"795dd77723bb4f65b1c412eef4d831f9",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gontingjulu",
     "wof:parent_id":1108796991,
     "wof:placetype":"locality",

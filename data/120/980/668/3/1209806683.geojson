@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365522481773: \"9816d310-ca61-4d1f-af70-c16ba8c1ea13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6739986
+        "gn:id":6739986,
+        "ovtr:id":"9816d310-ca61-4d1f-af70-c16ba8c1ea13"
     },
     "wof:country":"ID",
     "wof:geomhash":"933d910c5898621ef4962bd5824f11d7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kliling",
     "wof:parent_id":102073111,
     "wof:placetype":"locality",

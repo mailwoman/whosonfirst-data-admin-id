@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802041401665: \"43533b4c-e382-4e05-b274-6a862ffdbb65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455406
+        "gn:id":7455406,
+        "ovtr:id":"43533b4c-e382-4e05-b274-6a862ffdbb65"
     },
     "wof:country":"ID",
     "wof:geomhash":"4c05870b13cbaabbb20f8a8e7972bf82",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karangbejo",
     "wof:parent_id":1108796847,
     "wof:placetype":"locality",

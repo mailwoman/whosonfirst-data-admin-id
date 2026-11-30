@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586028620004: \"b54f1923-91a8-44d2-a64b-f9f8c3ad7e0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508465
+        "gn:id":8508465,
+        "ovtr:id":"b54f1923-91a8-44d2-a64b-f9f8c3ad7e0b"
     },
     "wof:country":"ID",
     "wof:geomhash":"c8ca7450df92be28c6465592b95d095e",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malilian",
     "wof:parent_id":102073571,
     "wof:placetype":"locality",

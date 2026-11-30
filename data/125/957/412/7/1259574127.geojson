@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662642368110: \"d6043bed-9df0-4a28-820b-f5c2a31f79fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8071116
+        "gn:id":8071116,
+        "ovtr:id":"d6043bed-9df0-4a28-820b-f5c2a31f79fb"
     },
     "wof:country":"ID",
     "wof:geomhash":"2b6edfec62adfb0c4c486e2375a9d350",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614654386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gendangdowo",
     "wof:parent_id":102073309,
     "wof:placetype":"locality",

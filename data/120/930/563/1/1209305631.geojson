@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423344243227: \"7e108ace-84fe-4aca-ae48-ed782ad54a54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6381585
+        "gn:id":6381585,
+        "ovtr:id":"7e108ace-84fe-4aca-ae48-ed782ad54a54"
     },
     "wof:country":"ID",
     "wof:geomhash":"4729d8ed9e5c237e49e4c3df96520e65",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614718785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sawahjurang",
     "wof:parent_id":102073153,
     "wof:placetype":"locality",

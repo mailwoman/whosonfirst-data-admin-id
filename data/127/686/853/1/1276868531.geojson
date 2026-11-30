@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641118283599: \"878b6f7d-29b7-4a48-92ed-4e8149535972\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6792587
+        "gn:id":6792587,
+        "ovtr:id":"878b6f7d-29b7-4a48-92ed-4e8149535972"
     },
     "wof:country":"ID",
     "wof:geomhash":"e0646cd1f6e31b3bbc94f42565886d80",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunungtumpeng",
     "wof:parent_id":102073205,
     "wof:placetype":"locality",

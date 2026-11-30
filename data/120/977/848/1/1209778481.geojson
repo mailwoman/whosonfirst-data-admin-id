@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394706725181: \"884dd6ce-d2c2-4090-96eb-115c021955b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8390515
+        "gn:id":8390515,
+        "ovtr:id":"884dd6ce-d2c2-4090-96eb-115c021955b8"
     },
     "wof:country":"ID",
     "wof:geomhash":"bcde2e13f70928f3fb2468b5a407471b",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614652033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Todekisar",
     "wof:parent_id":102073039,
     "wof:placetype":"locality",

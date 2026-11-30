@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928007890278: \"a56036f9-8bbf-426b-9837-73a2fed8b183\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214539
+        "gn:id":1214539,
+        "ovtr:id":"a56036f9-8bbf-426b-9837-73a2fed8b183"
     },
     "wof:country":"ID",
     "wof:geomhash":"29e2570625724063e28ad307f9b82030",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614642700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Lada",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

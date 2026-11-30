@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276116291270: \"c5c2dc4d-0ad2-46f2-9e1a-cd2ca87aef47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1952043
+        "gn:id":1952043,
+        "ovtr:id":"c5c2dc4d-0ad2-46f2-9e1a-cd2ca87aef47"
     },
     "wof:country":"ID",
     "wof:geomhash":"a2b68690b7c07e011653a8305db14e40",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramanhaji",
     "wof:parent_id":102072615,
     "wof:placetype":"locality",

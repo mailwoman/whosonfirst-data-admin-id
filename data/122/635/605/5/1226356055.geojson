@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864678683299: \"d90cfe65-00d5-4e6c-96b5-a8fad7a615c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6718332
+        "gn:id":6718332,
+        "ovtr:id":"d90cfe65-00d5-4e6c-96b5-a8fad7a615c3"
     },
     "wof:country":"ID",
     "wof:geomhash":"dd067161236240203a7a3e0c4c5ebf62",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matang Kariang",
     "wof:parent_id":102073537,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397535229612: \"b2754a1b-a225-48da-b037-4673e9f7e258\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6712631
+        "gn:id":6712631,
+        "ovtr:id":"b2754a1b-a225-48da-b037-4673e9f7e258"
     },
     "wof:country":"ID",
     "wof:geomhash":"99c927171f2e00d0b8d60e244bb7fd8f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pintuair",
     "wof:parent_id":102073431,
     "wof:placetype":"locality",

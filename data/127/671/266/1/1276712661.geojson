@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802448030693: \"13506c8c-cdb1-4872-8417-7c191f4bcdc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6724117
+        "gn:id":6724117,
+        "ovtr:id":"13506c8c-cdb1-4872-8417-7c191f4bcdc7"
     },
     "wof:country":"ID",
     "wof:geomhash":"9db112a276c13d5d26c169ed3c75b047",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614651714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungaipagar",
     "wof:parent_id":1108796909,
     "wof:placetype":"locality",

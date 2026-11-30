@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142433545350: \"86d74eb3-98f4-4e33-89e1-71848100a662\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1625723
+        "gn:id":1625723,
+        "ovtr:id":"86d74eb3-98f4-4e33-89e1-71848100a662"
     },
     "wof:country":"ID",
     "wof:geomhash":"31d971b0de9ee573862673801bf5edc5",
@@ -61,7 +68,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614644572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabahanyar",
     "wof:parent_id":102072865,
     "wof:placetype":"locality",

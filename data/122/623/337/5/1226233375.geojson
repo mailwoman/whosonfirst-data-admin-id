@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003848706489: \"321875a2-7b45-4582-be99-08234450fe2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626089
+        "gn:id":1626089,
+        "ovtr:id":"321875a2-7b45-4582-be99-08234450fe2a"
     },
     "wof:country":"ID",
     "wof:geomhash":"45dc0912768d1c7ae0133a549c378339",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614645584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Somoleterkrajan",
     "wof:parent_id":102073187,
     "wof:placetype":"locality",

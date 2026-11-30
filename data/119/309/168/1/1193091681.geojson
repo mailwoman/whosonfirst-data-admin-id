@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386077129414: \"caa8b316-452f-4a61-90e4-85df577a7594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1213780
+        "gn:id":1213780,
+        "ovtr:id":"caa8b316-452f-4a61-90e4-85df577a7594"
     },
     "wof:country":"ID",
     "wof:geomhash":"e20dfd431cc87e326616002e40e603b1",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614639344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silindak",
     "wof:parent_id":102073263,
     "wof:placetype":"locality",

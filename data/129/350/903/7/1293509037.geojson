@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826608775501: \"1875cf7b-380a-4512-be48-f07a0791fa1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6781506
+        "gn:id":6781506,
+        "ovtr:id":"1875cf7b-380a-4512-be48-f07a0791fa1f"
     },
     "wof:country":"ID",
     "wof:geomhash":"3fd5c90f5cb52f731dd787a24a359dd7",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirahnogo",
     "wof:parent_id":102073519,
     "wof:placetype":"locality",

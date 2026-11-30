@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293873142061: \"4b3a40d6-b14b-475a-a51e-b5a3aea5eb2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8361499
+        "gn:id":8361499,
+        "ovtr:id":"4b3a40d6-b14b-475a-a51e-b5a3aea5eb2c"
     },
     "wof:country":"ID",
     "wof:geomhash":"a78b97d5ff6ac09a0b070970240eed4c",
@@ -62,7 +69,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614637694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangpematanggetuk",
     "wof:parent_id":1108796973,
     "wof:placetype":"locality",

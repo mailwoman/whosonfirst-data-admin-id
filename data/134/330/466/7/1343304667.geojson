@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079351808443: \"8fef9cb5-7481-4f3d-b0f0-bbbaa7cf1b72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":13.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1626084
+        "gn:id":1626084,
+        "ovtr:id":"8fef9cb5-7481-4f3d-b0f0-bbbaa7cf1b72"
     },
     "wof:country":"ID",
     "wof:geomhash":"34b775cf966031d4694fd318538068bb",
@@ -66,7 +73,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614650244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumpangbinangae Satu",
     "wof:parent_id":102073001,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110003386634: \"bead35db-c258-4455-9d7b-70c74edc079c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1214084
+        "gn:id":1214084,
+        "ovtr:id":"bead35db-c258-4455-9d7b-70c74edc079c"
     },
     "wof:country":"ID",
     "wof:geomhash":"a3c99a25c1cb810ce25db689ec4fcbcf",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614634967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramiah",
     "wof:parent_id":102073069,
     "wof:placetype":"locality",

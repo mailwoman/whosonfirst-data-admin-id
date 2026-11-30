@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383182117697: \"ededf16c-ebd0-4292-b140-af1c2bbcb4ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6562489
+        "gn:id":6562489,
+        "ovtr:id":"ededf16c-ebd0-4292-b140-af1c2bbcb4ad"
     },
     "wof:country":"ID",
     "wof:geomhash":"f4874879fa1004d7bef55187c1b4e2c2",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614636834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlaga Kidul",
     "wof:parent_id":102072759,
     "wof:placetype":"locality",

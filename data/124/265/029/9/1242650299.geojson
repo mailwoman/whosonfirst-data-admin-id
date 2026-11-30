@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528722235240: \"c92e3d59-6c51-4dba-b4a7-9f3b8ea6b376\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7863053
+        "gn:id":7863053,
+        "ovtr:id":"c92e3d59-6c51-4dba-b4a7-9f3b8ea6b376"
     },
     "wof:country":"ID",
     "wof:geomhash":"35777e09a14e83779c154168ea642de6",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614643424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batubedil",
     "wof:parent_id":102073429,
     "wof:placetype":"locality",

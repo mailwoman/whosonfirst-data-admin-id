@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426245913103: \"f483e0fd-718c-4acb-b8cf-014ab7214614\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508751
+        "gn:id":8508751,
+        "ovtr:id":"f483e0fd-718c-4acb-b8cf-014ab7214614"
     },
     "wof:country":"ID",
     "wof:geomhash":"ebbbabcce29694ebddf6eb1006d88a9f",
@@ -59,7 +66,7 @@
         "ind",
         "eng"
     ],
-    "wof:lastmodified":1614632831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulak Segare",
     "wof:parent_id":102073033,
     "wof:placetype":"locality",
